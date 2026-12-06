@@ -20,9 +20,10 @@ festivals or accounts.
 
 ## How data stays fresh
 - GitHub Actions scrapes every hour, builds the site and deploys it to GitHub Pages.
-- Seats left: CineMall and Cinemacity give a count with every session; for Grand we count free seats on
-  the public seat map for sessions in the next 12 hours. VOX only shows seats after starting a booking,
-  so it has none. The site shows "12 left" when 20 or fewer remain, and "Full" at zero.
+- Seats left: CineMall and Cinemacity give a count with every session. For Grand we count free seats on
+  the public seat map, and for VOX we open the booking as a guest, read the seat map and abandon the
+  booking (never selecting seats); both only for sessions in the next 12 hours. The site shows
+  "12 left" when 20 or fewer remain, and "Full" at zero.
 - VOX hangs on plain HTTP clients from cloud servers, so its scraper impersonates Chrome with curl_cffi.
 - A scrape that comes back nearly empty never replaces good data. The status page shows every run.
 

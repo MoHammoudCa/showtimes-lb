@@ -138,6 +138,62 @@ def test_vox_live_page_from_cloud():
     assert not warnings and len(shows) >= 20
 
 
+def test_vox_seat_map():
+    # a real guest seat map: 100 seats with a live checkbox ("normal"), 13 "sold" with it disabled
+    assert vox.parse_seats_left(read("vox/seats.html")) == 100
+    assert vox.parse_seats_left("<main>Retrieving Seating Plan...</main>") is None
+
+
+class FakeVox:
+    """Stands in for VOX: guest booking -> processing -> seat map. Records every request."""
+    def __init__(self, seats_html, fail_on=None):
+        self.seats_html, self.fail_on, self.calls = seats_html, fail_on, []
+
+    def get(self, url, **kw):
+        self.calls.append(("GET", url))
+        if self.fail_on and self.fail_on in url:
+            raise RuntimeError("network down")
+        b = "https://lbn.voxcinemas.com/booking/abc_0008-1"
+        routes = {
+            "https://lbn.voxcinemas.com/booking/0008-1": (b + "/guest/processing", ""),
+            b + "/guest/processing?json=1": (None, '{"data": {"status": 1, "url": "/booking/abc_0008-1/guest"}}'),
+            b + "/guest": (b + "/guest", "membership"),
+            b + "/seats/fetch": (b + "/seats/processing", "Retrieving Seating Plan..."),
+            b + "/seats/processing?json=1": (None, '{"data": {"status": 1, "url": "/booking/abc_0008-1/seats"}}'),
+            b + "/seats": (b + "/seats", self.seats_html),
+            b + "/abandon?success_url=%2Fshowtimes": ("https://lbn.voxcinemas.com/showtimes", ""),
+        }
+        final, body = routes[url]
+        return FakeResponse(final or url, body)
+
+    def post(self, *a, **kw):
+        raise AssertionError("must never POST: that would pick seats")
+
+
+class FakeResponse:
+    def __init__(self, url, text):
+        self.url, self.text, self.status_code = url, text, 200
+
+    def json(self):
+        return json.loads(self.text)
+
+
+def test_vox_guest_flow_counts_then_abandons():
+    fake = FakeVox(read("vox/seats.html"))
+    assert vox.guest_seats_left(fake, "https://lbn.voxcinemas.com/booking/0008-1", sleep=lambda s: None) == 100
+    assert fake.calls[-1] == ("GET", "https://lbn.voxcinemas.com/booking/abc_0008-1/abandon?success_url=%2Fshowtimes")
+    assert all(method == "GET" for method, _ in fake.calls)
+
+
+def test_vox_guest_flow_abandons_even_when_it_fails():
+    fake = FakeVox(read("vox/seats.html"), fail_on="/seats/fetch")
+    try:
+        vox.guest_seats_left(fake, "https://lbn.voxcinemas.com/booking/0008-1", sleep=lambda s: None)
+    except RuntimeError:
+        pass
+    assert fake.calls[-1][1].endswith("/abandon?success_url=%2Fshowtimes")
+
+
 def test_vox_fetches_like_a_browser():
     # VOX hangs on plain httpx from cloud servers but answers a Chrome TLS fingerprint
     scraper = vox.VoxScraper()

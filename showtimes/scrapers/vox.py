@@ -12,12 +12,24 @@ VOX hangs on plain HTTP clients coming from cloud servers, but answers a Chrome 
                      <ul><li><a href="https://lbn.voxcinemas.com/booking/0008-411560">2:00pm</a></li>
                          <li><span>2:20pm</span></li>   <- no link: sold out / closed
               ...
+
+Seats left: VOX only draws the seat map inside a booking, so for sessions in the next SEATS_WINDOW we
+walk the guest flow the way a browser does, read the map, and abandon the booking:
+
+    GET /booking/<session>             -> /booking/<id>/guest[/processing]   (poll ?json=1 until status 1)
+    GET /booking/<id>/seats/fetch      -> /booking/<id>/seats/processing     (poll again)  -> /seats
+         <td class="seat normal ..."><input type="checkbox" ...>             free
+         <td class="seat sold ..."><input type="checkbox" disabled ...>      taken
+    GET /booking/<id>/abandon          the site's own "Change Showtime"; nothing stays open
+
+Seats are only held when the seat form is POSTed to /allocate, which we never do.
 """
 
 from __future__ import annotations
 
 import html as htmllib
 import re
+import time
 from datetime import date, datetime, timedelta
 from urllib.parse import urljoin
 
@@ -36,6 +48,8 @@ RUNTIME = re.compile(r"(\d+)\s*min", re.I)
 RATING = re.compile(r"^(G|PG|PG\d{1,2}|\d{1,2}\+|R\d*|TBC|E)$", re.I)
 LANGS = {"english": "EN", "arabic": "AR", "french": "FR", "hindi": "HI", "turkish": "TR",
          "korean": "KO", "japanese": "JA", "spanish": "ES", "russian": "RU", "malayalam": "ML", "tamil": "TA"}
+SEATS_WINDOW = timedelta(hours=12)
+SEAT_CELL = re.compile(r'<td class="(seat\b[^"]*)"[^>]*>(.*?)</td>', re.S)
 DATE_TEXT = re.compile(r"(\d{1,2})\s+([A-Za-z]{3,9})\.?,?\s+(\d{4})")
 
 
@@ -180,6 +194,49 @@ def parse_coming_soon(html: str, today: date) -> list[ComingSoon]:
     return out
 
 
+def parse_seats_left(html: str) -> int | None:
+    """Free seats on a VOX seat map, or None if there's no seat map on the page."""
+    free = seats = 0
+    for cls, inner in SEAT_CELL.findall(html):
+        classes = cls.split()
+        checkbox = re.search(r"<input[^>]*type=\"checkbox\"[^>]*>", inner)
+        if "blank" in classes or not checkbox:
+            continue
+        seats += 1
+        if "sold" not in classes and "disabled" not in checkbox.group(0):
+            free += 1
+    return free if seats else None
+
+
+def _settle(client, resp, base: str, step: str, sleep, polls: int):
+    """Follow a '<step>/processing' page the way the site's own script does: poll until status 1, then go."""
+    for _ in range(polls):
+        if not str(resp.url).split("#")[0].endswith(f"/{step}/processing"):
+            return resp
+        sleep(2)
+        data = client.get(f"{base}/{step}/processing?json=1").json()["data"]
+        if data["status"] < 0:
+            raise RuntimeError(f"VOX {step} step failed: {data.get('error')}")
+        if data["status"] == 1:
+            resp = client.get(urljoin(BASE, data["url"]))
+    raise TimeoutError(f"VOX {step} step never finished")
+
+
+def guest_seats_left(client, booking_url: str, sleep=time.sleep, polls: int = 15) -> int | None:
+    """Open the booking as a guest, count free seats, abandon the booking. Only GETs."""
+    resp = client.get(booking_url)
+    url = str(resp.url)
+    if "/guest" not in url:          # e.g. /booking/error/PERFORMANCE_UNAVAILABLE
+        return None
+    base = url[:url.index("/guest")]
+    try:
+        _settle(client, resp, base, "guest", sleep, polls)
+        seats = _settle(client, client.get(f"{base}/seats/fetch"), base, "seats", sleep, polls)
+        return parse_seats_left(seats.text)
+    finally:
+        client.get(f"{base}/abandon?success_url=%2Fshowtimes")
+
+
 class VoxScraper(Scraper):
     chain = "vox"
 
@@ -195,6 +252,7 @@ class VoxScraper(Scraper):
             shows, warnings = parse_day(html, day)
             result.showtimes.extend(shows)
             result.warnings.extend(warnings)
+        self.fill_seats(result)
         try:
             soon = self.fetcher.get(f"{BASE}/movies/comingsoon").text
             showing = {s.raw_title.lower() for s in result.showtimes}
@@ -202,3 +260,19 @@ class VoxScraper(Scraper):
         except Exception as e:
             result.warnings.append(f"coming soon page failed: {e}")
         return result
+
+    def fill_seats(self, result: ScrapeResult, now: datetime | None = None) -> None:
+        now = now or datetime.now(BEIRUT)
+        soon = [s for s in result.showtimes if s.booking_url and now < s.starts_at <= now + SEATS_WINDOW]
+        failed = 0
+        for s in soon:
+            time.sleep(self.fetcher.delay)
+            try:
+                s.seats_left = guest_seats_left(self.fetcher.client, s.booking_url)
+            except Exception:
+                failed += 1
+                continue
+            if s.seats_left == 0:
+                s.sold_out = True
+        if failed:
+            result.warnings.append(f"seat maps: {failed} of {len(soon)} didn't load")
