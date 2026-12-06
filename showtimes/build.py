@@ -104,6 +104,10 @@ def _merge_info(film: dict, s: Showtime | ComingSoon) -> None:
         film["titles"].append(raw)
     for attr, fkey in (("runtime", "runtime"), ("poster_url", "cinema_poster"), ("age_rating", "age_rating")):
         val = getattr(s, attr, None)
+        if fkey == "cinema_poster" and film.get(fkey) and not str(film[fkey]).startswith("http"):
+            film[fkey] = None   # repair an earlier relative URL
+        if fkey == "cinema_poster" and val and not str(val).startswith("http"):
+            continue
         if val and not film.get(fkey):
             film[fkey] = val
     genres = getattr(s, "genres", None)

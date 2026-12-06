@@ -13,7 +13,7 @@ from __future__ import annotations
 import json
 import re
 from datetime import date, datetime, timedelta, timezone
-from urllib.parse import urljoin
+from urllib.parse import parse_qs, urljoin, urlparse
 
 from selectolax.lexbor import LexborHTMLParser
 
@@ -149,6 +149,16 @@ def _release_date(text: str, today: date) -> date | None:
     return None
 
 
+def _unwrap_image(src: str | None) -> str | None:
+    """Their Next.js image proxy wraps the real URL: /_next/image?url=https%3A%2F%2Fapi...&w=1080"""
+    if not src:
+        return None
+    if "/_next/image" in src:
+        real = parse_qs(urlparse(src).query).get("url", [None])[0]
+        return real if real and real.startswith("http") else None
+    return urljoin(BASE, src)
+
+
 def parse_upcoming(html: str, today: date | None = None) -> list[ComingSoon]:
     today = today or datetime.now(BEIRUT).date()
     tree = LexborHTMLParser(html)
@@ -167,7 +177,7 @@ def parse_upcoming(html: str, today: date | None = None) -> list[ComingSoon]:
             chain="cinemacity",
             raw_title=title,
             release_date=_release_date(badge.text() if badge else "", today),
-            poster_url=img.attributes.get("src") if img else None,
+            poster_url=_unwrap_image(img.attributes.get("src")) if img else None,
             source_url=urljoin(BASE, card.attributes.get("href", "")),
             genres=[g for g in genres if g],
         ))
