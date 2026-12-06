@@ -1,7 +1,7 @@
 """VOX Cinemas, City Centre Beirut.
 
 VOX hangs on plain HTTP clients coming from cloud servers, but answers a Chrome TLS fingerprint
-(scripts/vox_probe.py), so it is fetched through curl_cffi. The page is plain server-rendered HTML:
+(a GitHub runner probe got HTTP 200 that way, plain httpx timed out), so it is fetched through curl_cffi. The page is plain server-rendered HTML:
 
     /showtimes?d=YYYYMMDD     one page per day; the day picker lists every published date
     <article>

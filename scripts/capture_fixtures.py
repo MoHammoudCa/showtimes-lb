@@ -1,6 +1,6 @@
 """Download sample pages from every cinema site into tests/fixtures/.
 
-Runs in GitHub Actions (or on your Mac) so the scrapers can be written and tested against
+Run it from the project folder so the scrapers can be written and tested against
 real pages. It also records the HTTP status of each request in tests/fixtures/_report.json,
 which tells us quickly whether a site blocks cloud servers.
 

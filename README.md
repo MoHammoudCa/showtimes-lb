@@ -44,7 +44,7 @@ pytest
 - **A film got matched wrong, or two films didn't merge:** add a line to `config/aliases.yaml`.
 - **Add or hide a branch:** edit `config/cinemas.yaml` (`active: false` hides it).
 - **A cinema redesigned its site:** the status page will show it as `suspicious` or `error`. Run the
-  "Capture fixtures" workflow to grab fresh pages, then fix the scraper in `showtimes/scrapers/`.
+  `python scripts/capture_fixtures.py` to grab fresh pages, then fix the scraper in `showtimes/scrapers/`.
 
 ## Secrets
 
