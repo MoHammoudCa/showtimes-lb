@@ -27,7 +27,7 @@ from urllib.parse import urljoin
 from selectolax.lexbor import LexborHTMLParser
 
 from .. import BEIRUT
-from ..config import cinema_by_source_name, normalise_format
+from ..config import cinema_by_source_name, is_hidden_branch, normalise_format
 from ..models import ComingSoon, ScrapeResult, Showtime
 from .base import Scraper
 
@@ -106,7 +106,8 @@ def parse_movie_page(html: str, movie: dict, today: date | None = None) -> tuple
             continue
         cinema = cinema_by_source_name("grand", branch)
         if cinema is None:
-            warnings.append(f"unknown Grand branch {branch!r}")
+            if not is_hidden_branch("grand", branch):
+                warnings.append(f"unknown Grand branch {branch!r}")
             continue
 
         for a in block.css("a.time-search-element"):

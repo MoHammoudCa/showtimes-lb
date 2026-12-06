@@ -52,15 +52,14 @@ def test_grand_movie_page_showtimes():
     now, _ = grand.parse_listing(read("grand/home.html"))
     movie = next(m for m in now if "violent-night-2" in m["url"])
     shows, warnings = grand.parse_movie_page(read("grand/follow_3.html"), movie)
-    assert not warnings
-    assert {s.cinema for s in shows} >= {"grand-abc-achrafieh", "grand-abc-dbayeh", "grand-abc-verdun", "grand-las-salinas"}
+    assert not warnings   # Las Salinas is on the page but hidden in cinemas.yaml: skipped without a warning
+    assert {s.cinema for s in shows} >= {"grand-abc-achrafieh", "grand-abc-dbayeh", "grand-abc-verdun"}
+    assert "grand-las-salinas" not in {s.cinema for s in shows}
     first = min(shows, key=lambda s: (s.starts_at, s.cinema))
     assert first.starts_at.tzinfo is not None
     achrafieh = [s for s in shows if s.cinema == "grand-abc-achrafieh" and s.starts_at.date() == date(2026, 12, 6)]
     assert [s.starts_at.strftime("%H:%M") for s in sorted(achrafieh, key=lambda s: s.starts_at)] == ["14:15", "17:00", "19:15", "22:00"]
     assert achrafieh[0].booking_url.startswith("https://leb.grandcinemasme.com/sponsor/")
-    # Las Salinas sells at the counter only
-    assert all(s.booking_url is None for s in shows if s.cinema == "grand-las-salinas")
 
 
 # ---------------------------------------------------------------- Cinemacity

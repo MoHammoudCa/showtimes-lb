@@ -51,19 +51,25 @@ def cinemas(include_inactive: bool = False) -> list[Cinema]:
     return out if include_inactive else [c for c in out if c.active]
 
 
-def cinemas_for_chain(chain: str) -> list[Cinema]:
-    return [c for c in cinemas() if c.chain == chain]
+def cinemas_for_chain(chain: str, include_inactive: bool = False) -> list[Cinema]:
+    return [c for c in cinemas(include_inactive) if c.chain == chain]
 
 
-def cinema_by_source_name(chain: str, source_name: str) -> Cinema | None:
+def cinema_by_source_name(chain: str, source_name: str, include_inactive: bool = False) -> Cinema | None:
     """Find a branch from the name the chain's site uses. Loose match: case and spacing don't matter,
     and either side may contain the other ("ABC Verdun" vs "Grand ABC Verdun")."""
     wanted = " ".join(source_name.lower().split())
-    for c in cinemas_for_chain(chain):
+    for c in cinemas_for_chain(chain, include_inactive):
         mine = c.source_name.lower()
         if wanted == mine or mine in wanted or wanted in mine:
             return c
     return None
+
+
+def is_hidden_branch(chain: str, source_name: str) -> bool:
+    """A branch we know but switched off (active: false): skip it quietly instead of warning."""
+    c = cinema_by_source_name(chain, source_name, include_inactive=True)
+    return c is not None and not c.active
 
 
 @lru_cache

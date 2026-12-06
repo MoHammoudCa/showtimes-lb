@@ -79,7 +79,7 @@ cinemas:
     city: Enfeh
     address: Las Salinas Mall, Enfeh
     phone: "+961 6 540 970"
-    active: true
+    active: false   # not wanted on the site
 
   - slug: grand-abc-dbayeh
     chain: grand

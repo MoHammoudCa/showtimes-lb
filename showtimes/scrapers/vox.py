@@ -36,7 +36,7 @@ from urllib.parse import urljoin
 from selectolax.lexbor import LexborHTMLParser
 
 from .. import BEIRUT
-from ..config import cinema_by_source_name, normalise_format
+from ..config import cinema_by_source_name, is_hidden_branch, normalise_format
 from ..http import Fetcher
 from ..models import ComingSoon, ScrapeResult, Showtime
 from .base import Scraper
@@ -120,7 +120,8 @@ def parse_day(html: str, day: date, now: datetime | None = None) -> tuple[list[S
             branch = _clean(heading.text())
             cinema = cinema_by_source_name("vox", branch)
             if cinema is None:
-                warnings.append(f"unknown VOX branch {branch!r}")
+                if not is_hidden_branch("vox", branch):
+                    warnings.append(f"unknown VOX branch {branch!r}")
                 continue
             listing = heading.next
             while listing is not None and listing.tag not in ("ol", "ul"):
