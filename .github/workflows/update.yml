@@ -2,7 +2,7 @@ name: Update showtimes
 
 on:
   schedule:
-    - cron: "7 * * * *"        # every hour, at :07 (on the hour GitHub is busiest and runs start late)
+    - cron: "7 */1 * * *"      # every hour, at :07 (on the hour GitHub is busiest and runs start late)
   push:
     branches: [main]
     paths:
