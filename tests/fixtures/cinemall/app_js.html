@@ -1,0 +1,185 @@
+/* CineMall — plain browser JS (no build step, no dependencies). */
+(function () {
+    'use strict';
+
+    /* Mobile navigation toggle. */
+    function initMobileMenu() {
+        var toggle = document.querySelector('[data-mobile-menu-toggle]');
+        var menu = document.querySelector('[data-mobile-menu]');
+        if (!toggle || !menu) return;
+
+        toggle.addEventListener('click', function () {
+            menu.classList.toggle('is-open');
+        });
+    }
+
+    /* Generic "pick one button, show one panel" tab switcher (home page). */
+    function initMovieTabs() {
+        var root = document.querySelector('[data-movie-tabs]');
+        if (!root) return;
+
+        var buttons = root.querySelectorAll('[data-tab]');
+        var panels = root.querySelectorAll('[data-panel]');
+
+        buttons.forEach(function (button) {
+            button.addEventListener('click', function () {
+                var target = button.dataset.tab;
+
+                buttons.forEach(function (b) {
+                    b.classList.toggle('is-active', b === button);
+                });
+                panels.forEach(function (panel) {
+                    panel.classList.toggle('is-hidden', panel.dataset.panel !== target);
+                });
+            });
+        });
+    }
+
+    /* Home hero slider — cycles the highlighted films, like the old home slider. */
+    function initHeroSlider() {
+        var root = document.querySelector('[data-hero]');
+        if (!root) return;
+
+        var slides = root.querySelectorAll('[data-hero-slide]');
+        if (slides.length < 2) return;
+
+        var dots = root.querySelectorAll('[data-hero-dot]');
+        var current = 0;
+        var timer = null;
+
+        function show(index) {
+            current = (index + slides.length) % slides.length;
+            slides.forEach(function (slide, i) {
+                slide.classList.toggle('is-active', i === current);
+            });
+            dots.forEach(function (dot, i) {
+                dot.classList.toggle('is-active', i === current);
+            });
+        }
+
+        function start() {
+            stop();
+            timer = window.setInterval(function () {
+                show(current + 1);
+            }, 6000);
+        }
+
+        function stop() {
+            if (timer) window.clearInterval(timer);
+        }
+
+        var prev = root.querySelector('[data-hero-prev]');
+        var next = root.querySelector('[data-hero-next]');
+        if (prev) prev.addEventListener('click', function () { show(current - 1); start(); });
+        if (next) next.addEventListener('click', function () { show(current + 1); start(); });
+        dots.forEach(function (dot, i) {
+            dot.addEventListener('click', function () { show(i); start(); });
+        });
+
+        root.addEventListener('mouseenter', stop);
+        root.addEventListener('mouseleave', start);
+
+        start();
+    }
+
+    /*
+     * Movie showtimes.
+     *
+     * Ports the AJAX behaviour from the legacy templates/ticket.php: request the
+     * film's session list from the Vista SOAP proxy (public/v.php) and render the
+     * times grouped by day.
+     */
+    var DAY_LABELS = {
+        Mon: 'Monday',
+        Tue: 'Tuesday',
+        Wed: 'Wednesday',
+        Thu: 'Thursday',
+        Fri: 'Friday',
+        Sat: 'Saturday',
+        Sun: 'Sunday'
+    };
+
+    function dayCard(day, sessions) {
+        var times = sessions
+            .filter(function (s) {
+                return s && s.sessionTimeFormatted;
+            })
+            .map(function (s) {
+                return '<span class="time">' + s.sessionTimeFormatted + '</span>';
+            })
+            .join('');
+
+        if (!times) return '';
+
+        return (
+            '<div class="day-card">' +
+            '<div class="day-card__label">' +
+            (DAY_LABELS[day] || day) +
+            '</div>' +
+            '<div class="day-card__times">' +
+            times +
+            '</div></div>'
+        );
+    }
+
+    function loadSchedule(root) {
+        var grid = root.querySelector('[data-schedule-grid]');
+        var state = root.querySelector('[data-schedule-state]');
+        var vistaId = root.dataset.vistaId;
+        //var endpoint = root.dataset.scheduleEndpoint || '/v.php';
+        var endpoint = 'https://www.cine-mall.com/v.php'
+
+        function setMessage(message) {
+            if (state) state.textContent = message;
+        }
+
+        if (!vistaId) {
+            setMessage('Schedule will be posted soon.');
+            return;
+        }
+
+        fetch(endpoint + '?function=sessionList&movieId=' + encodeURIComponent(vistaId), {
+            headers: { Accept: 'application/json' }
+        })
+            .then(function (response) {
+                return response.text();
+            })
+            .then(function (text) {
+                var data;
+                try {
+                    data = JSON.parse(text);
+                } catch (e) {
+                    setMessage('Schedule will be posted soon.');
+                    return;
+                }
+
+                var cards = Object.keys(data || {})
+                    .map(function (day) {
+                        var sessions = data[day];
+                        return dayCard(day, Array.isArray(sessions) ? sessions : []);
+                    })
+                    .filter(Boolean)
+                    .join('');
+
+                if (cards) {
+                    grid.innerHTML = cards;
+                } else {
+                    setMessage('Schedule will be posted soon.');
+                }
+            })
+            .catch(function () {
+                setMessage('Showtimes are unavailable right now. Please try again later.');
+            });
+    }
+
+    function initSchedule() {
+        document.querySelectorAll('[data-showtimes]').forEach(loadSchedule);
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        initMobileMenu();
+        initMovieTabs();
+        initHeroSlider();
+        initSchedule();
+    });
+})();
