@@ -6,7 +6,7 @@
    "A Mouse Hunt for Christmas"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2Fgallery%2F1796341522403-amousehuntforchrismas1080x1080.jpg&w=1080&q=75",
+  "cinema_poster": "https://leb.grandcinemasme.com/Media/92c2673b-2844-495e-b1a4-fe65c82bb7c2.jpg",
   "cinema_genres": [
    "Animation"
   ],
@@ -21,7 +21,7 @@
    "Above the Below"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1796340283357-500x706.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "announced_by": {
    "cinemacity": "2026-12-10"
   }
@@ -91,7 +91,7 @@
    "Chickenhare and the Secret of the Groundhog"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1796392647005-500x706.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Animation"
   ],
@@ -120,7 +120,7 @@
    "Double Oh 7"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1796073828830-296x418.jpg&w=1080&q=75",
+  "cinema_poster": "https://leb.grandcinemasme.com/Media/ba5170af-e452-4bdd-8c27-98459cebdd38.jpg",
   "cinema_genres": [
    "Comedy"
   ],
@@ -209,7 +209,7 @@
    "FROSTBITE"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1796506411818-500x706.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Action"
   ],
@@ -282,7 +282,7 @@
    "Jumanji: Open World"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1792619969113-500x706.jpg&w=1080&q=75",
+  "cinema_poster": "https://leb.grandcinemasme.com/Media/aea2525f-8dfa-4392-a42d-0ca900567afe.jpg",
   "cinema_genres": [
    "Action"
   ],
@@ -297,7 +297,7 @@
    "JUMBO"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1795905770315-500x705.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Animation"
   ],
@@ -311,7 +311,7 @@
    "LISTE DE MARIAGE 2"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1796391119057-500x706.jpg&w=1080&q=75",
+  "cinema_poster": "https://leb.grandcinemasme.com/Media/24b08e1d-99a3-4a1b-8fab-ef2c44035b67.jpg",
   "announced_by": {
    "cinemacity": "2026-12-24",
    "grand": null
@@ -328,7 +328,7 @@
    "MAMSOUS"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2Fgallery%2F1795731308793-9x16.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Horror"
   ],
@@ -373,7 +373,7 @@
    "Marsupilami"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1795916152432-500x706.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Adventure"
   ],
@@ -413,7 +413,7 @@
    "Monster Mia"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2Fgallery%2F1793484619858-monster_mia.jpg&w=1080&q=75",
+  "cinema_poster": "https://leb.grandcinemasme.com/Media/d0980759-6917-4512-8451-ce67b85f43f4.jpg",
   "cinema_genres": [
    "Animation"
   ],
@@ -428,7 +428,7 @@
    "NARNIA: THE MAGICIAN'S NEPHEW"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1792068970327-500x706.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Adventure"
   ],
@@ -442,7 +442,7 @@
    "NOVEMBER 1963"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1796390773922-500x706.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Crime"
   ],
@@ -456,7 +456,7 @@
    "PENDULUM"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2Fgallery%2F1796391581251-pendulum_mainposter_667x1000_px.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Horror"
   ],
@@ -470,7 +470,7 @@
    "REMAIN (WB)"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1792875667660-500x706.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Drama"
   ],
@@ -484,7 +484,7 @@
    "RIVER"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1793313223247-500x706.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Horror"
   ],
@@ -515,7 +515,7 @@
    "SIX TO SIX"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1796080570355-500x706.jpg&w=1080&q=75",
+  "cinema_poster": "https://leb.grandcinemasme.com/Media/8bb0dc78-757a-42fe-9437-6b54e2cc3b36.jpg",
   "announced_by": {
    "cinemacity": "2026-12-10",
    "grand": null
@@ -565,7 +565,7 @@
    "Angry Birds 3"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2Fgallery%2F1796339992805-ab3_intl_insta_1080x1350_character_teaser_1sheet_marcello_hernandez_ov.jpg&w=1080&q=75",
+  "cinema_poster": "https://cine-mall.com/images/movies/1713072217180190952026-03-28-03-27-23.jpg",
   "cinema_genres": [
    "Animation"
   ],
@@ -581,7 +581,7 @@
    "THE BEEKEEPER 2"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1792275130005-500x705.jpg&w=1080&q=75",
+  "cinema_poster": "https://cine-mall.com/images/movies/thebeekeeper-9857.jpg",
   "cinema_genres": [
    "Action"
   ],
@@ -637,7 +637,7 @@
    "THE GENTLEMAN"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1796426861700-500x706.jpg&w=1080&q=75",
+  "cinema_poster": "https://leb.grandcinemasme.com/Media/abbc9bbd-8430-4557-9c3e-b568f37ea00d.jpg",
   "cinema_genres": [
    "Action"
   ],
@@ -667,7 +667,7 @@
    "THE NIGHTINGALE"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": "/_next/image?url=https%3A%2F%2Fapi.cinemacitybeirut.com%2Fuploads%2FmoviesThumbnail%2Fminified%2F1795462988723-500x706.jpg&w=1080&q=75",
+  "cinema_poster": null,
   "cinema_genres": [
    "Drama"
   ],
