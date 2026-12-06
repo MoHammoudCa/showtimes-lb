@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-06T12:53:13+00:00",
+ "captured_at": "2026-12-06T12:56:42+00:00",
  "pages": [
   {
    "chain": "vox",
@@ -58,7 +58,7 @@
    "url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
    "status": 200,
    "final_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "bytes": 3277482,
+   "bytes": 3277501,
    "content_type": "text/html; charset=utf-8"
   },
   {
@@ -117,29 +117,11 @@
   },
   {
    "chain": "cinemall",
-   "name": "v_probe_id",
-   "url": "https://www.cine-mall.com/v.php?id=0010003275",
+   "name": "sessions_maserati",
+   "url": "https://www.cine-mall.com/v.php?function=sessionList&movieId=0010003275",
    "status": 200,
-   "final_url": "https://www.cine-mall.com/v.php?id=0010003275",
-   "bytes": 2,
-   "content_type": "application/json"
-  },
-  {
-   "chain": "cinemall",
-   "name": "v_probe_film",
-   "url": "https://www.cine-mall.com/v.php?film=0010003275",
-   "status": 200,
-   "final_url": "https://www.cine-mall.com/v.php?film=0010003275",
-   "bytes": 2,
-   "content_type": "application/json"
-  },
-  {
-   "chain": "cinemall",
-   "name": "v_probe_bare",
-   "url": "https://www.cine-mall.com/v.php",
-   "status": 200,
-   "final_url": "https://www.cine-mall.com/v.php",
-   "bytes": 2,
+   "final_url": "https://www.cine-mall.com/v.php?function=sessionList&movieId=0010003275",
+   "bytes": 2157,
    "content_type": "application/json"
   },
   {
