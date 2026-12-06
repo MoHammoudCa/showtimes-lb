@@ -1,0 +1,121 @@
+# Every cinema the site knows about.
+# `source_name` is how the chain's own website names the branch, used to map scraped rows to a cinema.
+# Set `active: false` to hide a branch without deleting it.
+
+chains:
+  vox:
+    name: VOX Cinemas
+    website: https://lbn.voxcinemas.com
+  grand:
+    name: Grand Cinemas
+    website: https://lb.grandcinemasme.com
+  cinemacity:
+    name: Cinemacity
+    website: https://www.cinemacitybeirut.com
+  cinemall:
+    name: CineMall
+    website: https://cine-mall.com
+  empire:
+    name: Empire Cinemas
+    website: https://www.empire.com.lb
+
+cinemas:
+  - slug: vox-city-centre-beirut
+    chain: vox
+    name: VOX Cinemas City Centre Beirut
+    short_name: VOX City Centre
+    source_name: City Centre Beirut
+    city: Hazmieh
+    address: City Centre Beirut mall, Terrace Level, Hazmieh
+    phone: "+961 1 285 582"
+    active: true
+
+  - slug: grand-abc-verdun
+    chain: grand
+    name: Grand Cinemas ABC Verdun
+    short_name: Grand ABC Verdun
+    source_name: ABC Verdun
+    city: Verdun
+    address: ABC Verdun, Verdun, Beirut
+    phone: null
+    active: true
+
+  - slug: grand-abc-achrafieh
+    chain: grand
+    name: Grand Cinemas ABC Achrafieh
+    short_name: Grand ABC Achrafieh
+    source_name: ABC Achrafieh
+    city: Achrafieh
+    address: ABC Achrafieh, Alfred Naccache Street, near Sassine Square
+    phone: "+961 1 209 109"
+    active: true
+
+  - slug: grand-abc-dbayeh
+    chain: grand
+    name: Grand Cinemas ABC Dbayeh
+    short_name: Grand ABC Dbayeh
+    source_name: ABC Dbayeh
+    city: Dbayeh
+    address: ABC Dbayeh, Dbayeh Highway
+    phone: "+961 4 444 650"
+    active: true
+
+  - slug: grand-las-salinas
+    chain: grand
+    name: Grand Cinemas Las Salinas
+    short_name: Grand Las Salinas
+    source_name: Las Salinas
+    city: Enfeh
+    address: Las Salinas Mall, Enfeh
+    phone: "+961 6 540 970"
+    active: true
+
+  - slug: grand-the-spot-saida
+    chain: grand
+    name: Grand Cinemas The Spot Saida
+    short_name: Grand The Spot Saida
+    source_name: The Spot Saida
+    city: Saida
+    address: The Spot Mall, Saida
+    phone: null
+    active: true
+
+  - slug: cinemacity-beirut-souks
+    chain: cinemacity
+    name: Cinemacity Beirut Souks
+    short_name: Cinemacity Souks
+    source_name: Beirut Souks Cinemacity
+    city: Beirut
+    address: Beirut Souks, Saad Zaghloul Street, Downtown Beirut
+    phone: "+961 1 995 195"
+    active: true
+
+  - slug: cinemall-dbayeh
+    chain: cinemall
+    name: CineMall Dbayeh
+    short_name: CineMall
+    source_name: CineMall
+    city: Dbayeh
+    address: Le Mall, Dbayeh Highway
+    phone: "+961 4 444 399"
+    active: true
+
+  - slug: empire-premiere-sodeco
+    chain: empire
+    name: Empire Premiere Sodeco
+    short_name: Empire Sodeco
+    source_name: Sodeco
+    city: Achrafieh
+    address: Sodeco Square, Achrafieh
+    phone: null
+    active: true
+
+  - slug: empire-the-spot-choueifat
+    chain: empire
+    name: Empire The Spot Choueifat
+    short_name: Empire Choueifat
+    source_name: Choueifat
+    city: Choueifat
+    address: The Spot Mall, Old Saida Road, Choueifat
+    phone: "+961 76 487 974"
+    active: true

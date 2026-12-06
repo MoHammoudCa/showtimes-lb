@@ -1,0 +1,6 @@
+# Manual fixes for films the matcher gets wrong.
+# Left side: the title exactly as a cinema writes it. Right side: the film slug it should belong to.
+# Example:
+#   "Mar Charbel Movie": charbel-the-movie-2026
+
+aliases: {}
