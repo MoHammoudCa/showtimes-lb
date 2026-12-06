@@ -38,7 +38,7 @@ jobs:
 
       - name: Scrape cinemas
         if: github.event_name != 'push'
-        # VOX blocks cloud servers, so it usually fails here and the Mac fallback picks it up.
+        # VOX hangs on plain httpx from here, so its scraper goes through curl_cffi (Chrome fingerprint).
         run: python -m showtimes scrape
 
       - name: Build site

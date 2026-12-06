@@ -7,7 +7,7 @@ same film across chains, and publishes a fast static site on GitHub Pages.
 
 | Chain | Branches | Where it's scraped from |
 |---|---|---|
-| VOX Cinemas | City Centre Beirut | Mac (VOX blocks cloud servers) |
+| VOX Cinemas | City Centre Beirut | GitHub Actions (via curl_cffi, Mac fallback as backup) |
 | Grand Cinemas | ABC Verdun, ABC Achrafieh, ABC Dbayeh, Las Salinas, The Spot Saida | GitHub Actions |
 | Cinemacity | Beirut Souks | GitHub Actions |
 | CineMall | Dbayeh | GitHub Actions |

@@ -1,7 +1,7 @@
 """VOX Cinemas, City Centre Beirut.
 
-VOX blocks cloud servers (requests just hang), so in practice this one runs from the Mac
-fallback job. The page itself is plain server-rendered HTML:
+VOX hangs on plain HTTP clients coming from cloud servers, but answers a Chrome TLS fingerprint
+(scripts/vox_probe.py), so it is fetched through curl_cffi. The page is plain server-rendered HTML:
 
     /showtimes?d=YYYYMMDD     one page per day; the day picker lists every published date
     <article>
@@ -16,6 +16,7 @@ fallback job. The page itself is plain server-rendered HTML:
 
 from __future__ import annotations
 
+import html as htmllib
 import re
 from datetime import date, datetime, timedelta
 from urllib.parse import urljoin
@@ -24,6 +25,7 @@ from selectolax.lexbor import LexborHTMLParser
 
 from .. import BEIRUT
 from ..config import cinema_by_source_name, normalise_format
+from ..http import Fetcher
 from ..models import ComingSoon, ScrapeResult, Showtime
 from .base import Scraper
 
@@ -44,7 +46,7 @@ def _clean(text: str | None) -> str:
 def parse_dates(html: str, today: date) -> list[date]:
     """Every date offered in the day picker, today included."""
     found = {today}
-    for d in DATE_PARAM.findall(html):
+    for d in DATE_PARAM.findall(htmllib.unescape(html)):   # the live page writes ?d&#x3D;20261207
         try:
             found.add(datetime.strptime(d, "%Y%m%d").date())
         except ValueError:
@@ -180,6 +182,9 @@ def parse_coming_soon(html: str, today: date) -> list[ComingSoon]:
 
 class VoxScraper(Scraper):
     chain = "vox"
+
+    def __init__(self, fetcher: Fetcher | None = None):
+        super().__init__(fetcher or Fetcher(impersonate="chrome"))
 
     def fetch(self) -> ScrapeResult:
         result = ScrapeResult(chain=self.chain)

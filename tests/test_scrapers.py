@@ -95,3 +95,19 @@ def test_vox_dates_and_coming_soon():
     assert vox.parse_dates(read("vox/sample_day.html"), date(2026, 12, 6))[-1] == date(2026, 12, 29)
     soon = vox.parse_coming_soon(read("vox/sample_coming_soon.html"), date(2026, 12, 6))
     assert soon[0].raw_title == "Six to Six" and soon[0].release_date == date(2026, 12, 10)
+
+
+def test_vox_live_page_from_cloud():
+    """probe_cffi.html is what curl_cffi got from a GitHub runner; the live page escapes '=' as &#x3D;."""
+    html = read("vox/probe_cffi.html")
+    days = vox.parse_dates(html, date(2026, 12, 6))
+    assert date(2026, 12, 7) in days and days[-1] == date(2026, 12, 29)
+    shows, warnings = vox.parse_day(html, date(2026, 12, 6))
+    assert not warnings and len(shows) >= 20
+
+
+def test_vox_fetches_like_a_browser():
+    # VOX hangs on plain httpx from cloud servers but answers a Chrome TLS fingerprint
+    scraper = vox.VoxScraper()
+    assert scraper.fetcher.impersonate == "chrome"
+    scraper.fetcher.close()

@@ -21,7 +21,8 @@ festivals or accounts.
 ## How data stays fresh
 - GitHub Actions scrapes daily at 04:00 Beirut (hourly is a one-line change), builds the site and deploys
   it to GitHub Pages.
-- VOX blocks cloud servers, so a launchd job on the Mac scrapes any chain without a good run in the
+- VOX hangs on plain HTTP clients from cloud servers, so its scraper impersonates Chrome with curl_cffi.
+  As a backup, a launchd job on the Mac scrapes any chain without a good run in the
   last 26 hours and pushes the data. The push triggers a rebuild.
 - A scrape that comes back nearly empty never replaces good data. The status page shows every run.
 
