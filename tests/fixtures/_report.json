@@ -1,0 +1,131 @@
+{
+ "captured_at": "2026-12-06T12:43:25+00:00",
+ "pages": [
+  {
+   "chain": "vox",
+   "name": "showtimes_today",
+   "url": "https://lbn.voxcinemas.com/showtimes",
+   "error": "ReadTimeout: The read operation timed out"
+  },
+  {
+   "chain": "vox",
+   "name": "showtimes_tomorrow",
+   "url": "https://lbn.voxcinemas.com/showtimes?d=20261207",
+   "error": "ReadTimeout: The read operation timed out"
+  },
+  {
+   "chain": "vox",
+   "name": "coming_soon",
+   "url": "https://lbn.voxcinemas.com/movies/comingsoon",
+   "error": "ReadTimeout: The read operation timed out"
+  },
+  {
+   "chain": "vox",
+   "name": "whats_on",
+   "url": "https://lbn.voxcinemas.com/movies/whatson",
+   "error": "ReadTimeout: The read operation timed out"
+  },
+  {
+   "chain": "grand",
+   "name": "home",
+   "url": "https://leb.grandcinemasme.com/en",
+   "status": 200,
+   "final_url": "https://leb.grandcinemasme.com/en",
+   "bytes": 132252,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "cinemacity",
+   "name": "schedules",
+   "url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
+   "status": 200,
+   "final_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
+   "bytes": 3277482,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "cinemacity",
+   "name": "upcoming",
+   "url": "https://www.cinemacitybeirut.com/en/upcoming",
+   "status": 200,
+   "final_url": "https://www.cinemacitybeirut.com/en/upcoming",
+   "bytes": 114435,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "cinemacity",
+   "name": "now_showing",
+   "url": "https://www.cinemacitybeirut.com/en/now-showing",
+   "status": 200,
+   "final_url": "https://www.cinemacitybeirut.com/en/now-showing",
+   "bytes": 107419,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "cinemall",
+   "name": "home",
+   "url": "https://cine-mall.com/",
+   "status": 200,
+   "final_url": "https://cine-mall.com/",
+   "bytes": 18817,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "empire",
+   "name": "home",
+   "url": "https://www.empire.com.lb/",
+   "error": "ConnectError: [Errno 111] Connection refused"
+  },
+  {
+   "chain": "empire",
+   "name": "home_bare",
+   "url": "https://empire.com.lb/",
+   "error": "ConnectError: [Errno 111] Connection refused"
+  },
+  {
+   "chain": "grand",
+   "name": "follow_1",
+   "url": "https://leb.grandcinemasme.com/movie/avengers-doomsday/en",
+   "status": 200,
+   "final_url": "https://leb.grandcinemasme.com/movie/avengers-doomsday/en",
+   "bytes": 105787,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "grand",
+   "name": "follow_2",
+   "url": "https://leb.grandcinemasme.com/movie/dune/en",
+   "status": 200,
+   "final_url": "https://leb.grandcinemasme.com/movie/dune/en",
+   "bytes": 59040,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "grand",
+   "name": "follow_3",
+   "url": "https://leb.grandcinemasme.com/movie/violent-night-2/en",
+   "status": 200,
+   "final_url": "https://leb.grandcinemasme.com/movie/violent-night-2/en",
+   "bytes": 101590,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "grand",
+   "name": "follow_4",
+   "url": "https://leb.grandcinemasme.com/movie/spider-man-brand-new-day-re-release/en",
+   "status": 200,
+   "final_url": "https://leb.grandcinemasme.com/movie/spider-man-brand-new-day-re-release/en",
+   "bytes": 105506,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "cinemall",
+   "name": "follow_1",
+   "url": "https://pass.moviegoers.me/",
+   "status": 200,
+   "final_url": "https://pass.moviegoers.me/",
+   "bytes": 10505,
+   "content_type": "text/html; charset=utf-8"
+  }
+ ]
+}

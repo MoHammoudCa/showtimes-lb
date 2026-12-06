@@ -1,0 +1,2284 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grand Cinemas</title>
+    <!-- Font Awesome -->
+
+
+    <link rel="icon" href="/img/placeholder.png" />
+    <link rel="stylesheet" href="/css/materialize.css" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.0/jquery.min.js"></script>
+
+        <link rel="stylesheet" href="/css/site.min.css?v=oQZiUvlYepAqYfOfL0xIfy7dv7dSVj1nW3cJ4Ho9GfM" async />
+    <style>
+        .languageradio:checked + span:after, .languageradio.with-gap:checked + span:before, .languageradio.with-gap:checked + span:after {
+            border: 2px solid #A649EA;
+        }
+        .languageradio:checked + span:after, .languageradio.with-gap:checked + span:after {
+            background-color: #A649EA;
+        }
+        .trailermodal {
+            top: 0px !important;
+            width: 100vw;
+            height: 100vh;
+            max-height: unset;
+            background-color: black !important;
+            overflow: hidden;
+        }
+        #languagesmodal {
+            width: 100vw;
+            height: 100vh;
+            top: 0px !important;
+            max-height: unset !important
+        }
+
+            #languagesmodal .login-alert {
+                border: 0px;
+                height: 100vh;
+            }
+
+        .langcontainer {
+            height: 100%;
+            display: table;
+        }
+
+        .langrow {
+            margin-top: 0;
+            margin-bottom: 0px;
+            height: 100%;
+            display: table-cell;
+            vertical-align: middle;
+        }
+    .outbtn {
+        border: 1px solid #A952E8 !important;
+        border-radius: 30px !important;
+        color: white !important;
+        background-color: transparent !important;
+        text-transform:initial !important
+    }
+    .dropdown-content li.selected {
+        font-weight: bold !important;
+        background-color: white !important;
+    }
+
+    body.keyboard-focused .dropdown-content li:focus {
+        background-color: white !important;
+    }
+
+    .dropdown-content li:hover {
+        background-color: #A952E8 !important;
+        color: white !important
+    }
+    .dropdown-content li:hover a {
+        background-color: #A952E8 !important;
+        color: white !important
+    }
+
+
+        .dropdown-content li:hover span {
+            color: white !important;
+            background-color: #A952E8;
+        }
+
+    .select-dropdown li.disabled, .select-dropdown li.disabled > span, .select-dropdown li.optgroup {
+        color: rgba(0, 0, 0, 0.3) !important;
+        background-color: transparent !important;
+    }
+    .content {
+        background-color:#0D0017;
+        width: 100% !important;
+        padding-left: 75px;
+        padding-right: 75px;
+    }
+        footer .content {
+            background-color:transparent;
+        }
+    .nav-wrapper {
+        background-color: #19002E;
+    }
+    nav ul a {
+        color:white;
+        font-size:15px !important
+    }
+    .home-select {
+        border: unset !important;
+        color: white !important;
+        display: initial !important;
+        background-color: #0D0017 !important;
+    }
+    .tab a {
+        color: white !important;
+    }
+     .tabs{
+        /*background-color: rgba(246, 178, 181, 0.2);*/
+        background-color: #0D0017 !important;
+        /* border-top-left-radius: 20px;*/
+        outline: none;
+    }
+    .section-title {
+        color: white !important;
+    }
+    .section-description {
+        color:white;
+    }
+    .movie-desc {
+        color: white;
+    }
+    .cast {
+        color:white;
+    }
+    .director {
+        color: white;
+    }
+    .movie-details {
+        color:white;
+    }
+    .search-row {
+        color:white;
+    }
+    .selection-col{
+        color:white;
+    }
+    .play-trailertxt {
+       color: white;
+    }
+    .login-alert {
+         background-color:#0D0017 !important;
+    }
+    #login-alert {
+         background-color:#0D0017 !important;
+    }
+    .login-alert-title {
+        color:white;
+    }
+     .registernow{
+        color:white;
+    }
+    .identityinput{
+        color:white !important
+    }
+    .iframetrailer {
+        border: none;
+        width: 100%;
+        height: 100vh !important;
+        padding: 0px;
+        margin: 0px
+    }
+    .dropdown-trigger {
+        padding: 0 5px !important
+    }
+    /* Loading Icon */
+        .loading-wrapper {
+            position: fixed;
+            width: 99.9vw;
+            height: 100vh;
+            top: 0px;
+            background-color: #0D0017;
+            color: white;
+            z-index: 999999999;
+            display: table;
+        }
+
+        .loading {
+            width: 200px;
+            height: 100%;
+            display: table-cell;
+            /* margin: calc((100vh - 72px)/4) auto; */
+            vertical-align: middle;
+            width: 100%;
+            text-align: center;
+        }
+
+    .loading__ring {
+        position: absolute;
+        width: 100px;
+        height: 100px;
+    }
+
+        .loading__ring:first-child {
+            -webkit-transform: skew(30deg, 20deg);
+            transform: skew(30deg, 20deg);
+        }
+
+        .loading__ring:last-child {
+            -webkit-transform: skew(-30deg, -20deg) scale(-1, 1);
+            transform: skew(-30deg, -20deg) scale(-1, 1);
+        }
+
+            .loading__ring:last-child svg {
+                -webkit-animation-delay: -0.5s;
+                animation-delay: -0.5s;
+            }
+
+        .loading__ring svg {
+            -webkit-animation: rotate 1s linear infinite;
+            animation: rotate 1s linear infinite;
+            fill: rgba(0, 0, 0, 0.2);
+        }
+        @media(max-width:992px) {
+            .poweredby{
+                float:left
+            }
+            #languagesmodal{
+                width:100vw;
+                height:100vh;
+                top:0px !important;
+                max-height:unset !important
+            }
+                #languagesmodal .login-alert {
+                    border: 0px;
+                    height: 100vh;
+                }
+                .langcontainer{
+                    height:100%;
+                    display:table;
+                }
+            .langrow {
+                margin-top: 0;
+                margin-bottom: 0px;
+                height: 100%;
+                display: table-cell;
+                vertical-align: middle;
+            }
+        }
+    @media(max-width:776px) {
+        .identityinput{
+             width:90vw !important;
+         }
+     }
+    </style>
+    
+</head>
+<body>
+    <div class="loading-wrapper">
+        <div class="loading">
+
+            <img src="/img/loading.gif" loading="lazy" style="width:200px;margin:auto;" /><br /><center><h6>Loading...</h6></center>
+
+        </div>
+    </div>
+    <header>
+        <nav>
+            <div class="nav-wrapper">
+
+                <a class="brand-logo" href="/en"><img class="logoImg" src="/img/GC_logo.png" style="height:60px" /></a>
+                <a href="#" data-target="mobile-demo" style="margin:0px" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                <ul id="nav-mobile" class="left hide-on-med-and-down" style="margin-left:250px !important">
+
+                            <li class="headerlink"><b><a class="active" href="/en">Home</a></b></li>
+                            <li class="headerlink"><b><a class="" href="/Experiences/en">Experiences</a></b></li>
+                            <li class="headerlink"><b><a class="" href="/Offers/en">Offers</a></b></li>
+                                <li class="about-ul headerlink"><a class="" href="/aboutus/en">About Us</a></li>
+                                <li class="headerlink"><a class="" href="/aboutus/en#contactus">Contact Us</a></li>
+                </ul>
+                    <ul class="hide-on-med-and-down">
+
+                            <li class="reglog-ul"><a class="registerButton waves-effect waves-light btn" style="margin:0px" href="/Identity/Account/Register/en">Register</a></li>
+                            <li class="reglog-ul"><a class="loginButton modal-trigger" href="/Identity/Account/Login/en">Login</a></li>
+
+                        <li class="reglog-ul"><a class="dropdown-trigger" href="#!" data-target="dropdown1">English<i class="material-icons right">arrow_drop_down</i></a></li>
+                    </ul>
+                <!-- Dropdown Structure -->
+
+                <ul id='dropdown1' class='dropdown-content'>
+                        <li><a style="cursor:pointer" onclick="ChangeLanguage('/en', 'en')">English</a></li>
+                </ul>
+                <ul id='dropdown3' class='dropdown-content'>
+                    <li><a title="My Profile" class="black-text" onclick="" href="/Identity/Account/Manage/en">My Profile</a></li>
+                    <li><a class="black-text" onclick="" href="/order-history/en">Order History</a></li>
+                    <li><a href="/Identity/Account/Logout/en" class="black-text">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+        <ul class="sidenav" id="mobile-demo" style="z-index: 999999">
+            <li><a class="brand-logo" style="text-align:center;margin-bottom:15px" href="/en"><img class="logoImg" src="/img/GC_logo.png" style="height:60px" /></a></li>
+            <li><h5 style="padding: 20px 32px 0 32px; color: #9d9898">Menu</h5></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="color:#A952E8" href="/en">Home</a></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="" href="/Experiences/en">Experiences</a></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="" href="/Offers/en">Offers</a></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="" href="/aboutus/en">About Us</a></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="" href="/aboutus/en#contactus">Contact Us</a></li>
+            <li><h5 style="padding: 20px 32px 0 32px; color: #9d9898">Language</h5></li>
+                <li><a style="color:#A952E8" onclick="ChangeLanguage('/en', 'en')">English</a></li>
+                <li class="reglog-ul"><a class="registerButton waves-effect waves-light btn" style="margin:0px;width:80%;margin:auto" href="/Identity/Account/Register/en">Register</a></li>
+                <li class="reglog-ul"><a class=" loginButton outbtn waves-effect waves-light btn" style="width: 80%; margin: auto;margin-top:10px" href="/Identity/Account/Login/en">Login</a></li>
+        </ul>
+        <ul id='dropdown2' class='dropdown-content'>
+                <li><a style="cursor:pointer" class="black-text" onclick="ChangeLanguage('/en', 'en')">English</a></li>
+        </ul>
+        <ul id='dropdown4' class='dropdown-content'>
+            <li><a class="black-text" onclick="" href="/Identity/Account/Manage">My Profile</a></li>
+            <li><a href="#" class="black-text" onclick="">Order History</a></li>
+            <li><a onclick="Logout();" class="black-text">Logout</a></li>
+        </ul>
+    </header>
+
+    <style>
+
+    .filterselection{
+        width:900px;
+        max-width:100%
+    }
+    .filtertable {
+        width: 100%
+    }
+    .filtertable tr{
+        border-bottom:0px
+    }
+        .filtertable td {
+            padding:0px;
+            width:25px;
+        }
+    .item {
+        position: relative;
+        width: 100%;
+        overflow: hidden
+    }
+
+        .item img {
+            width: 100%;
+            height: auto;
+            border-radius:unset;
+            border-radius:20px;
+        }
+    .thumbnaila {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius:20px;
+        overflow: hidden;
+    }
+        .item .overlay {
+            position: absolute;
+            background-color: #A649EA;
+            color: white;
+            text-align: center;
+            width: 100%;
+            height: auto;
+            bottom: 0px;
+            padding: 10px;
+            margin: auto;
+            border-bottom-right-radius: 14px;
+            border-bottom-left-radius: 13px;
+            transform: translateY(101%);
+            transition: 0.2s ease-in-out;
+        }
+        .item .overlaycircle {
+        visibility: visible;
+        position: absolute;
+        background-color: #A649EA;
+        color: white;
+        text-align: center;
+        width: 35px;
+        font-weight: 600;
+        height: 35px;
+        line-height: 35px;
+        font-size:12px;
+        top: -30px;
+        right:10px;
+        margin: auto;
+        border-radius: 50px;
+        transform: translateY(101%);
+        transition: 0.2s ease-in-out;
+    }
+
+    .advanceBooking {
+        position: absolute;
+        background-color: #A649EA;
+        color: white;
+        text-align: center;
+        width: 76.5%;
+        height: auto;
+        bottom: 0px;
+        padding: 10px;
+        margin: auto;
+        border-radius: 0 30px 0 0;
+        /* border-bottom-right-radius: 14px;
+            border-bottom-left-radius: 13px;*/
+        /* transform: translateY(101%);
+            transition: 0.2s ease-in-out;*/
+    }
+
+    .item:hover .overlay {
+        transform: translateY(0);
+        -webkit-transform: translateY(0);
+        -moz-transform: translateY(0);
+        -ms-transform: translateY(0);
+        -o-transform: translateY(0);
+    }
+    .item:hover .overlaycircle {
+        visibility: visible;
+        opacity: 1;
+        transition: opacity 4s linear;
+    }
+
+    /*.item:hover .overlaycircle {
+        transform: translateX(-28%);
+        -webkit-transform: translateX(-28%);
+        -moz-transform: translateX(-28%);
+        -ms-transform: translateX(-28%);
+        -o-transform: translateX(-28%);
+    }*/
+
+    @media(max-width:1200px) {
+
+        .thumbnaila {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .item .overlay {
+            position: initial;
+            background-color: transparent;
+            color: white;
+            text-align: center;
+            width: 100%;
+            height: auto;
+            bottom: 0px;
+            padding: 10px;
+            margin: auto;
+            border-bottom-right-radius: 14px;
+            border-bottom-left-radius: 13px;
+            transform: unset;
+            transition: 0.2s ease-in-out;
+        }
+        .movie-hover-title {
+            font-size: 11px;
+            !important;
+            text-align:left !important;
+            padding-top: 0px;
+            margin-bottom: 0px;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+        .movie-hover-genre {
+            text-align:left !important;
+            margin-bottom: 20px;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+        .movie .movie-hover-info {
+            visibility: hidden;
+            display: none
+        }
+        .movie:hover .movie-hover-info {
+            visibility: hidden;
+            display: none
+        }
+    }
+    .welcometext {
+         padding-left:15px;
+    }
+    @media(max-width:992px) {
+
+        .filtertable2 {
+            margin-top: 10px !important;
+            margin-bottom:5px !important
+        }
+        .searchcol{
+            margin:10px 0;
+        }
+        #experiences, #cinemas {
+            left: 5% !important;
+            border-radius: 20px;
+            width: 90% !important;
+        }
+    }
+    @media(max-width:776px)
+    {
+        
+        .welcometext {
+            font-size: 15px !important;
+            padding-left: 15px;
+        }
+        .item .overlaycircle{
+            left:calc(100% - 55px);
+        }
+        .filtertable{
+            margin:auto
+        }
+
+        .filterselection {
+            width: 100%
+        }
+
+        .movie-hover-info{
+            font-size:12px
+        }
+        
+    }
+    .select-wrapper input.select-dropdown {
+        position: relative;
+        cursor: pointer;
+        background-color: transparent;
+        border: 0px !important;
+        outline: none;
+        height: 3rem;
+        line-height: 3rem;
+        width: 90%;
+        font-size: 19px;
+        margin: 0 0 0 0px;
+        padding: 0;
+        display: block;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        z-index: 1;
+        text-overflow: ellipsis;
+        overflow: hidden;
+    }
+    .select-wrapper .caret {
+
+        fill: #A952E8;
+        width:30px;
+        height:30px;
+        right:-10px;
+
+    }
+    .grounded-radiants {
+        position: relative;
+        border1: 5px solid transparent;
+        border-radius1: 35px;
+        background1: linear-gradient(to right, rgb(168,72,235), rgb(255,4,161));
+        background-clip1: padding-box;
+        padding: 0px 0px !important;
+        margin-left:0px !important;
+        margin-right:0px !important;
+        margin-top:-20px;
+        font-size: 12px;
+        color: white;
+        text-transform:initial;
+        /* just to show box-shadow still works fine */
+        box-shadow1: 0 3px 9px black, inset 0 0 9px white;
+        margin-left:20px;
+    }
+
+        /*.grounded-radiants::after {
+            position: absolute;
+            top: 1px;
+            bottom: 0px;
+            left: 1px;
+            right: 0px;
+            background: #0D0017;
+            content: '';
+            z-index: -1;
+            border-radius: 35px;
+            height: calc(100% - 2px);
+            width: calc(100% - 2px);
+        }*/
+       @media(max-width:776px)
+       {
+        .grounded-radiants {
+            font-size: 11px;
+            margin-left:0px;
+            margin-top:0px;
+        }
+        .movietab {
+            width: 30vw
+        }
+            
+       }
+       @media(max-width:500px)
+       {
+        .movietab {
+            width: 50vw
+        } 
+       }
+</style>
+<div class="fullscreen">
+    <div id="banner" style="height:75%;overflow:hidden;">
+        <a style="position:relative;width:100%;height:100%" >
+            <img data-src="/Media/80ea0826-c2fa-4244-b1b5-8e738eb6a305.jpg"  class="lazy hide-on-med-and-down" style="width:100%;">
+            <img data-src="/Media/80ea0826-c2fa-4244-b1b5-8e738eb6a305.jpg" class="lazy hide-on-large-only" style="width:100%;">
+            <div class="caption left-align" style="z-index:9999;left:5%;right:5%" data-id="banner_947951">
+                <div class="slider-title"></div>
+                <div class="slider-desc"></div>
+                <div class="book-play">
+                    <!--<img class="play-trailer" src="~/img/play-trailer.png" /><div class="play-trailertxt">--><!--</div>-->
+                </div>
+            </div>
+            <div style="position:absolute;top:0px;left:0px;width:100%;height:100%; background-image: linear-gradient(to right, rgba(0,0,0,0.5) , transparent);;z-index:999"></div>
+        </a>
+        <a style="position:relative;width:100%;height:100%" >
+            <img data-src="/Media/14c62d65-9fb4-4732-9aee-fa4a6118f7a8.jpg"  class="lazy hide-on-med-and-down" style="width:100%;">
+            <img data-src="/Media/14c62d65-9fb4-4732-9aee-fa4a6118f7a8.jpg" class="lazy hide-on-large-only" style="width:100%;">
+            <div class="caption left-align" style="z-index:9999;left:5%;right:5%" data-id="banner_947952">
+                <div class="slider-title"></div>
+                <div class="slider-desc"></div>
+                <div class="book-play">
+                    <!--<img class="play-trailer" src="~/img/play-trailer.png" /><div class="play-trailertxt">--><!--</div>-->
+                </div>
+            </div>
+            <div style="position:absolute;top:0px;left:0px;width:100%;height:100%; background-image: linear-gradient(to right, rgba(0,0,0,0.5) , transparent);;z-index:999"></div>
+        </a>
+        <a style="position:relative;width:100%;height:100%" href="https://www.google.com" target="_blank">
+            <img data-src="/Media/c86990cf-091c-4b86-b36b-28e500d8637d.jpg"  class="lazy hide-on-med-and-down" style="width:100%;">
+            <img data-src="/Media/c86990cf-091c-4b86-b36b-28e500d8637d.jpg" class="lazy hide-on-large-only" style="width:100%;">
+            <div class="caption left-align" style="z-index:9999;left:5%;right:5%" data-id="banner_947953">
+                <div class="slider-title"></div>
+                <div class="slider-desc"></div>
+                <div class="book-play">
+                    <!--<img class="play-trailer" src="~/img/play-trailer.png" /><div class="play-trailertxt">--><!--</div>-->
+                </div>
+            </div>
+            <div style="position:absolute;top:0px;left:0px;width:100%;height:100%; background-image: linear-gradient(to right, rgba(0,0,0,0.5) , transparent);;z-index:999"></div>
+        </a>
+        
+        
+    </div>
+    <div id="trailerModal" class="modal trailermodal">
+       
+        <div class="modal-content trailer-modalcontent">
+            <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+            <iframe class="iframetrailer" frameborder="0" id="bannertrailer" title="Movie Trailer"></iframe>
+        </div>
+    </div>
+
+
+    <div class="content">
+        <div class="section" style="
+    padding-top: 15px !important;
+    padding-bottom: 0px !important;
+">
+            <div class="section-title welcometext" style="margin-bottom:0px">
+                Welcome<br />
+                    <a class='dropdown-trigger waves-effect grounded-radiants dropdown-filter' href='#' data-target='cinemas'>
+                        <table style="width:auto"><tr style="border-bottom:0px"><td style="padding: 0px; letter-spacing:0px">Cinema :</td><td style="padding: 0px; letter-spacing: 0px"><span id="cinemacontent">ALL</span></td><td style="padding:0px"><i class="material-icons" style="margin-top:4px">keyboard_arrow_down</i></td></tr></table>
+
+
+                    </a>
+                <a class='dropdown-trigger waves-effect grounded-radiants dropdown-filter' href='#' data-target='experiences'>
+                    <table style="width:auto"><tr style="border-bottom:0px"><td style="padding: 0px; letter-spacing: 0px">Movie experience :</td><td style="padding: 0px; letter-spacing: 0px"><span id="expcontent">ALL</span></td><td style="padding: 0px; letter-spacing: 0px"><i class="material-icons" style="margin-top:4px">keyboard_arrow_down</i></td></tr></table>
+
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="section">
+            <div class="row">
+                <div class="col s12">
+                    <ul id="movietabs" class="tabs" >
+                                <li class="tab movietab" onclick="loadLazy();$('html,body').trigger('scroll');"><a href="#movies_1">Now Showing</a></li>
+                                <li class="tab movietab" onclick="loadLazy();$('html,body').trigger('scroll');"><a  href="#movies_2">Coming Soon</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="movies">
+                    <div id="movies_1" class="row moviesrow" style="padding:0px">
+                        <div class="col s12" style="padding:0px">
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD" data-cinemas=",8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/avengers-doomsday/en">
+                                        <img data-src="/Media/9d276748-1143-4b51-855b-aca4d375e6b1.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620530">
+                                        <div class="movie-hover-title center">AVENGERS DOOMSDAY</div>
+                                        <div class="movie-hover-genre center">Action | Adventure |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/avengers-doomsday/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1187" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD" data-cinemas=",5,5,5" data-regions=",1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/dune/en">
+                                        <img data-src="/Media/65700d83-c94b-44d7-8c64-c049b4492d57.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620521">
+                                        <div class="movie-hover-title center">DUNE</div>
+                                        <div class="movie-hover-genre center">Adventure | Sci-Fi | 2 hrs 34 mins mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/dune/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1290" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD" data-cinemas=",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22,22" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/violent-night-2/en">
+                                        <img data-src="/Media/b4cc3b97-2b4c-4110-940e-83c41c44919c.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620522">
+                                        <div class="movie-hover-title center">VIOLENT NIGHT 2</div>
+                                        <div class="movie-hover-genre center">Action | Comedy | 110 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG16
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/violent-night-2/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1289" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD" data-cinemas=",5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,22,22,22,22" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/spider-man-brand-new-day-re-release/en">
+                                        <img data-src="/Media/431d9a3f-5533-4ba6-80b9-baca9dabc13f.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620524">
+                                        <div class="movie-hover-title center">SPIDER-MAN: BRAND NEW DAY (Re-Release)</div>
+                                        <div class="movie-hover-genre center">Action | Adventure | Sci-Fi | 152 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/spider-man-brand-new-day-re-release/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1288" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD" data-cinemas=",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/maserati-the-brothers/en">
+                                        <img data-src="/Media/68f977d6-51f1-4d9e-9721-96272a74041e.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620547">
+                                        <div class="movie-hover-title center">MASERATI: THE BROTHERS</div>
+                                        <div class="movie-hover-genre center">Sport | Drama | 95 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/maserati-the-brothers/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1286" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",VIP,VIP,VIP,VIP,VIP,VIP,VIP,VIP,VIP,VIP,VIP,VIP,VIP,VIP,VIP" data-cinemas=",6,6,6,6,6,6,6,6,6,6,6,6,6,6,6" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/maserati-the-brothers-gc/en">
+                                        <img data-src="/Media/8d4e02ee-5381-4af9-8228-81c8cbfd6475.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620548">
+                                        <div class="movie-hover-title center">MASERATI: THE BROTHERS (GC)</div>
+                                        <div class="movie-hover-genre center">Sport | Drama | 95 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/maserati-the-brothers-gc/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1287" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD" data-cinemas=",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/focker-in-law/en">
+                                        <img data-src="/Media/a3122a71-6c08-41eb-aac8-34797c74ae33.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620534">
+                                        <div class="movie-hover-title center">FOCKER IN-LAW</div>
+                                        <div class="movie-hover-genre center">Comedy | 105 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/focker-in-law/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1234" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD" data-cinemas=",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,22,22,22,22,22,22,22,22,22,22,22,22" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/manzel-al-sayyed-ibrahim-al-mo7taram/en">
+                                        <img data-src="/Media/2fc81441-f6d3-4e6a-9c79-2b07c8ee4500.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620538">
+                                        <div class="movie-hover-title center">Manzel Al Sayyed Ibrahim Al Mo7taram</div>
+                                        <div class="movie-hover-genre center">Intense Comedy | 120 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG16
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/manzel-al-sayyed-ibrahim-al-mo7taram/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1253" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas=",7,7,7,7,7,7,7,7,7,7,7" data-regions=",1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/hexed/en">
+                                        <img data-src="/Media/4d7eec78-0dbf-4a2f-ad67-6bbc0c46d46b.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620543">
+                                        <div class="movie-hover-title center">HEXED</div>
+                                        <div class="movie-hover-genre center">Adventure | Family | Animation | 109 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/hexed/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1275" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas=",7,7,7,7,7,7,7,7,7,7,7,7,7,7" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/manzel-al-sayyed-ibrahim-al-mo7taram-gc/en">
+                                        <img data-src="/Media/313c289d-5a2e-43db-86a7-34b2caa23d1d.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620544">
+                                        <div class="movie-hover-title center">Manzel Al Sayyed Ibrahim Al Mo7taram (GC)</div>
+                                        <div class="movie-hover-genre center">Intense Comedy | 120 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG16
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/manzel-al-sayyed-ibrahim-al-mo7taram-gc/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1278" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD" data-cinemas=",6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/the-hunger-games-sunrise-on-the-reaping/en">
+                                        <img data-src="/Media/82eec0ce-3af9-43b6-b998-4be5790ea182.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620529">
+                                        <div class="movie-hover-title center">The Hunger Games: Sunrise on the Reaping</div>
+                                        <div class="movie-hover-genre center">Action | Adventure | 158 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/the-hunger-games-sunrise-on-the-reaping/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1176" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas=",7,7,7,7,7,7,7,7,7,7,7,7" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/the-hunger-games-sunrise-on-the-reaping-gc/en">
+                                        <img data-src="/Media/a5ed361c-d325-48cd-881e-76368a919db8.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620540">
+                                        <div class="movie-hover-title center">The Hunger Games: Sunrise on the Reaping (GC)</div>
+                                        <div class="movie-hover-genre center">Action | Adventure | 158 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/the-hunger-games-sunrise-on-the-reaping-gc/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1269" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD" data-cinemas=",7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,22,22,22,22,22,22,22,22,22,22,22,22" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/hadoota-arabic/en">
+                                        <img data-src="/Media/f56cab81-8978-4b03-a038-9a90f15d6ce8.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620539">
+                                        <div class="movie-hover-title center">HADOOTA (Arabic)</div>
+                                        <div class="movie-hover-genre center">Comedy | Drama | 118 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/hadoota-arabic/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1267" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD,STD" data-cinemas=",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,22,22,22,22,22,22,22,22,22,22,22,22" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/mar-charbel/en">
+                                        <img data-src="/Media/c8e46da7-fc92-4742-9525-b49701eeeaac.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620525">
+                                        <div class="movie-hover-title center">MAR CHARBEL</div>
+                                        <div class="movie-hover-genre center">True Story | 130 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        G
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/mar-charbel/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1039" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes=",STD,STD,STD,STD,STD,STD,STD" data-cinemas=",5,5,5,5,5,5,5" data-regions=",1,1,1,1,1,1,1">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/dune-part-two/en">
+                                        <img data-src="/Media/e5e7a9e5-dd01-45fa-a445-6c978f27c148.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620523">
+                                        <div class="movie-hover-title center">DUNE: PART TWO </div>
+                                        <div class="movie-hover-genre center">Action | Adventure | Adventure |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                        <a style="color: white !important; margin-top: 10px; padding-left: 30px; padding-right: 30px" class="btn waves-effect" href="movie/dune-part-two/en">Book now</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_0000" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer198" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                        </div>
+                    </div>
+                    <div id="movies_2" class="row moviesrow" style="padding:0px">
+                        <div class="col s12" style="padding:0px">
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/the-exorcist-martyrs/en">
+                                        <img data-src="/Media/7167ba98-4ad4-4298-bd5f-a6c956e693eb.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620537">
+                                        <div class="movie-hover-title center">THE EXORCIST: MARTYRS</div>
+                                        <div class="movie-hover-genre center">Horror | Thriller |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1243').attr('src','https://www.youtube.com/embed/Iw3I09eaWbM?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1243" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/the-beekeeper-2/en">
+                                        <img data-src="/Media/691c541f-c24f-449d-b879-4c0c98797a2b.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620542">
+                                        <div class="movie-hover-title center">THE BEEKEEPER 2</div>
+                                        <div class="movie-hover-genre center">Action |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1274').attr('src','https://www.youtube.com/embed/tsJI_7_YgJw?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1274" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/liste-de-mariage-2/en">
+                                        <img data-src="/Media/24b08e1d-99a3-4a1b-8fab-ef2c44035b67.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620526">
+                                        <div class="movie-hover-title center">LISTE DE MARIAGE 2</div>
+                                        <div class="movie-hover-genre center">Comedy | Romance | 87 mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1285').attr('src','https://www.youtube.com/embed/HrMB4v_p1jE?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1285" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/jumanji-open-world/en">
+                                        <img data-src="/Media/aea2525f-8dfa-4392-a42d-0ca900567afe.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620531">
+                                        <div class="movie-hover-title center">Jumanji: Open World</div>
+                                        <div class="movie-hover-genre center">Action | Adventure | Comedy |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1188').attr('src','https://www.youtube.com/embed/zhApeaHMvfs?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1188" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/the-angry-birds-movie-3/en">
+                                        <img data-src="/Media/a6c7fa62-aea0-49a6-bf73-6d3eac63233c.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620535">
+                                        <div class="movie-hover-title center">THE ANGRY BIRDS MOVIE 3</div>
+                                        <div class="movie-hover-genre center">Animation | Family |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1222').attr('src','https://www.youtube.com/embed/JUzflJIZAd0?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1222" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/avengers-doomsday/en">
+                                        <img data-src="/Media/94c1a28a-c74e-4b69-b00e-ca6c3db5a9de.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5487623">
+                                        <div class="movie-hover-title center">AVENGERS: DOOMSDAY</div>
+                                        <div class="movie-hover-genre center">Action | Adventure |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1266').attr('src','https://www.youtube.com/embed/AhkUPwqb6yU?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1266" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/shaun-the-sheep-the-beast-of-mossy-bottom/en">
+                                        <img data-src="/Media/60cb3ca3-19e2-4fe3-a428-fc5d0679a31a.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620527">
+                                        <div class="movie-hover-title center">Shaun the Sheep: The Beast of Mossy Bottom</div>
+                                        <div class="movie-hover-genre center">Animation | Comedy | Family |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1103').attr('src','https://www.youtube.com/embed/UZ46Smi6mOw?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1103" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/dune-part-three/en">
+                                        <img data-src="/Media/63c4d241-eda2-483a-bc04-2d2ad17fa40d.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620528">
+                                        <div class="movie-hover-title center">DUNE: PART THREE</div>
+                                        <div class="movie-hover-genre center">Action | Adventure | Fantasy |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1104').attr('src','https://www.youtube.com/embed/kU10CHtrZ8k?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1104" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/sohor-ghali/en">
+                                        <img data-src="/Media/f961e80a-a979-47d9-bb86-d3889385216b.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620532">
+                                        <div class="movie-hover-title center">Sohor Ghali</div>
+                                        <div class="movie-hover-genre center"> |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1200').attr('src','https://www.youtube.com/embed/watch?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1200" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/six-to-six/en">
+                                        <img data-src="/Media/8bb0dc78-757a-42fe-9437-6b54e2cc3b36.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620533">
+                                        <div class="movie-hover-title center">SIX TO SIX</div>
+                                        <div class="movie-hover-genre center">Comedy |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1202').attr('src','https://www.youtube.com/embed/68esgTpEPDU?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1202" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/a-mouse-hunt-for-christmas/en">
+                                        <img data-src="/Media/92c2673b-2844-495e-b1a4-fe65c82bb7c2.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620536">
+                                        <div class="movie-hover-title center">A Mouse Hunt for Christmas</div>
+                                        <div class="movie-hover-genre center">Family | Comedy |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1247').attr('src','https://www.youtube.com/embed/gRH2gFf8IWw?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1247" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/double-oh-7/en">
+                                        <img data-src="/Media/ba5170af-e452-4bdd-8c27-98459cebdd38.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620546">
+                                        <div class="movie-hover-title center">Double Oh 7</div>
+                                        <div class="movie-hover-genre center">Action | Comedy |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1284').attr('src','https://www.youtube.com/embed/watch?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1284" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/monster-mia/en">
+                                        <img data-src="/Media/d0980759-6917-4512-8451-ce67b85f43f4.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620545">
+                                        <div class="movie-hover-title center">Monster Mia</div>
+                                        <div class="movie-hover-genre center">Animation | Family |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1283').attr('src','https://www.youtube.com/embed/hENVSyXUHHI?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1283" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/the-gentleman/en">
+                                        <img data-src="/Media/abbc9bbd-8430-4557-9c3e-b568f37ea00d.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5620549">
+                                        <div class="movie-hover-title center">THE GENTLEMAN</div>
+                                        <div class="movie-hover-genre center">Action | Crime | Thriller |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        TBC
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1291').attr('src','https://www.youtube.com/embed/X82HkkPZJ4o?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1291" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                            <div class="movie col xl2 l4 m4 s6" data-attributes="" data-cinemas="" data-regions="">
+
+                                <div class="item">
+                                    <a class="thumbnaila" href="/movie/spider-man-brand-new-brand-new-day/en">
+                                        <img data-src="/Media/75baa2d0-ff4c-4f4e-b5aa-b2520767b29c.jpg" src="/img/movieplaceholder.jpg" class="lazy" style="width:100%;object-fit:cover">
+                                    </a>
+                                    <div class="overlay" id="movie-5537515">
+                                        <div class="movie-hover-title center">SPIDER-MAN: (Brand New) BRAND NEW DAY</div>
+                                        <div class="movie-hover-genre center">Action | Adventure | Sci-Fi |  mns</div>
+
+                                    </div>
+                                    <div class="overlaycircle">
+                                        PG13
+                                    </div>
+
+                                </div>
+                                <div class="center movie-hover-info" >
+                                            <a class="modal-trigger white-text btn waves-effect" style="margin-top:10px" onclick="$('#movieiframetrailer1282').attr('src','https://www.youtube.com/embed/watch?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2')" href="#trailerModal_"><img src="/img/play-trailer2.png" loading="lazy" style="width:22px !important;vertical-align:middle" /> Play trailer</a>
+
+                                </div>
+                            </div>
+                                        <div id="trailerModal_" class="modal trailermodal">
+                                            
+                                            <div class="modal-content trailer-modalcontent">
+                                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                                <iframe class="iframetrailer" id="movieiframetrailer1282" title="Movie Trailer"></iframe>
+                                            </div>
+                                        </div>
+                        </div>
+                    </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<div id="pop-alert" class="modal" style="background-color:black">
+    <div class="modal-content" style="background-color:transparent;padding:0px;display:table;width:100%">
+        <div class="error-alert" style="display:table-cell;vertical-align:middle">
+            <a class="right btn-flat" style="position:absolute;right:10px;">
+                <img class="modal-close" loading="lazy" src="/img/alert-close2.png" style="width:30px" />
+            </a>
+            <div></div>
+        </div>
+    </div>
+</div>
+<ul id='experiences' class='dropdown-content'>
+    <li class="experienceli" data-regions="" data-cinemas=""><a  onclick="filterperexperience('')">ALL</a></li>
+        <li class="experienceli" data-regions=""  data-cinemas=""><a onclick="filterperexperience('GCLASS');">GCLASS</a></li>
+        <li class="experienceli" data-regions=""  data-cinemas=""><a onclick="filterperexperience('STANDARD');">STANDARD</a></li>
+        <li class="experienceli" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"  data-cinemas=",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,8,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,6,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7,7"><a onclick="filterperexperience('STD');">STD</a></li>
+        <li class="experienceli" data-regions=",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"  data-cinemas=",6,6,6,6,6,6,6,6,6,6,6,6,6,6,6"><a onclick="filterperexperience('VIP');">VIP</a></li>
+
+    
+</ul>
+<ul id='regions' class='dropdown-content'>
+    <li class="regionli"><a onclick="filterperregion('','All Regions')">All Regions</a></li>
+        <li class="regionli"><a onclick="filterperregion('1','Lebanon');">Lebanon</a></li>
+
+
+</ul>
+<ul id='cinemas' class='dropdown-content'>
+    <li class="cinemali" data-regions=""><a onclick="filterpercinema('','ALL')">ALL</a></li>
+        <li class="cinemali"  data-regions=",1"><a onclick="filterpercinema('5','ABC Achrafieh');">ABC Achrafieh</a></li>
+        <li class="cinemali"  data-regions=",1"><a onclick="filterpercinema('6','Grand ABC Dbayeh');">Grand ABC Dbayeh</a></li>
+        <li class="cinemali"  data-regions=",1"><a onclick="filterpercinema('7','Grand ABC Verdun');">Grand ABC Verdun</a></li>
+        <li class="cinemali"  data-regions=",1"><a onclick="filterpercinema('8','The Spot Saida');">The Spot Saida</a></li>
+        <li class="cinemali"  data-regions=",1"><a onclick="filterpercinema('22','Las salinas');">Las salinas</a></li>
+
+
+</ul>
+<link rel="stylesheet" type="text/css" media="screen" href="/slick-1.8.1/slick/slick.css">
+<link rel="stylesheet" type="text/css" media="screen" href="/slick-1.8.1/slick/slick-theme.css">
+<script src="/slick-1.8.1/slick/slick.min.js" type="text/javascript" charset="utf-8"></script>
+<script>
+    $(".movie").hover(function () {
+        /* $(".movie-hover").css("display", "block");*/
+        $(".movie-hover").css("visibility", "visible");
+        $(".movie-hover").fadeIn("slow", function () {
+            // Animation complete
+        });
+        /* $(this).fadeIn(500);*/
+    });
+    $(".movie").mouseleave(function () {
+        /* $(".movie-hover").css("display", "none");*/
+        $(".movie-hover").css("visibility", "hidden");
+        /* $(this).fadeIn(500);*/
+    });
+
+    document.addEventListener('DOMContentLoaded', function () {
+        var modelems = document.querySelectorAll('.modal');
+        var modinstances = M.Modal.init(modelems, {});
+
+
+
+        $("#banner").slick({
+            dots: false,
+            autoplay: true,
+            autoplaySpeed: 4000,
+            arrows: true,
+            infinite: true,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            centerMode: false,
+            centerPadding: '20px',
+            prevArrow: '<button class="slick-prev" onclick="loadLazy();$("html,body").trigger("scroll");"><img src="/img/arrow left.png" style="align-self:center;width:12px" /></button>',
+            nextArrow: '<button class="slick-next" onclick="loadLazy();$("html,body").trigger("scroll");"><img src="/img/arrow right.png" style="align-self: center; width: 12px" /></button>',
+            rtl: false
+        });
+    });
+    window.addEventListener("pageshow", function (event) {
+        var historyTraversal = event.persisted ||
+            (typeof window.performance != "undefined" &&
+                window.performance.navigation.type === 2);
+        if (!historyTraversal) {
+            // Handle page restore.
+
+        }
+    });
+    var globexperience = '';
+    var globregId = '';
+    var globregname = '';
+    var globcinemaId = '';
+    var globcinemaname = '';
+    function filterperexperience(experience, filterregion = true) {
+        globexperience = experience;
+        $('.experienceli').removeClass('selected'); $(this).addClass('selected'); $('#expcontent').text(experience);
+        var timenodes = document.getElementsByClassName('movie');
+        for (i = 0; i < timenodes.length; i++) {
+            if ((timenodes[i].getAttribute("data-attributes").toLowerCase().includes(experience.toLowerCase()) || timenodes[i].getAttribute("data-attributes") == '') && (globregId=='' || (globregId!='' && (timenodes[i].getAttribute("data-regions").toLowerCase().includes(globregId) || timenodes[i].getAttribute("data-regions") == '')))) {
+                timenodes[i].style.display = "block";
+                var a = timenodes[i].querySelectorAll('a');
+                a.forEach(element => {
+                    var link = element.href;
+                    if (element.href.lastIndexOf('?') != -1)
+                        link = element.href.substr(0, element.href.lastIndexOf('?'));
+                    var linkwithexp = link + "?experience=" + experience;
+                    element.href = linkwithexp;
+                });
+            } else {
+                timenodes[i].style.display = "none";
+            }
+        }
+        $("#experiences").hide();
+        
+    }
+    
+    
+    function filterperregion(regId, regname, filterexp = true) {
+        globregId = regId;
+        globregname = regname;
+        if(regId!='')
+            setCookieWORedirect("UserRegion", regId, 1000);
+        $('.regionli').removeClass('selected'); $(this).addClass('selected'); $('#regcontent').text(regname);
+        var timenodes = document.getElementsByClassName('movie');
+        var experiencesli = document.getElementsByClassName('experienceli');
+        for (e = 0; e < experiencesli.length; e++) {
+            if (experiencesli[e].getAttribute("data-regions").toLowerCase().includes(regId) || experiencesli[e].getAttribute("data-regions") == '' || regId == '') {
+                experiencesli[e].style.display = "block";
+            }
+            else {
+                experiencesli[e].style.display = "none";
+            }
+        }
+        var cinemasli = document.getElementsByClassName('cinemali');
+        for (e = 0; e < cinemasli.length; e++) {
+            if (cinemasli[e].getAttribute("data-regions").toLowerCase().includes(regId) || experiencesli[e].getAttribute("data-regions") == '' || regId == '') {
+                cinemasli[e].style.display = "block";
+            }
+            else {
+                cinemasli[e].style.display = "none";
+            }
+        }
+        for (i = 0; i < timenodes.length; i++) {
+            if ((timenodes[i].getAttribute("data-regions").toLowerCase().includes(regId) || timenodes[i].getAttribute("data-regions") == '') && (globexperience=='' || (globexperience!='' && (timenodes[i].getAttribute("data-attributes").toLowerCase().includes(globexperience.toLowerCase()) || timenodes[i].getAttribute("data-attributes") == '')))) {
+                timenodes[i].style.display = "block";
+                
+                
+            } else {
+                timenodes[i].style.display = "none";
+            }
+        }
+        $("#regions").hide();
+        
+    }
+    function filterpercinema(cinemaId, regname) {
+        globcinemaId = cinemaId;
+        globcinemaname = regname;
+        $('.cinemali').removeClass('selected'); $(this).addClass('selected'); $('#cinemacontent').text(regname);
+        var timenodes = document.getElementsByClassName('movie');
+        var experiencesli = document.getElementsByClassName('experienceli');
+        for (e = 0; e < experiencesli.length; e++) {
+            if (experiencesli[e].getAttribute("data-cinemas").toLowerCase().includes(cinemaId) || experiencesli[e].getAttribute("data-cinemas") == '' || cinemaId == '') {
+                experiencesli[e].style.display = "block";
+            }
+            else {
+                experiencesli[e].style.display = "none";
+            }
+        }
+        for (i = 0; i < timenodes.length; i++) {
+            if ((timenodes[i].getAttribute("data-cinemas").toLowerCase().includes(cinemaId) || timenodes[i].getAttribute("data-cinemas") == '') && (globexperience == '' || (globexperience != '' && (timenodes[i].getAttribute("data-attributes").toLowerCase().includes(globexperience.toLowerCase()) || timenodes[i].getAttribute("data-attributes") == '') && (globregId == '' || (globregId != '' && (timenodes[i].getAttribute("data-regions").toLowerCase().includes(globregId) || timenodes[i].getAttribute("data-regions") == '')))))) {
+                timenodes[i].style.display = "block";
+
+
+            } else {
+                timenodes[i].style.display = "none";
+            }
+        }
+        $("#cinemas").hide();
+
+    }
+</script>
+
+
+<script>
+    $(window).on("resize", function () {
+        reCalibrateSizes();
+    });
+    function initiateSelect()
+    {
+        var selelems = document.querySelectorAll('select');
+        var selinstances = M.FormSelect.init(selelems, { dropdownOptions: { constrainWidth: true, coverTrigger: false } });
+        
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+        initiateSelect();
+        /*if ($(window).width() <= 776) {
+            var imgs = $(".thumbnaila img");
+            imgs.each(el => {
+                var h = $(".thumbnaila img")[el].height - 20;
+                //var itemh = $(".item")[el].height - 20;
+                var overlayid = $(".overlay")[el].getAttribute("id");
+                var overlayheight = $("#" + overlayid).css({ "height": "auto" }).height() + 20;
+                $(".item")[el].style.height = h + overlayheight + "px";
+                //if (h < itemh) {
+                $(".overlay")[el].style.top = h + "px";
+                $(".overlay")[el].style.bottom = "unset";
+                //}
+                //else {
+                //    $(".overlay")[el].style.top = itemh + "px";
+                //    $(".overlay")[el].style.bottom = "unset";
+                // }
+            })
+        }
+        else {
+            $(".overlay").css({ bottom: '0px', top: 'unset' });
+            $(".item").css({ height: 'unset' });
+        }*/
+        
+    });
+    function reCalibrateSizes() {
+        $(".caption").each(el => {
+            var elid = $(".caption")[el].getAttribute("data-id");
+            try {
+                var caph = $("[data-id=" + elid+"]").css({ height: "auto" }).height();
+                $("[data-id=" + elid + "]").css({ top: "calc((100% - " + caph + "px)/2)" });
+                if (window.innerWidth <= 776) {
+                    var text = $("[data-id=" + elid + "] .slider-desc").text();
+                    if (text.length > 70)
+                        $("[data-id=" + elid + "] .slider-desc").text(text.substr(0, 70) + "...");
+                }
+            }
+            catch {
+
+            }
+        })
+        
+        $(".overlay").css({ bottom: '0px', top: 'unset' });
+        $(".item").css({ height: 'unset' });
+        /*if ($(window).width() <= 650) {
+            var tabw = $(".thumbnaila img").width();
+            $(".movietab").css({ "width": tabw + "px" });
+        }
+        else {
+            $(".movietab").css({ "width": "auto" });
+        }*/
+    }
+    function renderWorkflow() {
+        var width = $(window).width();
+        var height = $(window).height();
+        if (width <= 600) {
+            document.getElementsByClassName('thumbnaila').href="#";
+            $('.playbtn').trigger('mouseenter');
+        }
+    }
+    //script for quick booking
+    $(document).ready(function () {
+        reCalibrateSizes();
+        renderWorkflow();
+        $('.tabs').tabs();
+       /* var cinemaSelect = $("#cinema");
+         $.ajax({
+            type: "POST",
+            url: "/Home/getCinemas",
+            data: {},
+            dataType: 'json',
+            success: function (data) {
+                for (var i in data) {
+                    cinemaSelect.append('<option value="' + data[i].vistaId + '" '+(data.length==1?'selected':'')+'>' + data[i].title + '</option>');
+                }
+                if (data.length == 1) {
+                    getMovies(data[i].vistaId)
+                }
+                var instance = M.FormSelect.getInstance(document.querySelector("#cinema"));
+                instance.destroy();
+                initiateSelect();
+            },
+            error: function (req, status, error) {
+                console.log(msg);
+            }
+        });*/
+    });
+
+   /*$('#cinema').on('change', function () {
+       //alert(this.value);
+       //$("#movie").empty();
+       //$("#date").empty();
+       //$("#time").empty();
+       cId = $('#cinema').val();
+       //alert(cId);
+       getMovies(cId);
+         
+   });*/
+    function getMovies(cId) {
+        var movieSelect = $("#movie");
+       $.post("/Home/getScheduledFilms", { cinemaId: cId }, function (data) {
+           for (var i in data) {
+               movieSelect.append('<option value="' + data[i].id + '">' + data[i].title + '</option>');
+           }
+           var instance = M.FormSelect.getInstance(document.querySelector("#movie"));
+           instance.destroy();
+           initiateSelect();
+       })
+    }
+     $('#movie').on('change', function () {
+       //alert(this.value);
+         //$("#date").empty();
+         //$("#time").empty();
+         mId = $('#movie').val();
+         if (!mId || mId == '') {
+             $("#bookbtn").attr("disabled");
+         }
+       //alert(cId);
+         //var dateSelect = $("#date");
+         //var timeSelect = $("#time");
+         var link = $("#movielink");
+         $.ajax({
+            type: "POST",
+            url: "/Home/getMovieLink",
+            data: {movieId:mId, lang:'en'},
+            dataType: 'json',
+             success: function (data) {
+                 window.location.href = data.link;
+                 //link.val(data.link);
+                 //$("#bookbtn").removeAttr("disabled");
+                 //dates = [];
+                 //for (var i in data) {
+                 //    showTime = data[i].showtime;
+                 //    showTimeArray = showTime.split("T");
+                 //    date = showTimeArray[0];
+                 //    dates[i] = date;
+                 //}
+                 //var unique_dates = [...new Set(dates)];
+                 //for (var i in unique_dates) {
+                 //    dateSelect.append('<option value="' + unique_dates[i] + '">' + unique_dates[i] + '</option>');
+                 //}
+                 //initiateSelect();
+            },
+            error: function (req, status, error) {
+                console.log(error);
+            }
+        });
+     });
+
+     $('#date').on('change', function () {
+       //alert(this.value);
+      /* $("#time").empty();*/
+       mId = $('#movie').val();
+       date = $('#date').val();
+       //alert(cId);
+         var timeSelect = $("#time");
+         $.ajax({
+            type: "POST",
+            url: "/Home/getSessionsForFilmAndDate",
+            data: {filmId:mId,date:date},
+            dataType: 'json',
+             success: function (data) {
+                 for (var i in data) {
+                     showTime = data[i].showtime;
+                     showTimeArray = showTime.split("T");
+                     time = showTimeArray[1];
+                    timeSelect.append('<option value="' + data[i].sessionId + '">' + time + '</option>');
+                 }
+                 initiateSelect();
+            },
+            error: function (req, status, error) {
+                console.log(msg);
+            }
+        });
+     });
+
+    function CheckUser() {
+        var link = $("#movielink").val();;
+        if (!link || link == '') {
+
+        }
+        else {
+            $.ajax({
+                type: "POST",
+                url: "/Home/CheckUser",
+                data: {},
+                dataType: 'json',
+                success: function (data) {
+                    if (data == null) {
+                        var returnUrl = $("#movielink").val();//"/select-seats/" + sessionId + "/en";
+                        //window.location.href = "/Identity/Account/Login?returnUrl=" + reeturnUrl;
+                        //document.getElementById('login-alert').style.display = "block";
+                        //document.getElementById('redirecthidden').value = returnUrl;
+                        //document.getElementById('continueasguest').href = "/home/ContinueAsGuest?lang=en&returnUrl=" + returnUrl;
+                        //document.getElementById('popregbtn').href = "/Identity/Account/Register?returnUrl=" + returnUrl;
+                        var loginelem = document.querySelector("#login-alert");
+                        var logininstance = M.Modal.getInstance(loginelem);
+                        logininstance.open();
+                    }
+                    else {
+                        window.location.href = $("#movielink").val();//"/select-seats/" + sessionId + "/en";
+                    }
+                },
+                error: function (req, status, error) {
+                    console.log(msg);
+                }
+            });
+        }
+    }
+
+
+</script>
+<style>
+    .slick-arrow:before {
+        content: '' !important;
+    }
+
+    .slick-arrow {
+        z-index: 99999;
+        height:auto !important
+    }
+
+    .slick-next {
+        right: 15px;
+    }
+
+    .slick-prev {
+        left: 15px
+    }
+</style>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" media="screen" rel="stylesheet">
+    <footer class="footer-content" style="padding-bottom:0px;padding-top:50px;">
+        <div class="fullscreen">
+            <div class="content">
+                <div class="section">
+                    <div class="row">
+                        <div class="col l2 s12">
+                            <img src="/img/footerlogo.png" style="width:117px;max-width:100%" /><br />
+                            <h6 class="white-text">Download the mobile app</h6>
+                            <table style="width:auto;">
+                                <tr style="border-bottom:0px">
+                                    <td><a target="_blank"><span class="fab fa-google-play" style="font-size:30px;color:white"></span></a></td>
+                                    <td style="width:30px"></td>
+                                    <td><a target="_blank"><span class="fab fa-apple" style="font-size:30px;color:white"></span></a></td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="col l2 s7">
+                            <ul style="padding:0">
+                                <li style="">Movies</li>
+                                <li>&nbsp;</li>
+                                    <li><a class="grey-text text-lighten-3" onclick="var instance = M.Tabs.getInstance(document.querySelector('#movietabs')); instance.select('movies_1')" href="/#movies_1"><b>Now Showing</b></a></li>
+                                    <li>&nbsp;</li>
+                                    <li><a class="grey-text text-lighten-3" onclick="var instance = M.Tabs.getInstance(document.querySelector('#movietabs')); instance.select('movies_2')" href="/#movies_2"><b>Coming Soon</b></a></li>
+                                    <li>&nbsp;</li>
+
+                            </ul>
+                        </div>
+                        <div class="col l2 s5">
+                            <ul style="padding:0">
+                                        <li><a style="color:white!important" href="/en">Home</a></li>
+                                        <li>&nbsp;</li>
+                                        <li><a style="color:white!important" href="/Experiences/en">Experiences</a></li>
+                                        <li>&nbsp;</li>
+                                        <li><a style="color:white!important" href="/Offers/en">Offers</a></li>
+                                        <li>&nbsp;</li>
+                            </ul>
+                        </div>
+                        <div class="col l2 s7">
+                            <ul style="padding:0">
+                                        <li><a style="color:white!important" href="/aboutus/en">About Us</a></li>
+                                        <li>&nbsp;</li>
+                                        <li><a style="color:white!important" href="/aboutus/en#contactus">Contact Us</a></li>
+                                        <li>&nbsp;</li>
+                                <li><a style="color:white!important" href="/terms/en">Terms and conditions</a></li>
+                                <li>&nbsp;</li>
+                            </ul>
+                        </div>
+                        <div class="col l4 s5">
+                            <p><b>Follow us</b></p>
+                            <div class="footer-socialicons">
+                                    <div class="icon-container"><a href="https://www.facebook.com/GCKuwait/" target="_blank"><span class="fab fa-facebook-f" style="padding-top:4px"></span></a></div>
+                                    <div class="icon-container"><a href="https://www.instagram.com/gc_kuwait/" target="_blank"><span class="fab fa-instagram" style="padding-top:4px"></span></a></div>
+                                    <div class="icon-container"><a href="https://twitter.com/gc_kuwait" target="_blank"><span class="fab fa-twitter" style="padding-top:4px"></span></a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-copyright" style="background-color: #2d054e">
+            <div class="fullscreen">
+                <div class="content">
+                    <div class="section" style="padding-bottom:0px">
+                        <div class="row" style="margin:0px">
+                            <div class="col l8 s12"><table><tr style="border-bottom:0px"><td style="padding:0px;height:71px;">Copyright © Grand Cinemas. All rights reserved.</td></tr></table></div>
+                            <div class="col l4 s12"><a class="grey-text text-lighten-4 poweredby" href="https://codingelephants.com" target="_blank"><table style="direction:ltr;" :"")"><tr style="border-bottom:0px"><td style="padding:0px">Powered by</td><td style="padding:0px 10px"><img src="/img/codingelephants.png" title="Coding Elephants" style="width:100px;margin-top:10px" /></td></tr></table> </a></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <div id="login-alert" class="modal" style="background-color:transparent !important">
+        <div class="modal-content" style="background-color:transparent;padding:0px">
+            <div class="login-alert">
+                <a class="right btn-flat modal-close" style="text-align:right">
+                    <img src="/img/alert-close2.png" style="width:30px" onclick="closeLogin()" />
+                </a>
+                <form method="post" action="/home/SignInPop">
+                    <input type="hidden" id="redirecthidden" name="redirecthidden" />
+                    <input type="hidden" id="lang" name="lang" value="en" />
+                    <div class="row login-alertrow">
+                        <div class="col s12">
+                            <div class="login-alert-title">
+                                sign in
+                            </div>
+                        </div>
+                        <div class="col l6 m6">
+                            <input type="email" id="email" name="email" placeholder="Email" style="margin-bottom:25px;" />
+                            <input type="password" id="password" name="password" placeholder="Password" />
+                            <a id="forgot-password" href="/Identity/Account/ForgotPassword" class="forgotpass">
+                                Forgot password
+                            </a>
+                            <button type="submit" class="waves-effect waves-light btn signin-btn">sign in</button>
+                            <div class="">
+                                    <p>
+                                        <label>
+                                            <input type="checkbox" id="rememberme" name="rememberme" class="filled-in" checked="checked" />
+                                            <span style="color:white">Remember me</span>
+                                        </label>
+                                    </p>
+                            </div>
+
+                        </div>
+                        <div class="col l6 m6 registerdiv">
+                            <div class="registernow">Register now to benefit from offers and discount!</div>
+                            <div class="register-div">
+                                <span class="white-text">Don&#x27;t have an account ?</span>
+                                <a id="popregbtn" href="/Identity/Account/Register/en" style="color: #A952E8">Register here</a>
+                            </div>
+                            <div class="clearfix"></div>
+                            <a href="/home/ContinueAsGuest/en" id="continueasguest" class="continueasguest">
+                                Continue as Guest
+                            </a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+        <div id="languagesmodal" class="modal" style="background-color:transparent !important">
+            <div class="modal-content" style="background-color:transparent;padding:0px">
+                <div class="login-alert">
+                    <a class="right btn-flat " onclick="closeLanguages();" style="position:absolute;right:10px">
+                        <img src="/img/alert-close2.png" style="width:30px" />
+                    </a>
+                    <div class="conatiner langcontainer">
+                        <div class="row langrow">
+                            <center>
+                                <img src="/img/langlogo.png" style="width:100px" /><br />
+                                
+                                <div id="langmsg" style="display:none" class="red-text">This field is required</div>
+                                <br />
+                                <a onclick="setCookies()" style="width:180px;margin-top:20px" class="btn white black-text waves-effect">Continue</a>
+                            </center>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            function setCookies()
+            {
+                var regionclicked = false, languageclicked = false;
+                var msg = "";
+
+                languageclicked = true;
+                    setCookieWORedirect('UserLanguage', 'en', 1000)
+                                if (!languageclicked) {
+                    $("#langmsg").show();
+                }
+
+                regionclicked = true;
+                setCookieWORedirect('UserRegion','1',1000)
+                                    if (!regionclicked) {
+                    $("#regionmsg").show();
+                    }
+                    if (regionclicked && languageclicked)
+                        window.location.href = "/";
+
+                }
+        </script>
+    <script src="/js/site.js?v=4q1jwFhaPaZgr8WAUSrux6hAuh0XDg9kPS3xIVq36I0"></script>
+    <script src="/js/materialize.min.js"></script>
+    <!-- cdnjs -->
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
+    <script>
+        function loadLazy() {
+            $('.lazy').Lazy({
+                // your configuration goes here
+                scrollDirection: 'vertical',
+                effect: 'fadeIn',
+                visibleOnly: true,
+                onError: function (element) {
+                    console.log('error loading ' + element.data('src'));
+                }
+            });
+        }
+
+        //$("a").on("click", () => {
+        //    $(".loading-wrapper").fadeIn();
+        //})
+        function closeLanguages() {
+            var el = document.querySelector('#languagesmodal');
+            var instance = M.Modal.getInstance(el);
+            instance.close();
+        }
+        window.addEventListener("beforeunload", function () {
+            $(".loading-wrapper").fadeIn();
+
+        });
+        document.addEventListener('DOMContentLoaded', function () {
+            var el = document.querySelectorAll('.modal');
+            M.Modal.init(el, {});
+
+	                languageclicked = true;
+                    setCookieWORedirect('UserLanguage', 'en', 1000)
+                    regionclicked = true;
+                    setCookieWORedirect('UserRegion','1',1000)
+                
+
+        });
+        $(document).ready(function () {
+
+            $(".loading-wrapper").fadeOut();
+            loadLazy();
+            $("html,body").trigger("scroll");
+                    $('.tabs').tabs();
+                    $('.modal').modal({
+                        onCloseEnd: function(){
+                            try {
+                                var iframe = $(this)[0].el.getElementsByTagName("iframe")[0];
+                                iframe.src = iframe.src.replace("autoplay=1", "");
+                            }
+                            catch (e) { }
+                        }
+                    });
+                    $('.sidenav').sidenav({edge:'left'});
+                    /*$('select').formSelect();*/
+                    $('.dropdown-trigger').dropdown({ coverTrigger: false, constrainWidth: false});
+                });
+                $('#closeAlertLogin').click(function () {
+                    $("#login-alert").css("visibility", "hidden");
+                });
+                /*$('.loginButton').click(function () {
+                    $("#login-alert").css("visibility", "visible");
+                });*/
+                $('.registerButton').click(function () {
+                    $("#login-alert").css("visibility", "visible");
+                });
+                function CheckAuthentication(link) {
+                    $.post("/home/CheckAuthentication", function (data) {
+                        if (!data.Authenticated) {
+                            $("#redirecthidden").val(link);
+                            $("#continueasguest").attr("href", "/Identity/Account/Register?returnUrl=" + encodeURI(link));
+                            $("#popregbtn").attr("href", "/home/ContinueAsGuest?returnUrl=" + encodeURI(link) + "&lang=en");
+                            var instance = M.Modal.getInstance(document.querySelector('#login-alert'));
+                            instance.open();
+                            return false;
+                        }
+                        else {
+                            return true;
+                        }
+                    })
+        }
+        function closeLogin() {
+            document.getElementById('login-alert').style.display = "none";
+        }
+    </script>
+    <script>
+
+        function ChangeLanguage(link, code) {
+            setCookie('UserLanguage', code, 1000);
+            window.location.href = link;
+        }
+        function Logout() {
+             $.ajax({
+            type: "POST",
+              url: "/Home/Logout",
+              data: {},
+            dataType: 'text',
+             success: function (data) {
+                 if (data === "success") {
+                     location.reload();
+                 }
+            },
+            error: function (req, status, error) {
+                console.log(msg);
+            }
+        });
+        }
+        function getCookie(cname) {
+            let name = cname + "=";
+            let decodedCookie = decodeURIComponent(document.cookie);
+            let ca = decodedCookie.split(';');
+            for (let i = 0; i < ca.length; i++) {
+                let c = ca[i];
+                while (c.charAt(0) == ' ') {
+                    c = c.substring(1);
+                }
+                if (c.indexOf(name) == 0) {
+                    return c.substring(name.length, c.length);
+                }
+            }
+            return "";
+        }
+        function setCookie(cname, cvalue, exdays) {
+            const d = new Date();
+            d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+            let expires = "expires=" + d.toUTCString();
+            //$.cookie(cname, cvalue, { expires: d.toUTCString(), path: '/' });
+            document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+            setTimeout(function () {window.location.href = '/' + cvalue; },200);
+        }
+        function setCookieWORedirect(cname, cvalue, exdays) {
+            const d = new Date();
+            d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+            let expires = "expires=" + d.toUTCString();
+            //$.cookie(cname, cvalue, { expires: d.toUTCString(), path: '/' });
+            document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+            //setTimeout(function () { window.location.href = '/' + cvalue; }, 200);
+        }
+        window.addEventListener("pageshow", function (event) {
+            var historyTraversal = event.persisted ||
+                (typeof window.performance != "undefined" &&
+                    window.performance.navigation.type === 2);
+            if (historyTraversal) {
+                // Handle page restore.
+                $(".loading-wrapper").fadeOut();
+
+            }
+        });
+    </script>
+     
+
+    <script>
+        $(document).ready(function () {
+            var elems = document.querySelectorAll('.dropdown-filter');
+            var instances = M.Dropdown.init(elems, {
+                closeOnClick: false,
+                constrainWidth: false
+            });
+        });
+    </script>
+</body>
+</html>

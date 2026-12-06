@@ -1,0 +1,1796 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VIOLENT NIGHT 2</title>
+    <!-- Font Awesome -->
+
+
+    <link rel="icon" href="/img/placeholder.png" />
+    <link rel="stylesheet" href="/css/materialize.css" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.0/jquery.min.js"></script>
+
+        <link rel="stylesheet" href="/css/site.min.css?v=oQZiUvlYepAqYfOfL0xIfy7dv7dSVj1nW3cJ4Ho9GfM" async />
+    <style>
+        .languageradio:checked + span:after, .languageradio.with-gap:checked + span:before, .languageradio.with-gap:checked + span:after {
+            border: 2px solid #A649EA;
+        }
+        .languageradio:checked + span:after, .languageradio.with-gap:checked + span:after {
+            background-color: #A649EA;
+        }
+        .trailermodal {
+            top: 0px !important;
+            width: 100vw;
+            height: 100vh;
+            max-height: unset;
+            background-color: black !important;
+            overflow: hidden;
+        }
+        #languagesmodal {
+            width: 100vw;
+            height: 100vh;
+            top: 0px !important;
+            max-height: unset !important
+        }
+
+            #languagesmodal .login-alert {
+                border: 0px;
+                height: 100vh;
+            }
+
+        .langcontainer {
+            height: 100%;
+            display: table;
+        }
+
+        .langrow {
+            margin-top: 0;
+            margin-bottom: 0px;
+            height: 100%;
+            display: table-cell;
+            vertical-align: middle;
+        }
+    .outbtn {
+        border: 1px solid #A952E8 !important;
+        border-radius: 30px !important;
+        color: white !important;
+        background-color: transparent !important;
+        text-transform:initial !important
+    }
+    .dropdown-content li.selected {
+        font-weight: bold !important;
+        background-color: white !important;
+    }
+
+    body.keyboard-focused .dropdown-content li:focus {
+        background-color: white !important;
+    }
+
+    .dropdown-content li:hover {
+        background-color: #A952E8 !important;
+        color: white !important
+    }
+    .dropdown-content li:hover a {
+        background-color: #A952E8 !important;
+        color: white !important
+    }
+
+
+        .dropdown-content li:hover span {
+            color: white !important;
+            background-color: #A952E8;
+        }
+
+    .select-dropdown li.disabled, .select-dropdown li.disabled > span, .select-dropdown li.optgroup {
+        color: rgba(0, 0, 0, 0.3) !important;
+        background-color: transparent !important;
+    }
+    .content {
+        background-color:#0D0017;
+        width: 100% !important;
+        padding-left: 75px;
+        padding-right: 75px;
+    }
+        footer .content {
+            background-color:transparent;
+        }
+    .nav-wrapper {
+        background-color: #19002E;
+    }
+    nav ul a {
+        color:white;
+        font-size:15px !important
+    }
+    .home-select {
+        border: unset !important;
+        color: white !important;
+        display: initial !important;
+        background-color: #0D0017 !important;
+    }
+    .tab a {
+        color: white !important;
+    }
+     .tabs{
+        /*background-color: rgba(246, 178, 181, 0.2);*/
+        background-color: #0D0017 !important;
+        /* border-top-left-radius: 20px;*/
+        outline: none;
+    }
+    .section-title {
+        color: white !important;
+    }
+    .section-description {
+        color:white;
+    }
+    .movie-desc {
+        color: white;
+    }
+    .cast {
+        color:white;
+    }
+    .director {
+        color: white;
+    }
+    .movie-details {
+        color:white;
+    }
+    .search-row {
+        color:white;
+    }
+    .selection-col{
+        color:white;
+    }
+    .play-trailertxt {
+       color: white;
+    }
+    .login-alert {
+         background-color:#0D0017 !important;
+    }
+    #login-alert {
+         background-color:#0D0017 !important;
+    }
+    .login-alert-title {
+        color:white;
+    }
+     .registernow{
+        color:white;
+    }
+    .identityinput{
+        color:white !important
+    }
+    .iframetrailer {
+        border: none;
+        width: 100%;
+        height: 100vh !important;
+        padding: 0px;
+        margin: 0px
+    }
+    .dropdown-trigger {
+        padding: 0 5px !important
+    }
+    /* Loading Icon */
+        .loading-wrapper {
+            position: fixed;
+            width: 99.9vw;
+            height: 100vh;
+            top: 0px;
+            background-color: #0D0017;
+            color: white;
+            z-index: 999999999;
+            display: table;
+        }
+
+        .loading {
+            width: 200px;
+            height: 100%;
+            display: table-cell;
+            /* margin: calc((100vh - 72px)/4) auto; */
+            vertical-align: middle;
+            width: 100%;
+            text-align: center;
+        }
+
+    .loading__ring {
+        position: absolute;
+        width: 100px;
+        height: 100px;
+    }
+
+        .loading__ring:first-child {
+            -webkit-transform: skew(30deg, 20deg);
+            transform: skew(30deg, 20deg);
+        }
+
+        .loading__ring:last-child {
+            -webkit-transform: skew(-30deg, -20deg) scale(-1, 1);
+            transform: skew(-30deg, -20deg) scale(-1, 1);
+        }
+
+            .loading__ring:last-child svg {
+                -webkit-animation-delay: -0.5s;
+                animation-delay: -0.5s;
+            }
+
+        .loading__ring svg {
+            -webkit-animation: rotate 1s linear infinite;
+            animation: rotate 1s linear infinite;
+            fill: rgba(0, 0, 0, 0.2);
+        }
+        @media(max-width:992px) {
+            .poweredby{
+                float:left
+            }
+            #languagesmodal{
+                width:100vw;
+                height:100vh;
+                top:0px !important;
+                max-height:unset !important
+            }
+                #languagesmodal .login-alert {
+                    border: 0px;
+                    height: 100vh;
+                }
+                .langcontainer{
+                    height:100%;
+                    display:table;
+                }
+            .langrow {
+                margin-top: 0;
+                margin-bottom: 0px;
+                height: 100%;
+                display: table-cell;
+                vertical-align: middle;
+            }
+        }
+    @media(max-width:776px) {
+        .identityinput{
+             width:90vw !important;
+         }
+     }
+    </style>
+    
+</head>
+<body>
+    <div class="loading-wrapper">
+        <div class="loading">
+
+            <img src="/img/loading.gif" loading="lazy" style="width:200px;margin:auto;" /><br /><center><h6>Loading...</h6></center>
+
+        </div>
+    </div>
+    <header>
+        <nav>
+            <div class="nav-wrapper">
+
+                <a class="brand-logo" href="/en"><img class="logoImg" src="/img/GC_logo.png" style="height:60px" /></a>
+                <a href="#" data-target="mobile-demo" style="margin:0px" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+                <ul id="nav-mobile" class="left hide-on-med-and-down" style="margin-left:250px !important">
+
+                            <li class="headerlink"><b><a class="" href="/en">Home</a></b></li>
+                            <li class="headerlink"><b><a class="" href="/Experiences/en">Experiences</a></b></li>
+                            <li class="headerlink"><b><a class="" href="/Offers/en">Offers</a></b></li>
+                                <li class="about-ul headerlink"><a class="" href="/aboutus/en">About Us</a></li>
+                                <li class="headerlink"><a class="" href="/aboutus/en#contactus">Contact Us</a></li>
+                </ul>
+                    <ul class="hide-on-med-and-down">
+
+                            <li class="reglog-ul"><a class="registerButton waves-effect waves-light btn" style="margin:0px" href="/Identity/Account/Register/en">Register</a></li>
+                            <li class="reglog-ul"><a class="loginButton modal-trigger" href="/Identity/Account/Login/en">Login</a></li>
+
+                        <li class="reglog-ul"><a class="dropdown-trigger" href="#!" data-target="dropdown1">English<i class="material-icons right">arrow_drop_down</i></a></li>
+                    </ul>
+                <!-- Dropdown Structure -->
+
+                <ul id='dropdown1' class='dropdown-content'>
+                        <li><a style="cursor:pointer" onclick="ChangeLanguage('/movie/violent-night-2/en', 'en')">English</a></li>
+                </ul>
+                <ul id='dropdown3' class='dropdown-content'>
+                    <li><a title="My Profile" class="black-text" onclick="" href="/Identity/Account/Manage/en">My Profile</a></li>
+                    <li><a class="black-text" onclick="" href="/order-history/en">Order History</a></li>
+                    <li><a href="/Identity/Account/Logout/en" class="black-text">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+        <ul class="sidenav" id="mobile-demo" style="z-index: 999999">
+            <li><a class="brand-logo" style="text-align:center;margin-bottom:15px" href="/"><img class="logoImg" src="/img/GC_logo.png" style="height:60px" /></a></li>
+            <li><h5 style="padding: 20px 32px 0 32px; color: #9d9898">Menu</h5></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="" href="/en">Home</a></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="" href="/Experiences/en">Experiences</a></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="" href="/Offers/en">Offers</a></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="" href="/aboutus/en">About Us</a></li>
+                <li><a onclick="M.Sidenav.getInstance(document.querySelector('#mobile-demo')).close(); $('.sidelink').css('color', 'white');$(this).css('color','#A952E8')" class="sidelink" style="" href="/aboutus/en#contactus">Contact Us</a></li>
+            <li><h5 style="padding: 20px 32px 0 32px; color: #9d9898">Language</h5></li>
+                <li><a style="color:#A952E8" onclick="ChangeLanguage('/movie/violent-night-2/en', 'en')">English</a></li>
+                <li class="reglog-ul"><a class="registerButton waves-effect waves-light btn" style="margin:0px;width:80%;margin:auto" href="/Identity/Account/Register/en">Register</a></li>
+                <li class="reglog-ul"><a class=" loginButton outbtn waves-effect waves-light btn" style="width: 80%; margin: auto;margin-top:10px" href="/Identity/Account/Login/en">Login</a></li>
+        </ul>
+        <ul id='dropdown2' class='dropdown-content'>
+                <li><a style="cursor:pointer" class="black-text" onclick="ChangeLanguage('/movie/violent-night-2/en', 'en')">English</a></li>
+        </ul>
+        <ul id='dropdown4' class='dropdown-content'>
+            <li><a class="black-text" onclick="" href="/Identity/Account/Manage">My Profile</a></li>
+            <li><a href="#" class="black-text" onclick="">Order History</a></li>
+            <li><a onclick="Logout();" class="black-text">Logout</a></li>
+        </ul>
+    </header>
+
+    <style>
+    .showtime {
+        font-size: 16px;
+    }
+    table {
+        width: auto
+    }
+
+    tr {
+        border-bottom: 0px
+    }
+
+    td {
+        padding: 0px 10px
+    }
+    .cinemafiltera.active, .showtimefiltera.active, .experiencefiltera.active {
+        font-weight: bold;
+        background-color: white;
+    }
+    .datefilterbtn {
+        width: 100px !important;
+        height: 100px !important;
+        margin:auto;
+        background-color: transparent;
+        color: white;
+        text-align: center;
+        border-radius: 20px;
+        cursor:pointer
+    }
+    .datefilterdiv {
+        display: table-cell;
+        vertical-align: middle;
+        height: 100px;
+        text-align: center;
+        width: 100px
+    }
+    #datescarousel .slick-track, #datescarousel .slick-list {
+        height: 100px;
+    }
+    .hoverable:hover {
+        -webkit-box-shadow: 0 -3px 17px 0 #572d78, 0 8px 17px 0 #572d78;
+        box-shadow: 0 -3px 17px 0 #572d78, 0 8px 17px 0 #572d78;
+    }
+        .datefilterbtn:hover {
+            color: #A951E9
+        }
+        .datefilterbtn.active {
+            background-color: #A952E8;
+        }
+        .datefilterbtn.active:hover {
+            color:white;
+        }
+    .datesmall {
+        font-size: 17px;
+    }
+    .datelarge {
+        font-weight: bold;
+        font-size: 30px;
+    }
+    .time-search-element:hover {
+        -webkit-box-shadow: 0px 0px 23px -1px #240C37;
+        -moz-box-shadow: 0px 0px 23px -1px #240C37;
+        box-shadow: 0px 0px 23px -1px #240C37;
+        cursor: pointer;
+        top: 5px;
+    }
+
+    .tdvalue {
+        width: 100%;
+        }
+    .time-search-element {
+        position: relative;
+        top: 10px;
+        transition: all .35s;
+        margin:5px !important;
+    }
+    .rightonmobile {
+        text-align:left;
+        padding-left:65px
+    }
+
+    .leftonmobile {
+         text-align:left;
+        padding-left:65px
+    }
+    #movie-rating {
+        width: 100vw;
+        height: 100vh !important;
+        max-height: unset !important;
+        margin: 0px;
+        padding: 0px;
+        z-index: 9999999999999999 !important;
+        top: 0px !important;
+        overflow:auto;
+    }
+
+        #movie-rating .modal-content {
+            display: table;
+            width: 100%
+        }
+
+        #movie-rating .login-alert {
+            height: 100vh !important;
+            border: 0px !important;
+            display: table-cell;
+            vertical-align: middle;
+            width: 100%;
+            padding: 50px 0px;
+        }
+    @media(max-width:992px) {
+        .filterrow{
+            margin-bottom:0px !important;
+            margin-top:0px !important
+        }
+        #experiencesdropdown {
+            left: 5% !important;
+            border-radius: 20px;
+            width: 90% !important;
+        }
+        #datescarousel {
+            width: 100% !important;
+            padding:0 10px !important
+        }
+        .searchtable {
+            margin: 15px 0;
+        }
+        .rightonmobile {
+            text-align:right;
+            padding-left: unset;
+            padding-right: 30px;
+
+        }
+        .leftonmobile {
+            text-align: left;
+            padding-left: 15px;
+
+        }
+    }
+    .moviethumb{
+        width:100%;
+    }
+    .grounded-radiants {
+        position: relative;
+        border1: 5px solid transparent;
+        border-radius1: 35px;
+        background1: linear-gradient(to right, rgb(168,72,235), rgb(255,4,161));
+        background-clip1: padding-box;
+        padding: 0px 0px !important;
+        font-size: 12px;
+        color: white;
+        text-transform:initial;
+        /* just to show box-shadow still works fine */
+        box-shadow1: 0 3px 9px black, inset 0 0 9px white;
+        margin-left:65px;float:left;
+    }
+
+        /*.grounded-radiants::after {
+            position: absolute;
+            top: 1px;
+            bottom: 0px;
+            left: 1px;
+            right: 0px;
+            background: #0D0017;
+            content: '';
+            z-index: -1;
+            border-radius: 35px;
+            height: calc(100% - 2px);
+            width: calc(100% - 2px);
+        }*/
+
+         @media(max-width:992px)
+         {
+             .grounded-radiants {
+            margin-right:20px;float:right;
+        }
+         }
+    @media(max-width:776px) {
+        .movietitle{
+            font-size:20px !important;
+        }
+
+        .datefilterbtn, .datefilterdiv {
+            width: 70px !important;
+            height: 70px !important;
+        }
+        #datescarousel .slick-track, #datescarousel .slick-list {
+            height: 73px;
+        }
+        .datesmall{
+            font-size:13px;
+        }
+        .datelarge{
+            font-size:20px;
+        }
+        td {
+            padding: 5px 10px
+        }
+    }
+    @media(max-width:600px)
+    {
+        .moviethumb {
+            height: 50vh;
+            width: auto;
+        }
+    }
+</style>
+<div class="content">
+    <div class="section sectionMobile">
+        <div class="row">
+            <div class="col s12">
+                <p class="section-title movietitle" style="margin-bottom:10px;margin-top:20px">VIOLENT NIGHT 2</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col l2 m6 s12">
+                <img src="/Media/b4cc3b97-2b4c-4110-940e-83c41c44919c.jpg" class="moviethumb" style="border-radius:10px" />
+            </div>
+            <div class="col l6 m6 s12">
+                <div class="book-play">
+                        <a class="waves-effect waves-light btn" href="#sessions">Book now</a>
+                        <a class="modal-trigger" href="#trailerModal_">
+                            <table><tr style="border-bottom:0px"><td style="padding:0px"><img class="play-trailer" src="/img/play-trailer.png" /></td><td style="padding:0px"><div class="play-trailertxt">Play trailer</div></td></tr></table>
+
+
+                        </a>
+                        <div id="trailerModal_" class="modal trailermodal">
+                           
+                            <div class="modal-content trailer-modalcontent">
+                                <a href="#!" class="modal-close waves-effect btn-flat white black-text" style="position:absolute;top:10px;right:10px"><i class="material-icons">close</i></a>
+                                <iframe class="iframetrailer" src="https://www.youtube.com/embed/Hs5PrFL5zgk?rel=0&amp;showinfo=0&amp;iv_load_policy=3&amp;modestbranding=1&amp;disablekb=1&amp;playsinline=1&amp;cc_load_policy=0&amp;cc_lang_pref=auto&amp;enablejsapi=1&amp;widgetid=2?autoplay=1&showinfo=0&controls=1" title="Movie Trailer"></iframe>
+                            </div>
+                        </div>
+                </div>
+                <p class="movie-desc">When a group of mercenaries attack the estate of a wealthy family, Santa Claus must step in to save the day.</p>
+                <div class="cast"><b>Cast:</b> <i>David Harbour    Kristen Bell  Jared Harris  Joe Pantoliano Maxwell Friedman  Daniela Melchior Andrew Bachelor</i></div>
+                <div class="director"><b>Director:</b> <i>Tommy Wirkola</i></div>
+                <div class="movie-details">
+                    <img src="/img/grey-clock.png" style="vertical-align:middle;width:22px;height:20px" /> 110 mns
+                </div>
+                <div class="movie-details">
+                    <img src="/img/genre.png" style="vertical-align:middle;width:18px;height:13px" />  Action | Comedy
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <div class="fullscreen" style="padding: 10px; background-color: #240C37 ">
+        <input type="hidden" name="datefilter" id="datefilter" value="Today" />
+        <div id="datescarousel" style="padding:0 75px;width:80%;margin:auto;">
+
+                    <center>
+                        <a onclick="filterByDate('Today', 'Today', [{TicketName:'STD',times:['14:15','17:00','19:15','22:00']},{TicketName:'STD',times:['14:00','16:30','19:00','21:30']},{TicketName:'',times:[]},{TicketName:'offline',times:[]}]); $('.datefilterbtn').removeClass('active');$(this).addClass('active')" class="datefilterbtn active" style="display: table; height: 400px; overflow: hidden;">
+                            <div class="datefilterdiv">
+
+                                <span class="datesmall">Dec</span><br /><span class="datelarge">06</span><br /><span class="datesmall">Sun</span>
+
+                            </div>
+                        </a>
+                    </center>
+                    <center>
+                        <a onclick="filterByDate('2026-12-07', '2026-12-07', [{TicketName:'STD',times:['14:15','17:00','19:15','22:00']},{TicketName:'STD',times:['14:00','16:30','19:00','22:00']},{TicketName:'',times:[]},{TicketName:'offline',times:[]}]); $('.datefilterbtn').removeClass('active');$(this).addClass('active')" class="datefilterbtn " style="display: table; height: 400px; overflow: hidden;">
+                            <div class="datefilterdiv">
+
+                                <span class="datesmall">Dec</span><br /><span class="datelarge">07</span><br /><span class="datesmall">Mon</span>
+
+                            </div>
+                        </a>
+                    </center>
+                    <center>
+                        <a onclick="filterByDate('2026-12-08', '2026-12-08', [{TicketName:'STD',times:['14:15','17:00','19:15','22:00']},{TicketName:'STD',times:['14:00','16:30','19:00','22:00']},{TicketName:'',times:[]},{TicketName:'offline',times:[]}]); $('.datefilterbtn').removeClass('active');$(this).addClass('active')" class="datefilterbtn " style="display: table; height: 400px; overflow: hidden;">
+                            <div class="datefilterdiv">
+
+                                <span class="datesmall">Dec</span><br /><span class="datelarge">08</span><br /><span class="datesmall">Tue</span>
+
+                            </div>
+                        </a>
+                    </center>
+                    <center>
+                        <a onclick="filterByDate('2026-12-09', '2026-12-09', [{TicketName:'STD',times:['14:15','17:00','19:15','22:00']},{TicketName:'STD',times:['14:00','16:30','19:00','21:30']},{TicketName:'',times:[]},{TicketName:'offline',times:[]}]); $('.datefilterbtn').removeClass('active');$(this).addClass('active')" class="datefilterbtn " style="display: table; height: 400px; overflow: hidden;">
+                            <div class="datefilterdiv">
+
+                                <span class="datesmall">Dec</span><br /><span class="datelarge">09</span><br /><span class="datesmall">Wed</span>
+
+                            </div>
+                        </a>
+                    </center>
+        </div>
+
+    </div>
+<div class="content">
+    <div class="section" id="sessions">
+        <div class="row">
+            <div class="col s12">
+                <input type="hidden" name="experiencefilter" id="experiencefilter" value="" />
+                <input type="hidden" name="regionfilter" id="regionfilter" value="" />
+                <input type="hidden" name="cinemafilter" id="cinemafilter" />
+                    <a class='dropdown-trigger waves-effect grounded-radiants dropdown-filter' href='#' data-target='cinemasdropdown'>
+
+                        <table style="width:auto">
+                            <tr style="border-bottom:0px"><td id="cinemavalue" style="padding: 0px; letter-spacing: 0px">Cinema</td><td style="padding: 0px; letter-spacing: 0px"><i class="material-icons" style="margin-top:4px">expand_more</i></td></tr>
+                        </table>
+                    </a>
+                <a class='dropdown-trigger waves-effect grounded-radiants dropdown-filter' href='#' data-target='experiencesdropdown'>
+                    <table style="width:auto"><tr style="border-bottom:0px"><td style="padding:0px;letter-spacing:0px">Movie experience :</td><td style="padding: 0px; letter-spacing: 0px">&nbsp;<span id="experiencevalue">ALL</span></td><td style="padding: 0px; letter-spacing: 0px"><i class="material-icons" style="margin-top:4px">keyboard_arrow_down</i></td></tr></table>
+                </a>
+
+            </div>
+        </div>
+                <div class="row search-div hoverable" data-region="1" style="display:block;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>Today</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                ABC Achrafieh
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="STD" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%">STD</div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="STD" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="14:15" onclick="CheckUser(220002,'en','STD','0000000004')"><span class="showtime">14:15</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="17:00" onclick="CheckUser(220003,'en','STD','0000000004')"><span class="showtime">17:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="19:15" onclick="CheckUser(220004,'en','STD','0000000004')"><span class="showtime">19:15</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="22:00" onclick="CheckUser(220005,'en','STD','0000000004')"><span class="showtime">22:00</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>Today</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Grand ABC Dbayeh
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="STD" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%">STD</div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="STD" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="14:00" onclick="CheckUser(170749,'en','STD','0000000006')"><span class="showtime">14:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="16:30" onclick="CheckUser(170750,'en','STD','0000000006')"><span class="showtime">16:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="19:00" onclick="CheckUser(170751,'en','STD','0000000006')"><span class="showtime">19:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="21:30" onclick="CheckUser(170752,'en','STD','0000000006')"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>Today</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Grand ABC Verdun
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%"></div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="16:30" onclick="CheckUser(134729,'en','','0000000008')"><span class="showtime">16:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="19:00" onclick="CheckUser(134730,'en','','0000000008')"><span class="showtime">19:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="21:30" onclick="CheckUser(134731,'en','','0000000008')"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>Today</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Las salinas
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="offline" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%"></div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="offline" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="15:30"><span class="showtime">15:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="17:30"><span class="showtime">17:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="19:30"><span class="showtime">19:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="21:30"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-07</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                ABC Achrafieh
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="STD" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%">STD</div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="STD" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="14:15" onclick="CheckUser(220028,'en','STD','0000000004')"><span class="showtime">14:15</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="17:00" onclick="CheckUser(220029,'en','STD','0000000004')"><span class="showtime">17:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="19:15" onclick="CheckUser(220030,'en','STD','0000000004')"><span class="showtime">19:15</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="22:00" onclick="CheckUser(220031,'en','STD','0000000004')"><span class="showtime">22:00</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-07</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Grand ABC Dbayeh
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="STD" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%">STD</div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="STD" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="14:00" onclick="CheckUser(170779,'en','STD','0000000006')"><span class="showtime">14:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="16:30" onclick="CheckUser(170780,'en','STD','0000000006')"><span class="showtime">16:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="19:00" onclick="CheckUser(170781,'en','STD','0000000006')"><span class="showtime">19:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="22:00" onclick="CheckUser(170782,'en','STD','0000000006')"><span class="showtime">22:00</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-07</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Grand ABC Verdun
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%"></div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="14:00" onclick="CheckUser(134768,'en','','0000000008')"><span class="showtime">14:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="16:30" onclick="CheckUser(134769,'en','','0000000008')"><span class="showtime">16:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="19:00" onclick="CheckUser(134770,'en','','0000000008')"><span class="showtime">19:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="21:30" onclick="CheckUser(134771,'en','','0000000008')"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-07</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Las salinas
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="offline" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%"></div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="offline" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="15:30"><span class="showtime">15:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="17:30"><span class="showtime">17:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="19:30"><span class="showtime">19:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="21:30"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-08</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                ABC Achrafieh
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="STD" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%">STD</div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="STD" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="14:15" onclick="CheckUser(220054,'en','STD','0000000004')"><span class="showtime">14:15</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="17:00" onclick="CheckUser(220055,'en','STD','0000000004')"><span class="showtime">17:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="19:15" onclick="CheckUser(220056,'en','STD','0000000004')"><span class="showtime">19:15</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="22:00" onclick="CheckUser(220057,'en','STD','0000000004')"><span class="showtime">22:00</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-08</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Grand ABC Dbayeh
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="STD" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%">STD</div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="STD" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="14:00" onclick="CheckUser(170809,'en','STD','0000000006')"><span class="showtime">14:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="16:30" onclick="CheckUser(170810,'en','STD','0000000006')"><span class="showtime">16:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="19:00" onclick="CheckUser(170811,'en','STD','0000000006')"><span class="showtime">19:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="22:00" onclick="CheckUser(170812,'en','STD','0000000006')"><span class="showtime">22:00</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-08</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Grand ABC Verdun
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%"></div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="14:00" onclick="CheckUser(134808,'en','','0000000008')"><span class="showtime">14:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="16:30" onclick="CheckUser(134809,'en','','0000000008')"><span class="showtime">16:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="19:00" onclick="CheckUser(134810,'en','','0000000008')"><span class="showtime">19:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="21:30" onclick="CheckUser(134811,'en','','0000000008')"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-08</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Las salinas
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="offline" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%"></div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="offline" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="15:30"><span class="showtime">15:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="17:30"><span class="showtime">17:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="19:30"><span class="showtime">19:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="21:30"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-09</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                ABC Achrafieh
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="STD" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%">STD</div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="STD" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="14:15" onclick="CheckUser(220080,'en','STD','0000000004')"><span class="showtime">14:15</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="17:00" onclick="CheckUser(220081,'en','STD','0000000004')"><span class="showtime">17:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="19:15" onclick="CheckUser(220082,'en','STD','0000000004')"><span class="showtime">19:15</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="22:00" onclick="CheckUser(220083,'en','STD','0000000004')"><span class="showtime">22:00</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-09</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Grand ABC Dbayeh
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="STD" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%">STD</div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="STD" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="14:00" onclick="CheckUser(170839,'en','STD','0000000006')"><span class="showtime">14:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="16:30" onclick="CheckUser(170840,'en','STD','0000000006')"><span class="showtime">16:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="19:00" onclick="CheckUser(170841,'en','STD','0000000006')"><span class="showtime">19:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="STD" data-time="21:30" onclick="CheckUser(170842,'en','STD','0000000006')"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-09</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Grand ABC Verdun
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%"></div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="14:00" onclick="CheckUser(134848,'en','','0000000008')"><span class="showtime">14:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="16:30" onclick="CheckUser(134849,'en','','0000000008')"><span class="showtime">16:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="19:00" onclick="CheckUser(134850,'en','','0000000008')"><span class="showtime">19:00</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" data-experience="" data-time="21:30" onclick="CheckUser(134851,'en','','0000000008')"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row search-div hoverable" data-region="1" style="display:none;position:relative;margin-bottom:0px;border-radius:20px;margin-top:20px">
+                    <div class="listcontainer">
+                        <div class="search-item" style="display:none">
+
+
+                            <div>2026-12-09</div>
+
+
+                        </div>
+                        <div class="search-item col l4 s6 " style="margin-top: 10px; margin-bottom: 10px;display: table">
+                            <div style="display:table-cell;vertical-align:middle" class="leftonmobile">
+                                Las salinas
+                            </div>
+                        </div>
+                        <div class="col l4 s6" style="margin-top: 10px; margin-bottom: 10px">
+                            <div data-experience="offline" class="experience-search-div ticketname" style="display: table;width:100%;height:100%">
+                                <div class="rightonmobile" style="display: table-cell; vertical-align: middle;width:100%;height:100%"></div>
+                            </div>
+                        </div>
+                        <div class="col l4 s12 " style="margin-top: 10px; margin-bottom: 10px;display:table">
+                            <div data-experience="offline" class="experience-search-div" style="display: table-cell; vertical-align: middle">
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="15:30"><span class="showtime">15:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="17:30"><span class="showtime">17:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="19:30"><span class="showtime">19:30</span></a>
+                                        <a class="waves-effect waves-light btn btn-time time-search-element" style="color:black !important;background-color:lightgray !important" data-experience="offline" data-time="21:30"><span class="showtime">21:30</span></a>
+                                <div class="clearfix" style="height:20px"></div>
+                            </div>
+                        </div>
+                        <div class="col s12  " style="display:none">
+
+                        </div>
+                    </div>
+                </div>
+    </div>
+</div>
+<ul id='datesdropdown' class='dropdown-content'>
+    <li><a onclick="filterByDate('','Date',[])">Date</a></li>
+        <li><a onclick="filterByDate('Today','Today', [{TicketName:STD,times:[{14:15},{17:00},{19:15},{22:00},}])" style="text-transform:none">Today</a></li>
+        <li><a onclick="filterByDate('2026-12-07','2026-12-07', [{TicketName:STD,times:[{14:15},{17:00},{19:15},{22:00},}])" style="text-transform:none">2026-12-07</a></li>
+        <li><a onclick="filterByDate('2026-12-08','2026-12-08', [{TicketName:STD,times:[{14:15},{17:00},{19:15},{22:00},}])" style="text-transform:none">2026-12-08</a></li>
+        <li><a onclick="filterByDate('2026-12-09','2026-12-09', [{TicketName:STD,times:[{14:15},{17:00},{19:15},{22:00},}])" style="text-transform:none">2026-12-09</a></li>
+        <li><a onclick="filterByDate('Today','Today', [{TicketName:STD,times:[{14:00},{16:30},{19:00},{21:30},}])" style="text-transform:none">Today</a></li>
+        <li><a onclick="filterByDate('2026-12-07','2026-12-07', [{TicketName:STD,times:[{14:00},{16:30},{19:00},{22:00},}])" style="text-transform:none">2026-12-07</a></li>
+        <li><a onclick="filterByDate('2026-12-08','2026-12-08', [{TicketName:STD,times:[{14:00},{16:30},{19:00},{22:00},}])" style="text-transform:none">2026-12-08</a></li>
+        <li><a onclick="filterByDate('2026-12-09','2026-12-09', [{TicketName:STD,times:[{14:00},{16:30},{19:00},{21:30},}])" style="text-transform:none">2026-12-09</a></li>
+        <li><a onclick="filterByDate('Today','Today', [{TicketName:,times:[}])" style="text-transform:none">Today</a></li>
+        <li><a onclick="filterByDate('2026-12-07','2026-12-07', [{TicketName:,times:[}])" style="text-transform:none">2026-12-07</a></li>
+        <li><a onclick="filterByDate('2026-12-08','2026-12-08', [{TicketName:,times:[}])" style="text-transform:none">2026-12-08</a></li>
+        <li><a onclick="filterByDate('2026-12-09','2026-12-09', [{TicketName:,times:[}])" style="text-transform:none">2026-12-09</a></li>
+        <li><a onclick="filterByDate('Today','Today', [{TicketName:offline,times:[}])" style="text-transform:none">Today</a></li>
+        <li><a onclick="filterByDate('2026-12-07','2026-12-07', [{TicketName:offline,times:[}])" style="text-transform:none">2026-12-07</a></li>
+        <li><a onclick="filterByDate('2026-12-08','2026-12-08', [{TicketName:offline,times:[}])" style="text-transform:none">2026-12-08</a></li>
+        <li><a onclick="filterByDate('2026-12-09','2026-12-09', [{TicketName:offline,times:[}])" style="text-transform:none">2026-12-09</a></li>
+</ul>
+<ul id='cinemasdropdown' class='dropdown-content'>
+    <li><a onclick="filterByCinema('','Cinema', $(this))" id="cinemavalue" class="cinemafiltera">Cinema</a></li>
+        <li><a onclick="filterByCinema('ABC Achrafieh','ABC Achrafieh', $(this))" id="cinemafilter_0" class="cinemafiltera " style="text-transform:none">ABC Achrafieh</a></li>
+        <li><a onclick="filterByCinema('Grand ABC Dbayeh','Grand ABC Dbayeh', $(this))" id="cinemafilter_1" class="cinemafiltera " style="text-transform:none">Grand ABC Dbayeh</a></li>
+        <li><a onclick="filterByCinema('Grand ABC Verdun','Grand ABC Verdun', $(this))" id="cinemafilter_2" class="cinemafiltera " style="text-transform:none">Grand ABC Verdun</a></li>
+        <li><a onclick="filterByCinema('Las salinas','Las salinas', $(this))" id="cinemafilter_3" class="cinemafiltera " style="text-transform:none">Las salinas</a></li>
+</ul>
+<ul id='experiencesdropdown' class='dropdown-content'>
+    <li><a onclick="filterByExperience('','ALL', $(this))" class="experiencefiltera">ALL</a></li>
+        <li ><a onclick="filterByExperience('STD','STD', $(this))" class="experiencefiltera " style="text-transform:none">STD</a></li>
+        <li ><a onclick="filterByExperience('','', $(this))" class="experiencefiltera " style="text-transform:none"></a></li>
+        <li ><a onclick="filterByExperience('offline','offline', $(this))" class="experiencefiltera " style="text-transform:none">offline</a></li>
+</ul>
+<ul id='regionsdropdown' class='dropdown-content'>
+    <li><a onclick="filterByRegion('','All Regions', $(this))" class="experiencefiltera">All Regions</a></li>
+<li><a onclick="filterByRegion('1','Lebanon', $(this))" class="regionfiltera" style="text-transform:none">Lebanon</a></li>
+</ul>
+<ul id='showtimesdropdown' class='dropdown-content'>
+    <li><a onclick="filterByShowTime('','Time', $(this))" class="showtimefiltera">Time</a></li>
+        <li><a onclick="filterByShowTime('14:15','14:15', $(this))" class="showtimefiltera" style="text-transform:none">14:15</a></li>
+        <li><a onclick="filterByShowTime('17:00','17:00', $(this))" class="showtimefiltera" style="text-transform:none">17:00</a></li>
+        <li><a onclick="filterByShowTime('19:15','19:15', $(this))" class="showtimefiltera" style="text-transform:none">19:15</a></li>
+        <li><a onclick="filterByShowTime('22:00','22:00', $(this))" class="showtimefiltera" style="text-transform:none">22:00</a></li>
+        <li><a onclick="filterByShowTime('14:00','14:00', $(this))" class="showtimefiltera" style="text-transform:none">14:00</a></li>
+        <li><a onclick="filterByShowTime('16:30','16:30', $(this))" class="showtimefiltera" style="text-transform:none">16:30</a></li>
+        <li><a onclick="filterByShowTime('19:00','19:00', $(this))" class="showtimefiltera" style="text-transform:none">19:00</a></li>
+        <li><a onclick="filterByShowTime('21:30','21:30', $(this))" class="showtimefiltera" style="text-transform:none">21:30</a></li>
+        <li><a onclick="filterByShowTime('15:30','15:30', $(this))" class="showtimefiltera" style="text-transform:none">15:30</a></li>
+        <li><a onclick="filterByShowTime('17:30','17:30', $(this))" class="showtimefiltera" style="text-transform:none">17:30</a></li>
+        <li><a onclick="filterByShowTime('19:30','19:30', $(this))" class="showtimefiltera" style="text-transform:none">19:30</a></li>
+</ul>
+<div id="movie-rating" class="modal" style="background-color:transparent !important">
+    <div class="modal-content" style="background-color:transparent;padding:0px">
+        <div class="login-alert">
+
+            <div class="login-alert-title center">
+                Entry Rules
+            </div>
+            <center>
+                    <h3>PG16</h3>
+                    <p style="text-align:center;width:80%;margin:auto;margin-top:30px;">Parental guidance is required for viewers under the age of 16. <br/>- No Children under 3 years of age are permitted to any screenings. <br/>- Please note tickets once purchased, it can't be refunded or exchanged. <br/>- Outside food and drink are not allowed in the cinema. <br/>- No admission will be allowed without ID as proof of age.</p>
+
+                <a href="/terms/en" onclick="" target="_blank" style="color: #A952E8;margin-top:30px;display:block">Terms &amp; Conditions</a>
+                <a class="btn modal-close" id="iagreebtn" style="width:150px;margin-top:30px;text-transform:initial">I Agree</a><br />
+                <a class="btn-default btn-outline white-text modal-close" onclick="var instance = M.Modal.getInstance(document.querySelector('#movie-rating'));instance.close();" style="width: 150px; margin-top: 20px">Cancel</a>
+            </center>
+        </div>
+    </div>
+</div>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" media="screen" rel="stylesheet">
+    <footer class="footer-content" style="padding-bottom:0px;padding-top:50px;">
+        <div class="fullscreen">
+            <div class="content">
+                <div class="section">
+                    <div class="row">
+                        <div class="col l2 s12">
+                            <img src="/img/footerlogo.png" style="width:117px;max-width:100%" /><br />
+                            <h6 class="white-text">Download the mobile app</h6>
+                            <table style="width:auto;">
+                                <tr style="border-bottom:0px">
+                                    <td><a target="_blank"><span class="fab fa-google-play" style="font-size:30px;color:white"></span></a></td>
+                                    <td style="width:30px"></td>
+                                    <td><a target="_blank"><span class="fab fa-apple" style="font-size:30px;color:white"></span></a></td>
+                                </tr>
+                            </table>
+                        </div>
+                        <div class="col l2 s7">
+                            <ul style="padding:0">
+                                <li style="">Movies</li>
+                                <li>&nbsp;</li>
+                                    <li><a class="grey-text text-lighten-3" onclick="var instance = M.Tabs.getInstance(document.querySelector('#movietabs')); instance.select('movies_1')" href="/#movies_1"><b>Now Showing</b></a></li>
+                                    <li>&nbsp;</li>
+                                    <li><a class="grey-text text-lighten-3" onclick="var instance = M.Tabs.getInstance(document.querySelector('#movietabs')); instance.select('movies_2')" href="/#movies_2"><b>Coming Soon</b></a></li>
+                                    <li>&nbsp;</li>
+
+                            </ul>
+                        </div>
+                        <div class="col l2 s5">
+                            <ul style="padding:0">
+                                        <li><a style="color:white!important" href="/en">Home</a></li>
+                                        <li>&nbsp;</li>
+                                        <li><a style="color:white!important" href="/Experiences/en">Experiences</a></li>
+                                        <li>&nbsp;</li>
+                                        <li><a style="color:white!important" href="/Offers/en">Offers</a></li>
+                                        <li>&nbsp;</li>
+                            </ul>
+                        </div>
+                        <div class="col l2 s7">
+                            <ul style="padding:0">
+                                        <li><a style="color:white!important" href="/aboutus/en">About Us</a></li>
+                                        <li>&nbsp;</li>
+                                        <li><a style="color:white!important" href="/aboutus/en#contactus">Contact Us</a></li>
+                                        <li>&nbsp;</li>
+                                <li><a style="color:white!important" href="/terms/en">Terms and conditions</a></li>
+                                <li>&nbsp;</li>
+                            </ul>
+                        </div>
+                        <div class="col l4 s5">
+                            <p><b>Follow us</b></p>
+                            <div class="footer-socialicons">
+                                    <div class="icon-container"><a href="https://www.facebook.com/GCKuwait/" target="_blank"><span class="fab fa-facebook-f" style="padding-top:4px"></span></a></div>
+                                    <div class="icon-container"><a href="https://www.instagram.com/gc_kuwait/" target="_blank"><span class="fab fa-instagram" style="padding-top:4px"></span></a></div>
+                                    <div class="icon-container"><a href="https://twitter.com/gc_kuwait" target="_blank"><span class="fab fa-twitter" style="padding-top:4px"></span></a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-copyright" style="background-color: #2d054e">
+            <div class="fullscreen">
+                <div class="content">
+                    <div class="section" style="padding-bottom:0px">
+                        <div class="row" style="margin:0px">
+                            <div class="col l8 s12"><table><tr style="border-bottom:0px"><td style="padding:0px;height:71px;">Copyright © Grand Cinemas. All rights reserved.</td></tr></table></div>
+                            <div class="col l4 s12"><a class="grey-text text-lighten-4 poweredby" href="https://codingelephants.com" target="_blank"><table style="direction:ltr;" :"")"><tr style="border-bottom:0px"><td style="padding:0px">Powered by</td><td style="padding:0px 10px"><img src="/img/codingelephants.png" title="Coding Elephants" style="width:100px;margin-top:10px" /></td></tr></table> </a></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <div id="login-alert" class="modal" style="background-color:transparent !important">
+        <div class="modal-content" style="background-color:transparent;padding:0px">
+            <div class="login-alert">
+                <a class="right btn-flat modal-close" style="text-align:right">
+                    <img src="/img/alert-close2.png" style="width:30px" onclick="closeLogin()" />
+                </a>
+                <form method="post" action="/home/SignInPop">
+                    <input type="hidden" id="redirecthidden" name="redirecthidden" />
+                    <input type="hidden" id="lang" name="lang" value="en" />
+                    <div class="row login-alertrow">
+                        <div class="col s12">
+                            <div class="login-alert-title">
+                                sign in
+                            </div>
+                        </div>
+                        <div class="col l6 m6">
+                            <input type="email" id="email" name="email" placeholder="Email" style="margin-bottom:25px;" />
+                            <input type="password" id="password" name="password" placeholder="Password" />
+                            <a id="forgot-password" href="/Identity/Account/ForgotPassword" class="forgotpass">
+                                Forgot password
+                            </a>
+                            <button type="submit" class="waves-effect waves-light btn signin-btn">sign in</button>
+                            <div class="">
+                                    <p>
+                                        <label>
+                                            <input type="checkbox" id="rememberme" name="rememberme" class="filled-in" checked="checked" />
+                                            <span style="color:white">Remember me</span>
+                                        </label>
+                                    </p>
+                            </div>
+
+                        </div>
+                        <div class="col l6 m6 registerdiv">
+                            <div class="registernow">Register now to benefit from offers and discount!</div>
+                            <div class="register-div">
+                                <span class="white-text">Don&#x27;t have an account ?</span>
+                                <a id="popregbtn" href="/Identity/Account/Register/en" style="color: #A952E8">Register here</a>
+                            </div>
+                            <div class="clearfix"></div>
+                            <a href="/home/ContinueAsGuest/en" id="continueasguest" class="continueasguest">
+                                Continue as Guest
+                            </a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+        <div id="languagesmodal" class="modal" style="background-color:transparent !important">
+            <div class="modal-content" style="background-color:transparent;padding:0px">
+                <div class="login-alert">
+                    <a class="right btn-flat " onclick="closeLanguages();" style="position:absolute;right:10px">
+                        <img src="/img/alert-close2.png" style="width:30px" />
+                    </a>
+                    <div class="conatiner langcontainer">
+                        <div class="row langrow">
+                            <center>
+                                <img src="/img/langlogo.png" style="width:100px" /><br />
+                                
+                                <div id="langmsg" style="display:none" class="red-text">This field is required</div>
+                                <br />
+                                <a onclick="setCookies()" style="width:180px;margin-top:20px" class="btn white black-text waves-effect">Continue</a>
+                            </center>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            function setCookies()
+            {
+                var regionclicked = false, languageclicked = false;
+                var msg = "";
+
+                languageclicked = true;
+                    setCookieWORedirect('UserLanguage', 'en', 1000)
+                                if (!languageclicked) {
+                    $("#langmsg").show();
+                }
+
+                regionclicked = true;
+                setCookieWORedirect('UserRegion','1',1000)
+                                    if (!regionclicked) {
+                    $("#regionmsg").show();
+                    }
+                    if (regionclicked && languageclicked)
+                        window.location.href = "/";
+
+                }
+        </script>
+    <script src="/js/site.js?v=4q1jwFhaPaZgr8WAUSrux6hAuh0XDg9kPS3xIVq36I0"></script>
+    <script src="/js/materialize.min.js"></script>
+    <!-- cdnjs -->
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
+    <script>
+        function loadLazy() {
+            $('.lazy').Lazy({
+                // your configuration goes here
+                scrollDirection: 'vertical',
+                effect: 'fadeIn',
+                visibleOnly: true,
+                onError: function (element) {
+                    console.log('error loading ' + element.data('src'));
+                }
+            });
+        }
+
+        //$("a").on("click", () => {
+        //    $(".loading-wrapper").fadeIn();
+        //})
+        function closeLanguages() {
+            var el = document.querySelector('#languagesmodal');
+            var instance = M.Modal.getInstance(el);
+            instance.close();
+        }
+        window.addEventListener("beforeunload", function () {
+            $(".loading-wrapper").fadeIn();
+
+        });
+        document.addEventListener('DOMContentLoaded', function () {
+            var el = document.querySelectorAll('.modal');
+            M.Modal.init(el, {});
+
+	                languageclicked = true;
+                    setCookieWORedirect('UserLanguage', 'en', 1000)
+                    regionclicked = true;
+                    setCookieWORedirect('UserRegion','1',1000)
+                
+
+        });
+        $(document).ready(function () {
+
+            $(".loading-wrapper").fadeOut();
+            loadLazy();
+            $("html,body").trigger("scroll");
+                    $('.tabs').tabs();
+                    $('.modal').modal({
+                        onCloseEnd: function(){
+                            try {
+                                var iframe = $(this)[0].el.getElementsByTagName("iframe")[0];
+                                iframe.src = iframe.src.replace("autoplay=1", "");
+                            }
+                            catch (e) { }
+                        }
+                    });
+                    $('.sidenav').sidenav({edge:'left'});
+                    /*$('select').formSelect();*/
+                    $('.dropdown-trigger').dropdown({ coverTrigger: false, constrainWidth: false});
+                });
+                $('#closeAlertLogin').click(function () {
+                    $("#login-alert").css("visibility", "hidden");
+                });
+                /*$('.loginButton').click(function () {
+                    $("#login-alert").css("visibility", "visible");
+                });*/
+                $('.registerButton').click(function () {
+                    $("#login-alert").css("visibility", "visible");
+                });
+                function CheckAuthentication(link) {
+                    $.post("/home/CheckAuthentication", function (data) {
+                        if (!data.Authenticated) {
+                            $("#redirecthidden").val(link);
+                            $("#continueasguest").attr("href", "/Identity/Account/Register?returnUrl=" + encodeURI(link));
+                            $("#popregbtn").attr("href", "/home/ContinueAsGuest?returnUrl=" + encodeURI(link) + "&lang=en");
+                            var instance = M.Modal.getInstance(document.querySelector('#login-alert'));
+                            instance.open();
+                            return false;
+                        }
+                        else {
+                            return true;
+                        }
+                    })
+        }
+        function closeLogin() {
+            document.getElementById('login-alert').style.display = "none";
+        }
+    </script>
+    <script>
+
+        function ChangeLanguage(link, code) {
+            setCookie('UserLanguage', code, 1000);
+            window.location.href = link;
+        }
+        function Logout() {
+             $.ajax({
+            type: "POST",
+              url: "/Movie/Logout",
+              data: {},
+            dataType: 'text',
+             success: function (data) {
+                 if (data === "success") {
+                     location.reload();
+                 }
+            },
+            error: function (req, status, error) {
+                console.log(msg);
+            }
+        });
+        }
+        function getCookie(cname) {
+            let name = cname + "=";
+            let decodedCookie = decodeURIComponent(document.cookie);
+            let ca = decodedCookie.split(';');
+            for (let i = 0; i < ca.length; i++) {
+                let c = ca[i];
+                while (c.charAt(0) == ' ') {
+                    c = c.substring(1);
+                }
+                if (c.indexOf(name) == 0) {
+                    return c.substring(name.length, c.length);
+                }
+            }
+            return "";
+        }
+        function setCookie(cname, cvalue, exdays) {
+            const d = new Date();
+            d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+            let expires = "expires=" + d.toUTCString();
+            //$.cookie(cname, cvalue, { expires: d.toUTCString(), path: '/' });
+            document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+            setTimeout(function () {window.location.href = '/' + cvalue; },200);
+        }
+        function setCookieWORedirect(cname, cvalue, exdays) {
+            const d = new Date();
+            d.setTime(d.getTime() + (exdays * 24 * 60 * 60 * 1000));
+            let expires = "expires=" + d.toUTCString();
+            //$.cookie(cname, cvalue, { expires: d.toUTCString(), path: '/' });
+            document.cookie = cname + "=" + cvalue + ";" + expires + ";path=/";
+            //setTimeout(function () { window.location.href = '/' + cvalue; }, 200);
+        }
+        window.addEventListener("pageshow", function (event) {
+            var historyTraversal = event.persisted ||
+                (typeof window.performance != "undefined" &&
+                    window.performance.navigation.type === 2);
+            if (historyTraversal) {
+                // Handle page restore.
+                $(".loading-wrapper").fadeOut();
+
+            }
+        });
+    </script>
+    
+    <link rel="stylesheet" type="text/css" media="screen" href="/slick-1.8.1/slick/slick.css">
+    <link rel="stylesheet" type="text/css" media="screen" href="/slick-1.8.1/slick/slick-theme.css">
+    <script src="/slick-1.8.1/slick/slick.js" type="text/javascript" charset="utf-8"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        $("#datescarousel").slick({
+                    dots: false,
+                arrows: true,
+                infinite: false,
+                slidesToShow: 8,
+                slidesToScroll: 1,
+                centerMode: false,
+            centerPadding: '10px',
+
+            prevArrow: '<button class="slick-prev"><img src="/img/arrow left.png" style="align-self:center;width:15px" /></button>',
+            nextArrow: '<button class="slick-next"><img src="/img/arrow right.png" style="align-self: center; width: 15px" /></button>',
+                    
+                    rtl: false,
+            responsive: [
+                {
+                        breakpoint: 423,
+                    settings: {
+                            slidesToShow: 4,
+                        slidesToScroll: 1,
+                        infinite: false,
+                        dots: false,
+                    }
+                        },
+                    {
+                        breakpoint: 776,
+                        settings: {
+                            slidesToShow: 4,
+                            slidesToScroll: 1,
+                            infinite: false,
+                            dots: false
+                        }
+                        },
+                    {
+                        breakpoint: 1500,
+                        settings: {
+                            slidesToShow: 5,
+                            slidesToScroll: 1,
+                            infinite: false,
+                            dots: false
+                        }
+                        },
+                    {
+                        breakpoint: 1100,
+                        settings: {
+                            slidesToShow: 4,
+                            slidesToScroll: 1,
+                            infinite: false,
+                            dots: false
+                        }
+                        },
+                    // You can unslick at a given breakpoint now by adding:
+                    // settings: "unslick"
+                    // instead of a settings object
+                ]
+            });
+                });
+        function CheckUser(sessionId, langu, attribute, cinemaId) {
+            var domain = "";
+
+            var instance = M.Modal.getInstance(document.querySelector("#movie-rating"));
+            instance.open();
+            if (attribute != null && attribute != "") {
+                var date = $("#datefilter").val();
+                if (date == "Today")
+                    date = '2026-12-06';
+                $("#iagreebtn").attr("href", domain + "/sponsor/" + sessionId + "/" + cinemaId + "/" + langu + "/" + attribute + "/" + date);
+            }
+            else
+                $("#iagreebtn").attr("href", domain + "/select-seats/" + sessionId + "/" + cinemaId + "/" + langu);
+                        }
+        function filterByDate(date, display, times) {
+            var timess = '';
+for(var i=0;i<times.length;i++)
+{
+	var time = times[i];
+	time.times.map(t=>{
+	timess += " <li><a onclick=\"filterByShowTime('"+t+"','"+t+"', $(this))\" class=\"showtimefiltera\" style=\"text-transform:none\">"+t+"</a></li>";
+})
+}
+$("#showtimesdropdown").html(`<li><a onclick="filterByShowTime('','Time', $(this))" class="showtimefiltera">Time</a></li>` + timess)
+        $("#datevalue").html(display);
+        $("#datefilter").val(date);
+        SearchInTable();
+    }
+    function filterByCinema(cinema, display, f) {
+        $(".cinemafiltera").removeClass("active");
+        f.addClass("active");
+        $("#cinemavalue").html(display);
+        $("#cinemafilter").val(cinema);
+        SearchInTable();
+        }
+            function filterByExperience(experience, display, f) {
+        $(".experiencefiltera").removeClass("active");
+        f.addClass("active");
+        $("#experiencevalue").html(display);
+        $("#experiencefilter").val(experience);
+                SearchInTable();
+                $("#experiencesdropdown").hide();
+        }
+        function filterByRegion(regId, display, f) {
+            $(".regionfiltera").removeClass("active");
+            f.addClass("active");
+            $("#regionvalue").html(display);
+            $("#regionfilter").val(regId);
+            if (regId != '')
+                setCookieWORedirect("UserRegion", regId, 1000);
+            SearchInTable();
+            $("#regionsdropdown").hide();
+        }
+            function filterByShowTime(showtime, display, f) {
+                $(".showtimefiltera").removeClass("active");
+                f.addClass("active");
+        $("#showtimevalue").html(display);
+        $("#sessionfilter").val(showtime);
+        SearchInTable();
+    }
+    function SearchInTable() {
+        $(".search-div").show();
+        $(".time-search-element").show();
+        $(".experience-search-div").css({"display":"table"});
+        var datefilter = $("#datefilter").val().toLowerCase();
+        var cinemafilter = $("#cinemafilter").val().toLowerCase();
+        var cinemafilter = $("#cinemafilter").val().toLowerCase();
+        var experiencefilter = $("#experiencefilter").val().toLowerCase();
+        var regionfilter = $("#regionfilter").val();
+        var sessionfilter = "";//$("#sessionfilter").val().toLowerCase();
+        var nodes = document.getElementsByClassName('search-div');
+
+        for (i = 0; i < nodes.length; i++) {
+            if (nodes[i].innerHTML.toLowerCase().includes(datefilter) && nodes[i].innerHTML.toLowerCase().includes(cinemafilter) && nodes[i].innerHTML.toLowerCase().includes(sessionfilter) && nodes[i].innerHTML.toLowerCase().includes(experiencefilter) && (nodes[i].getAttribute("data-region") == regionfilter || regionfilter == '')) {
+                nodes[i].style.display = "block";
+            } else {
+                nodes[i].style.display = "none";
+            }
+        }
+        showExperiences(experiencefilter);
+        var timenodes = document.getElementsByClassName('time-search-element');
+        for (i = 0; i < timenodes.length; i++) {
+            if (timenodes[i].getAttribute("data-time").toLowerCase() == sessionfilter || sessionfilter == '') {
+                timenodes[i].style.display = "inline-block";
+
+            } else {
+                timenodes[i].style.display = "none";
+            }
+        }
+
+    }
+    function showExperiences(experiencefilter)
+    {
+        var experiencenodes = document.getElementsByClassName('experience-search-div');
+        for (i = 0; i < experiencenodes.length; i++) {
+            if (experiencenodes[i].getAttribute("data-experience").toLowerCase() == experiencefilter || experiencefilter == '') {
+                experiencenodes[i].style.display = "table";
+            } else {
+                experiencenodes[i].style.display = "none";
+            }
+        }
+    }
+    function toggleThis(f, i) {
+        $('.search-div').each((el) => {
+            console.log(el);
+            if ($('.search-div')[el].getAttribute('id') != 'searchdiv_' + i) {
+                $('.search-div')[el].classList.remove('search-divextended');
+            }
+        });
+        $('.expandicon').each((el) => {
+            if ($('.expandicon')[el].getAttribute('id') != 'arrow_' + i) {
+                $('.expandicon')[el].innerText = 'expand_more';
+            }
+        });
+
+        if (!$(f).hasClass('search-divextended')) {
+            $(f).addClass('search-divextended'); $('#arrow_' + i).text('expand_less');
+        }
+        else {
+            $(f).removeClass('search-divextended'); $('#arrow_' + i).text('expand_more');
+        }
+    }
+    </script>
+    <style>
+        .listcontainer {
+            position: relative;
+            display: flex;
+            width: 100%;
+        }
+
+        @media(max-width:992px) {
+            .listcontainer {
+                display: block;
+            }
+
+            .ticketname {
+                height: auto !important
+            }
+        }
+
+        @media(max-width:600px) {
+            .slick-arrow img {
+                width: 10px !important
+            }
+        }
+    </style>
+        <style>
+
+            .slick-arrow:before {
+                content: '' !important;
+            }
+
+            .slick-arrow {
+                z-index: 99999;
+                height: auto !important
+            }
+
+            .slick-next {
+                right: 15px;
+            }
+
+            .slick-prev {
+                left: 15px
+            }
+
+            @media(max-width:776px) {
+                .slick-prev {
+                    left: -5px !important
+                }
+
+                .slick-next {
+                    right: -5px !important;
+                }
+            }
+        </style>
+    <script>
+filterByDate('Today', 'Today', [{TicketName:'STD',times:['14:15','17:00','19:15','22:00',]}])
+    </script>
+
+    <script>
+        $(document).ready(function () {
+            var elems = document.querySelectorAll('.dropdown-filter');
+            var instances = M.Dropdown.init(elems, {
+                closeOnClick: false,
+                constrainWidth: false
+            });
+        });
+    </script>
+</body>
+</html>
