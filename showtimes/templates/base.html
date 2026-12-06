@@ -5,18 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{% block title %}Showtimes.lb{% endblock %}</title>
 <meta name="description" content="{% block description %}Every movie showtime in Lebanon in one place: VOX, Grand Cinemas, Cinemacity and CineMall.{% endblock %}">
-<meta name="theme-color" content="#151729">
+<meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="{{ root }}manifest.webmanifest">
 <link rel="icon" href="{{ root }}assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ root }}assets/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ root }}assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" id="design-css" href="{{ root }}assets/style.css?v={{ asset_v['style.css'] }}"
+      data-classic="{{ root }}assets/classic.css?v={{ asset_v['classic.css'] }}">
+<script>/* someone who picked the classic look gets it before the first paint */
+try { if (localStorage.getItem("design") === "classic") {
+  var l = document.getElementById("design-css"); l.dataset.new = l.href; l.href = l.dataset.classic;
+  document.documentElement.dataset.design = "classic";
+  document.querySelector('meta[name="theme-color"]').content = "#151729";
+} } catch (e) {}</script>
 <script>window.SITE_ROOT = "{{ root }}";</script>
-<script src="{{ root }}assets/app.js" defer></script>
+<script src="{{ root }}assets/app.js?v={{ asset_v['app.js'] }}" defer></script>
 </head>
 <body data-page="{{ nav }}">
 <a class="skip" href="#main">Skip to content</a>
@@ -26,12 +33,15 @@
       <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9a3 3 0 0 0 0 6v8h22v-8a3 3 0 0 0 0-6V5H5z" fill="currentColor"/><path d="M12 5v18" stroke="#151729" stroke-width="2" stroke-dasharray="2 2"/></svg>
       <span>Showtimes<span class="brand__tld">.lb</span></span>
     </a>
+    <div class="topbar__end">
     <nav class="mainnav" aria-label="Main">
       <a href="{{ root }}showtimes/" {% if nav == 'showtimes' %}aria-current="page"{% endif %}>Showtimes</a>
       <a href="{{ root }}movies/" {% if nav == 'movies' %}aria-current="page"{% endif %}>Movies</a>
       <a href="{{ root }}cinemas/" {% if nav == 'cinemas' %}aria-current="page"{% endif %}>Cinemas</a>
       <a href="{{ root }}coming-soon/" {% if nav == 'coming' %}aria-current="page"{% endif %}>Coming soon</a>
     </nav>
+    <button type="button" class="design-toggle" data-design-toggle>Classic look</button>
+    </div>
   </div>
 </header>
 

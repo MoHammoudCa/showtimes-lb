@@ -214,6 +214,27 @@
     apply();
   }
 
+  /* ---------- new / classic design ---------- */
+  function initDesignToggle() {
+    var btn = $("[data-design-toggle]"), css = document.getElementById("design-css");
+    if (!btn || !css) return;
+    var root = document.documentElement, meta = $('meta[name="theme-color"]');
+    if (!css.dataset.new) css.dataset.new = css.getAttribute("href");
+    function show(classic) {
+      css.setAttribute("href", classic ? css.dataset.classic : css.dataset.new);
+      if (classic) root.dataset.design = "classic"; else delete root.dataset.design;
+      if (meta) meta.content = classic ? "#151729" : "#ffffff";
+      btn.textContent = classic ? "New look" : "Classic look";
+      btn.setAttribute("aria-label", classic ? "Switch to the new design" : "Switch to the classic design");
+    }
+    show(root.dataset.design === "classic");
+    btn.addEventListener("click", function () {
+      var classic = root.dataset.design !== "classic";
+      try { if (classic) localStorage.setItem("design", "classic"); else localStorage.removeItem("design"); } catch (e) {}
+      show(classic);
+    });
+  }
+
   /* ---------- offline cache ---------- */
   function initServiceWorker() {
     if (!("serviceWorker" in navigator) || location.protocol === "file:") return;
@@ -226,6 +247,7 @@
     initShowFilters();
     initGridTools();
     initChipFilters();
+    initDesignToggle();
     initServiceWorker();
     setInterval(function () { markPast(); if ($("[data-filters]") || $("[data-standalone]")) applyShowFilters(); }, 60000);
   });

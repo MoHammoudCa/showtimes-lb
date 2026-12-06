@@ -5,6 +5,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
 import re
@@ -258,6 +259,8 @@ class Site:
         self.env.filters["long_date"] = lambda d: _as_date(d).strftime("%A %-d %B") if d else ""
         self.env.filters["runtime"] = lambda m: f"{m // 60}h {m % 60:02d}m" if m and m >= 60 else (f"{m} min" if m else "")
         self.cinemas = {c.slug: c for c in config.cinemas()}
+        # ?v=<hash> on our CSS/JS: a changed file gets a new URL, so no cache can hand out the old one
+        self.asset_v = {n: hashlib.sha1((STATIC_DIR / n).read_bytes()).hexdigest()[:10] for n in ("style.css", "classic.css", "app.js")}
         self.rank = {slug: i for i, slug in enumerate(self.cinemas)}   # cinemas.yaml order
         self.chains = config.chains()
         self.today = data.now.date()
@@ -322,7 +325,7 @@ class Site:
         root = "../" * depth or "./"
         html = self.env.get_template(template).render(
             root=root, now=self.d.now, today=self.today, chains=self.chains,
-            updated=self.d.chain_updated, page_path=path, **ctx)
+            updated=self.d.chain_updated, page_path=path, asset_v=self.asset_v, **ctx)
         out = SITE_DIR / path
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(html, encoding="utf-8")
@@ -455,8 +458,8 @@ class Site:
             "start_url": "./showtimes/",
             "scope": "./",
             "display": "standalone",
-            "background_color": "#0e0f13",
-            "theme_color": "#0e0f13",
+            "background_color": "#ffffff",
+            "theme_color": "#ffffff",
             "icons": [
                 {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
                 {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"},
