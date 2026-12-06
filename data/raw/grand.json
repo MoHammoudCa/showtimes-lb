@@ -1,24 +1,9 @@
 {
  "chain": "grand",
- "scraped_at": "2026-12-06T15:09:57.866742+02:00",
+ "scraped_at": "2026-12-06T15:13:20.023515+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
-  {
-   "cinema": "grand-abc-achrafieh",
-   "raw_title": "SPIDER-MAN: BRAND NEW DAY (Re-Release)",
-   "starts_at": "2026-12-06T14:30:00+02:00",
-   "raw_format": "STD",
-   "format": "STANDARD",
-   "language": null,
-   "booking_url": "https://leb.grandcinemasme.com/sponsor/220006/0000000004/en/STD/2026-12-06",
-   "sold_out": false,
-   "runtime": 152,
-   "age_rating": "PG13",
-   "poster_url": "https://leb.grandcinemasme.com/Media/431d9a3f-5533-4ba6-80b9-baca9dabc13f.jpg",
-   "source_url": "https://leb.grandcinemasme.com/movie/spider-man-brand-new-day-re-release/en",
-   "film": null
-  },
   {
    "cinema": "grand-abc-dbayeh",
    "raw_title": "FOCKER IN-LAW",

@@ -38,5 +38,45 @@
   "note": "first scrape",
   "ran_on": "cloud",
   "warnings": []
+ },
+ {
+  "chain": "vox",
+  "at": "2026-12-06T15:13:20+02:00",
+  "status": "error",
+  "showtimes": 0,
+  "coming_soon": 0,
+  "note": "ReadTimeout: The read operation timed out",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "grand",
+  "at": "2026-12-06T15:13:35+02:00",
+  "status": "ok",
+  "showtimes": 525,
+  "coming_soon": 15,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemacity",
+  "at": "2026-12-06T15:13:39+02:00",
+  "status": "ok",
+  "showtimes": 152,
+  "coming_soon": 21,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemall",
+  "at": "2026-12-06T15:14:04+02:00",
+  "status": "ok",
+  "showtimes": 86,
+  "coming_soon": 7,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
  }
 ]
