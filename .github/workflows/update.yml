@@ -1,0 +1,65 @@
+name: Update showtimes
+
+on:
+  schedule:
+    - cron: "0 2 * * *"        # 04:00 Beirut. For hourly, change to "0 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - "data/raw/**"            # the Mac fallback pushed fresh data
+      - "config/**"
+      - "showtimes/**"
+      - "static/**"
+      - ".github/workflows/update.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .
+
+      - name: Scrape cinemas
+        if: github.event_name != 'push'
+        # VOX blocks cloud servers, so it usually fails here and the Mac fallback picks it up.
+        run: python -m showtimes scrape
+
+      - name: Build site
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python -m showtimes build
+
+      - name: Save data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if ! git diff --cached --quiet; then
+            git commit -m "data: update $(TZ=Asia/Beirut date '+%Y-%m-%d %H:%M')"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

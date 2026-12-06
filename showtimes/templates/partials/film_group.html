@@ -1,0 +1,30 @@
+{# a film with one row of ticket stubs per cinema; g = group, show_film = render the film header #}
+<article class="screening" data-film="{{ g.film.slug }}">
+  {% if show_film %}
+  <a class="screening__poster" href="{{ root }}movies/{{ g.film.slug }}/" tabindex="-1" aria-hidden="true">
+    {% if g.film.poster %}<img src="{{ g.film.poster }}" alt="" loading="lazy" width="92" height="138" onerror="this.remove()">{% else %}<span class="poster-fallback">{{ g.film.title[:1] }}</span>{% endif %}
+  </a>
+  {% endif %}
+  <div class="screening__body">
+    {% if show_film %}
+    <h3 class="screening__title"><a href="{{ root }}movies/{{ g.film.slug }}/">{{ g.film.title }}</a></h3>
+    <p class="meta">
+      {% if g.film.rating %}<span class="badge">{{ g.film.rating }}</span>{% endif %}
+      {% if g.film.runtime %}<span>{{ g.film.runtime|runtime }}</span>{% endif %}
+      {% if g.film.genres_list %}<span>{{ g.film.genres_list[:2]|join(', ') }}</span>{% endif %}
+    </p>
+    {% endif %}
+    <ul class="rows">
+      {% for row in g.rows %}
+      <li class="row" data-cinema="{{ row.cinema.slug }}" data-city="{{ row.cinema.city }}">
+        {% if show_cinema is not defined or show_cinema %}
+        <a class="row__cinema" href="{{ root }}cinemas/{{ row.cinema.slug }}/">{{ row.cinema.short_name }}<span class="row__city">{{ row.cinema.city }}</span></a>
+        {% endif %}
+        <div class="stubs">
+          {% for s in row.shows %}{% include "partials/chip.html" %}{% endfor %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</article>

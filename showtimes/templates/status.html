@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Data status · Showtimes.lb{% endblock %}
+{% block content %}
+<section class="pagehead">
+  <h1>Data status</h1>
+  <p class="lede">When each cinema was last checked, and anything that needs a human.</p>
+</section>
+
+<table class="table">
+  <thead><tr><th>Chain</th><th>Last run</th><th>Result</th><th>Showtimes</th><th>Published until</th><th>From</th></tr></thead>
+  <tbody>
+  {% for key, chain in chains.items() %}
+    {% set r = latest.get(key) %}
+    <tr>
+      <td>{{ chain.name }}</td>
+      <td>{{ r.at[:16]|replace('T', ' ') if r else 'never' }}</td>
+      <td><span class="state state--{{ r.status if r else 'none' }}">{{ r.status if r else 'no data' }}</span>{% if r and r.note %}<br><small>{{ r.note }}</small>{% endif %}</td>
+      <td>{{ r.showtimes if r else '' }}</td>
+      <td>{{ horizon[key]|nice_date if key in horizon else '' }}</td>
+      <td>{{ r.ran_on if r else '' }}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+
+{% if weak %}
+<h2>Matches worth a look</h2>
+<p>These cinema titles were merged with a film by a loose match. If one is wrong, add the right slug to <code>config/aliases.yaml</code>.</p>
+<table class="table">
+  <thead><tr><th>Title at the cinema</th><th>Matched to</th><th>Score</th></tr></thead>
+  <tbody>{% for w in weak %}<tr><td>{{ w.raw }}</td><td>{{ w.film }}</td><td>{{ w.score }}</td></tr>{% endfor %}</tbody>
+</table>
+{% endif %}
+
+<h2>Recent runs</h2>
+<table class="table table--compact">
+  <thead><tr><th>When</th><th>Chain</th><th>Result</th><th>Shows</th><th>Note</th></tr></thead>
+  <tbody>{% for r in runs %}<tr><td>{{ r.at[5:16]|replace('T', ' ') }}</td><td>{{ r.chain }}</td><td><span class="state state--{{ r.status }}">{{ r.status }}</span></td><td>{{ r.showtimes }}</td><td><small>{{ r.note }}</small></td></tr>{% endfor %}</tbody>
+</table>
+{% endblock %}

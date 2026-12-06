@@ -20,8 +20,13 @@ def get_scraper(chain: str) -> type[Scraper]:
 
 
 def available() -> list[str]:
+    """Chains that have a scraper and at least one active branch."""
+    from ..config import cinemas
+    active = {c.chain for c in cinemas()}
     out = []
     for chain in REGISTRY:
+        if chain not in active:
+            continue
         try:
             get_scraper(chain)
             out.append(chain)

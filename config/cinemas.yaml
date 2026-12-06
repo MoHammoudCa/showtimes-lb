@@ -108,7 +108,7 @@ cinemas:
     city: Achrafieh
     address: Sodeco Square, Achrafieh
     phone: null
-    active: true
+    active: false   # empire.com.lb refuses connections (Dec 2026)
 
   - slug: empire-the-spot-choueifat
     chain: empire
@@ -118,4 +118,4 @@ cinemas:
     city: Choueifat
     address: The Spot Mall, Old Saida Road, Choueifat
     phone: "+961 76 487 974"
-    active: true
+    active: false   # empire.com.lb refuses connections (Dec 2026)

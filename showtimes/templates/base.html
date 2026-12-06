@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}Showtimes.lb{% endblock %}</title>
+<meta name="description" content="{% block description %}Every movie showtime in Lebanon in one place: VOX, Grand Cinemas, Cinemacity and CineMall.{% endblock %}">
+<meta name="theme-color" content="#151729">
+<link rel="manifest" href="{{ root }}manifest.webmanifest">
+<link rel="icon" href="{{ root }}assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ root }}assets/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}assets/style.css">
+<script>window.SITE_ROOT = "{{ root }}";</script>
+<script src="{{ root }}assets/app.js" defer></script>
+</head>
+<body data-page="{{ nav }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="{{ root }}showtimes/" aria-label="Showtimes.lb home">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9a3 3 0 0 0 0 6v8h22v-8a3 3 0 0 0 0-6V5H5z" fill="currentColor"/><path d="M12 5v18" stroke="#151729" stroke-width="2" stroke-dasharray="2 2"/></svg>
+      <span>Showtimes<span class="brand__tld">.lb</span></span>
+    </a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="{{ root }}showtimes/" {% if nav == 'showtimes' %}aria-current="page"{% endif %}>Showtimes</a>
+      <a href="{{ root }}movies/" {% if nav == 'movies' %}aria-current="page"{% endif %}>Movies</a>
+      <a href="{{ root }}cinemas/" {% if nav == 'cinemas' %}aria-current="page"{% endif %}>Cinemas</a>
+      <a href="{{ root }}coming-soon/" {% if nav == 'coming' %}aria-current="page"{% endif %}>Coming soon</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+{% block content %}{% endblock %}
+</main>
+
+<footer class="footer wrap">
+  <p class="footer__updated">
+    {% for key, chain in chains.items() if key in updated %}
+      <span>{{ chain.name }} updated {{ updated[key].at.strftime('%a %-d %b, %H:%M') }}</span>
+    {% endfor %}
+  </p>
+  <p>Times come straight from each cinema's own website. Always double-check on the booking page before you go.
+     Film details and posters from <a href="https://www.themoviedb.org/">TMDB</a>; this site uses the TMDB API but isn't endorsed or certified by TMDB.</p>
+  <p><a href="{{ root }}status/">Data status</a></p>
+</footer>
+
+<nav class="tabbar" aria-label="Main">
+  <a href="{{ root }}showtimes/" {% if nav == 'showtimes' %}aria-current="page"{% endif %}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2"/><circle cx="12" cy="12" r="8.5"/></svg>Showtimes</a>
+  <a href="{{ root }}movies/" {% if nav == 'movies' %}aria-current="page"{% endif %}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 3.5v17M16 3.5v17M4 9h4M4 15h4M16 9h4M16 15h4"/></svg>Movies</a>
+  <a href="{{ root }}cinemas/" {% if nav == 'cinemas' %}aria-current="page"{% endif %}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Cinemas</a>
+  <a href="{{ root }}coming-soon/" {% if nav == 'coming' %}aria-current="page"{% endif %}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Coming soon</a>
+</nav>
+</body>
+</html>

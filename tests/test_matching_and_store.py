@@ -1,0 +1,42 @@
+from datetime import datetime, timedelta
+
+from showtimes import BEIRUT
+from showtimes.build import display_title
+from showtimes.matching import FilmMatcher, key
+from showtimes.models import ScrapeResult, Showtime
+from showtimes import store
+
+
+def test_same_film_different_names():
+    assert key("Spider-Man: Brand New Day’ Extended") == key("SPIDER-MAN: BRAND NEW DAY (Re-Release)") \
+        == key("Spider-Man: (Brand New) Brand New Day")
+    assert key("MASERATI: THE BROTHERS (GC)") == key("Maserati: The Brothers")
+    assert key("HADOOTA (Arabic)") == key("Hadoota")
+    assert key("Manzel El Sayed Ibrahim Al Mohtaram منزل السيد ابراهيم المحترم") == key("Manzel El Sayed Ibrahim Al Mohtaram")
+
+
+def test_fuzzy_match_but_not_sequels():
+    m = FilmMatcher({"manzel": {"title": "Manzel El Sayed Ibrahim Al Mohtaram", "runtime": 125}})
+    assert m.match("Manzel Al Sayyed Ibrahim Al Mo7taram", 120).slug == "manzel"
+    m = FilmMatcher({"dune-part-two": {"title": "Dune: Part Two"}})
+    assert m.match("Dune: Part Three").slug != "dune-part-two"
+
+
+def test_display_title():
+    assert display_title("THE HUNGER GAMES: SUNRISE ON THE REAPING") == "The Hunger Games: Sunrise on the Reaping"
+    assert display_title("maserati the brothers") == "Maserati the Brothers"
+    assert display_title("Focker In-Law") == "Focker In-Law"
+
+
+def _result(n: int, chain: str = "grand") -> ScrapeResult:
+    start = datetime.now(BEIRUT) + timedelta(hours=2)
+    return ScrapeResult(chain=chain, showtimes=[
+        Showtime(cinema="grand-abc-verdun", raw_title="X", starts_at=start + timedelta(minutes=i)) for i in range(n)])
+
+
+def test_safety_rule_keeps_old_data():
+    old = _result(100)
+    assert store.judge(_result(90), old)[0] == "ok"
+    assert store.judge(_result(10), old)[0] == "suspicious"
+    assert store.judge(ScrapeResult(chain="grand"), old)[0] == "suspicious"
+    assert store.judge(_result(5), None)[0] == "ok"

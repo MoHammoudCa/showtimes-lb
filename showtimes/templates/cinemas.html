@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Cinemas in Lebanon · Showtimes.lb{% endblock %}
+{% block content %}
+<section class="pagehead">
+  <h1>Cinemas</h1>
+  <p class="lede">{{ cards|length }} cinemas, with what each one is showing today.</p>
+</section>
+
+<div class="chips" data-chipfilter="city" role="group" aria-label="Filter by city">
+  <button type="button" class="chip chip--on" data-value="">All cities</button>
+  {% for c in cities %}<button type="button" class="chip" data-value="{{ c }}">{{ c }}</button>{% endfor %}
+</div>
+<div class="chips" data-chipfilter="chain" role="group" aria-label="Filter by chain">
+  <button type="button" class="chip chip--on" data-value="">All chains</button>
+  {% for c in chain_names %}<button type="button" class="chip" data-value="{{ c }}">{{ c }}</button>{% endfor %}
+</div>
+
+<ul class="venues" data-grid>
+  {% for c in cards %}
+  <li class="venue" data-city="{{ c.cinema.city }}" data-chain="{{ c.chain.name }}">
+    <a class="venue__link" href="{{ root }}cinemas/{{ c.cinema.slug }}/">
+      <span class="venue__chain venue__chain--{{ c.cinema.chain }}">{{ c.chain.name }}</span>
+      <span class="venue__name">{{ c.cinema.name }}</span>
+      <span class="venue__addr">{{ c.cinema.address }}</span>
+      <span class="venue__today">{% if c.films_today %}{{ c.films_today }} film{{ 's' if c.films_today != 1 }} today{% elif c.has_data %}Nothing left today{% else %}No listings yet{% endif %}</span>
+      {% if c.formats|reject('equalto','STANDARD')|list %}<span class="venue__formats">{% for f in c.formats if f != 'STANDARD' %}<span class="badge">{{ f|fmt_label if f != 'VIP' else 'VIP' }}</span>{% endfor %}</span>{% endif %}
+    </a>
+    <div class="venue__actions">
+      <a href="{{ c.cinema.maps_url }}" target="_blank" rel="noopener">Directions</a>
+      {% if c.cinema.phone %}<a href="tel:{{ c.cinema.phone|replace(' ', '') }}">Call</a>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+<p class="empty" data-empty hidden>No cinemas match.</p>
+{% endblock %}

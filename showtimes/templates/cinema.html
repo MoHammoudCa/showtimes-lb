@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}{{ cinema.name }} showtimes · Showtimes.lb{% endblock %}
+{% block content %}
+<section class="pagehead pagehead--venue">
+  <p class="crumb"><a href="{{ root }}cinemas/">Cinemas</a> / {{ chain.name }}</p>
+  <h1>{{ cinema.name }}</h1>
+  <p class="lede">{{ cinema.address }}</p>
+  <p class="actions">
+    <a class="button" href="{{ cinema.maps_url }}" target="_blank" rel="noopener">Directions</a>
+    {% if cinema.phone %}<a class="button button--ghost" href="tel:{{ cinema.phone|replace(' ', '') }}">Call {{ cinema.phone }}</a>{% endif %}
+    <a class="button button--ghost" href="{{ chain.website }}" target="_blank" rel="noopener">{{ chain.name }} website</a>
+  </p>
+  {% if formats|reject('equalto','STANDARD')|list %}
+  <p class="meta">Also screens in {% for f in formats if f != 'STANDARD' %}<span class="badge">{{ f|fmt_label }}</span>{% endfor %}</p>
+  {% endif %}
+</section>
+
+{% if by_day %}
+<section class="schedule" data-schedule>
+  <nav class="days" aria-label="Choose a day">
+    {% for d in by_day %}
+    <button type="button" class="day{% if loop.first %} day--on{% endif %}" data-day-tab="{{ d.date.isoformat() }}">
+      <span class="day__name">{{ d.label[0] }}</span><span class="day__date">{{ d.label[1] }}</span>
+    </button>
+    {% endfor %}
+  </nav>
+  <label class="toggle toggle--inline"><input type="checkbox" name="upcoming" value="1" data-standalone> <span>Hide times that have passed</span></label>
+  <div class="list" data-list>
+  {% for d in by_day %}
+    <section class="dayblock" data-day="{{ d.date.isoformat() }}" {% if not loop.first %}hidden{% endif %}>
+      <h2 class="dayblock__title">{{ d.date|long_date }}</h2>
+      {% for g in d.groups %}
+        {% set show_film = true %}{% set show_cinema = false %}
+        {% include "partials/film_group.html" %}
+      {% endfor %}
+    </section>
+  {% endfor %}
+  </div>
+</section>
+{% else %}
+<p class="empty">No listings from this cinema right now.{% if updated_at %} Last checked {{ updated_at.at.strftime('%a %-d %b at %H:%M') }}.{% endif %}</p>
+{% endif %}
+{% endblock %}

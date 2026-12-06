@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Movies in Lebanese cinemas · Showtimes.lb{% endblock %}
+{% block content %}
+<section class="pagehead">
+  <h1>Movies</h1>
+  <p class="lede">{{ films|length }} films showing now, {{ coming|length }} on the way.</p>
+</section>
+
+<div class="tabs" role="tablist">
+  <a class="tab tab--on" role="tab" aria-selected="true" href="{{ root }}movies/">Now showing</a>
+  <a class="tab" role="tab" aria-selected="false" href="{{ root }}coming-soon/">Coming soon</a>
+</div>
+
+<div class="gridtools" data-grid-tools>
+  <label class="field field--grow"><span>Search</span><input type="search" name="q" placeholder="Film title" autocomplete="off"></label>
+  {% if genres %}
+  <label class="field"><span>Genre</span>
+    <select name="genre"><option value="">All genres</option>{% for g in genres %}<option>{{ g }}</option>{% endfor %}</select>
+  </label>
+  {% endif %}
+  <label class="field"><span>Sort</span>
+    <select name="sort"><option value="popular">Most screenings</option><option value="az">A to Z</option><option value="soon">Next showing</option></select>
+  </label>
+</div>
+
+<ul class="posters" data-grid>
+  {% for f in films %}
+  <li class="poster" data-title="{{ (f.title ~ ' ' ~ (f.titles or [])|join(' '))|lower }}" data-genres="{{ f.genres_list|join('|') }}"
+      data-count="{{ f.count }}" data-next="{{ (f.next_show.starts_at.timestamp()*1000)|int if f.next_show else 9e15 }}" data-az="{{ f.title|lower }}">
+    <a href="{{ root }}movies/{{ f.slug }}/">
+      <span class="poster__img">{% if f.poster %}<img src="{{ f.poster }}" alt="" loading="lazy" width="300" height="450" onerror="this.remove()">{% else %}<span class="poster-fallback">{{ f.title[:1] }}</span>{% endif %}</span>
+      <span class="poster__title">{{ f.title }}</span>
+      <span class="poster__meta">{% if f.next_show %}Next at {{ f.next_show.starts_at.strftime('%H:%M') }}{% if f.next_show.starts_at.date() != today %} on {{ f.next_show.starts_at.strftime('%a') }}{% endif %}{% else %}{{ f.count }} screenings{% endif %}, {{ f.cinema_count }} cinema{{ 's' if f.cinema_count != 1 }}</span>
+    </a>
+  </li>
+  {% endfor %}
+</ul>
+<p class="empty" data-empty hidden>No films match that search.</p>
+{% endblock %}

@@ -94,11 +94,11 @@ def parse_day(html: str, day: date, now: datetime | None = None) -> tuple[list[S
             elif RATING.match(txt) and rating is None:
                 rating = txt.upper()
 
+        # the showtimes page only has wide hero images; real posters come from TMDB or the coming-soon page
         poster = None
-        img = article.css_first("img")
-        if img:
-            poster = img.attributes.get("data-src") or img.attributes.get("src")
-            poster = urljoin(BASE, poster) if poster and not poster.startswith("data:") else None
+        img = article.css_first("img.poster")
+        if img and img.attributes.get("src"):
+            poster = urljoin(BASE, img.attributes["src"])
 
         for heading in article.css("h3"):
             branch = _clean(heading.text())
@@ -107,7 +107,7 @@ def parse_day(html: str, day: date, now: datetime | None = None) -> tuple[list[S
                 warnings.append(f"unknown VOX branch {branch!r}")
                 continue
             listing = heading.next
-            while listing is not None and listing.tag != "ul":
+            while listing is not None and listing.tag not in ("ol", "ul"):
                 listing = listing.next
             if listing is None:
                 continue
@@ -115,7 +115,7 @@ def parse_day(html: str, day: date, now: datetime | None = None) -> tuple[list[S
             for strong in listing.css("li > strong"):
                 fmt_item = strong.parent
                 raw_format = _clean(strong.text()) or "Standard"
-                for slot in fmt_item.css("ul li"):
+                for slot in fmt_item.css("ol li, ul li"):
                     link = slot.css_first("a")
                     text = _clean((link or slot).text())
                     starts = _parse_time(text, day)
@@ -130,7 +130,7 @@ def parse_day(html: str, day: date, now: datetime | None = None) -> tuple[list[S
                         format=normalise_format(raw_format),
                         language=language,
                         booking_url=urljoin(BASE, link.attributes["href"]) if link and link.attributes.get("href") else None,
-                        sold_out=link is None and starts > now,
+                        sold_out=False,  # a greyed-out VOX time can mean full or just not sold online
                         runtime=runtime,
                         age_rating=rating,
                         poster_url=poster,
@@ -140,38 +140,40 @@ def parse_day(html: str, day: date, now: datetime | None = None) -> tuple[list[S
 
 
 def parse_coming_soon(html: str, today: date) -> list[ComingSoon]:
+    """<article class="movie-summary" data-title="Six to Six"> ... <strong>Release Date:</strong> 10 December 2026"""
     tree = LexborHTMLParser(html)
     out, seen = [], set()
-    for link in tree.css("main a[href*='/movies/']"):
-        href = link.attributes.get("href", "")
-        if href.rstrip("/").endswith(("/whatson", "/comingsoon")):
-            continue
-        card = link
-        # climb to the card that holds this movie's details
-        for _ in range(4):
-            if card.parent is None or len(card.parent.css("a[href*='/movies/']")) > 2:
-                break
-            card = card.parent
-        heading = card.css_first("h2, h3, h4")
-        title = _clean(heading.text() if heading else link.text())
-        if not title or title.lower() in ("info", "book now", "more info") or title.lower() in seen:
+    for card in tree.css("article.movie-summary, article[data-title]"):
+        title = _clean(card.attributes.get("data-title"))
+        if not title:
+            h = card.css_first("h3, h2")
+            title = _clean(h.text()) if h else ""
+            title = re.sub(r"^(?:\d{1,2}\+|\d{1,2}TC|PG\d*|G|TBC)\s+", "", title)
+        if not title or title.lower() in seen:
             continue
         seen.add(title.lower())
+        text = card.text(separator=" ")
         release = None
-        m = DATE_TEXT.search(card.text())
+        m = re.search(r"Release Date:\s*" + DATE_TEXT.pattern, text, re.I)
         if m:
             try:
                 release = datetime.strptime(f"{m.group(1)} {m.group(2)[:3]} {m.group(3)}", "%d %b %Y").date()
             except ValueError:
                 release = None
-        img = card.css_first("img")
-        poster = (img.attributes.get("data-src") or img.attributes.get("src")) if img else None
+        lang = re.search(r"Language:\s*([A-Za-z]+)", text)
+        img = card.css_first("img.poster, img")
+        link = card.css_first("a[href*='/movies/']")
+        synopsis = None
+        paras = card.css("p")
+        if len(paras) > 1:
+            synopsis = _clean(paras[-1].text()) or None
         out.append(ComingSoon(
             chain="vox",
             raw_title=title,
             release_date=release if release is None or release >= today - timedelta(days=30) else None,
-            poster_url=urljoin(BASE, poster) if poster and not poster.startswith("data:") else None,
-            source_url=urljoin(BASE, href),
+            poster_url=urljoin(BASE, img.attributes["src"]) if img and img.attributes.get("src") else None,
+            source_url=urljoin(BASE, link.attributes["href"]) if link else None,
+            synopsis=synopsis,
         ))
     return out
 

@@ -1,0 +1,36 @@
+{# filter panel for pages with showtimes; o = options #}
+<details class="filters" data-filters>
+  <summary class="filters__toggle">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+    Filters <span class="filters__active" data-active-count hidden></span>
+  </summary>
+  <div class="filters__panel">
+    {% if o.cities|length > 1 and not hide_city %}
+    <label class="field"><span>City</span>
+      <select name="city"><option value="">All cities</option>{% for c in o.cities %}<option value="{{ c }}">{{ c }}</option>{% endfor %}</select>
+    </label>
+    {% endif %}
+    {% if o.cinemas|length > 1 and not hide_cinema %}
+    <label class="field"><span>Cinema</span>
+      <select name="cinema"><option value="">All cinemas</option>{% for slug, name in o.cinemas %}<option value="{{ slug }}">{{ name }}</option>{% endfor %}</select>
+    </label>
+    {% endif %}
+    {% if o.films|length > 1 and not hide_film %}
+    <label class="field"><span>Film</span>
+      <select name="film"><option value="">All films</option>{% for slug, title in o.films %}<option value="{{ slug }}">{{ title }}</option>{% endfor %}</select>
+    </label>
+    {% endif %}
+    {% if o.formats|length > 1 %}
+    <label class="field"><span>Format</span>
+      <select name="format"><option value="">All formats</option>{% for f in o.formats %}<option value="{{ f }}">{{ f|fmt_label }}</option>{% endfor %}</select>
+    </label>
+    {% endif %}
+    {% if o.languages|length > 1 %}
+    <label class="field"><span>Language</span>
+      <select name="lang"><option value="">Any language</option>{% for l in o.languages %}<option value="{{ l }}">{{ l|lang_name }}</option>{% endfor %}</select>
+    </label>
+    {% endif %}
+    <label class="toggle"><input type="checkbox" name="upcoming" value="1"> <span>Hide times that have passed</span></label>
+    <button type="button" class="linkbtn" data-reset hidden>Clear filters</button>
+  </div>
+</details>

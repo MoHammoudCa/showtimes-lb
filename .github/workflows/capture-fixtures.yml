@@ -3,10 +3,6 @@ name: Capture fixtures
 # Saves real pages from each cinema site into tests/fixtures so scrapers can be tested offline.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - scripts/capture_fixtures.py
-      - .github/workflows/capture-fixtures.yml
 
 permissions:
   contents: write

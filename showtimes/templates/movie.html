@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block title %}{{ film.title }}: showtimes in Lebanon · Showtimes.lb{% endblock %}
+{% block description %}{{ film.title }} showtimes at every cinema in Lebanon.{% if film.synopsis %} {{ film.synopsis[:140] }}{% endif %}{% endblock %}
+{% block content %}
+<section class="film">
+  {% if film.backdrop_url %}<div class="film__backdrop" style="background-image:url('{{ film.backdrop_url }}')" aria-hidden="true"></div>{% endif %}
+  <div class="film__poster">
+    {% if film.poster %}<img src="{{ film.poster }}" alt="{{ film.title }} poster" width="300" height="450" onerror="this.remove()">{% else %}<span class="poster-fallback">{{ film.title[:1] }}</span>{% endif %}
+  </div>
+  <div class="film__info">
+    <h1>{{ film.title }}</h1>
+    <p class="meta">
+      {% if film.rating %}<span class="badge">{{ film.rating }}</span>{% endif %}
+      {% if film.runtime %}<span>{{ film.runtime|runtime }}</span>{% endif %}
+      {% if film.genres_list %}<span>{{ film.genres_list|join(', ') }}</span>{% endif %}
+      {% if film.release_date %}<span>{{ film.release_date[:4] }}</span>{% endif %}
+    </p>
+    {% if film.release is defined %}
+    <p class="release">{% if film.release %}Opens {{ film.release|long_date }}{% else %}Release date not announced yet{% endif %}{% if film.chain_names %}, at {{ film.chain_names|join(', ') }}{% endif %}</p>
+    {% endif %}
+    {% if film.synopsis %}<p class="synopsis">{{ film.synopsis }}</p>{% endif %}
+    {% if film.directors or film.cast %}
+    <dl class="credits">
+      {% if film.directors %}<div><dt>Director</dt><dd>{{ film.directors|join(', ') }}</dd></div>{% endif %}
+      {% if film.cast %}<div><dt>Cast</dt><dd>{{ film.cast[:5]|join(', ') }}</dd></div>{% endif %}
+    </dl>
+    {% endif %}
+    {% if film.trailer_url %}<p><a class="button" href="{{ film.trailer_url }}" target="_blank" rel="noopener">Watch the trailer</a></p>{% endif %}
+  </div>
+</section>
+
+{% if by_day %}
+<section class="schedule" data-schedule>
+  <div class="schedule__head">
+    <h2>Showtimes</h2>
+    <p class="lede" data-summary>{{ total }} screenings over {{ by_day|length }} day{{ 's' if by_day|length != 1 }}</p>
+  </div>
+
+  <nav class="days" aria-label="Choose a day">
+    {% for d in by_day %}
+    <button type="button" class="day{% if loop.first %} day--on{% endif %}" data-day-tab="{{ d.date.isoformat() }}">
+      <span class="day__name">{{ d.label[0] }}</span><span class="day__date">{{ d.label[1] }}</span>
+    </button>
+    {% endfor %}
+    {% if by_day|length > 1 %}
+    <button type="button" class="day day--all" data-day-tab="all"><span class="day__name">All</span><span class="day__date">dates</span></button>
+    {% endif %}
+  </nav>
+
+  {% set o = options %}{% set hide_film = true %}
+  {% include "partials/filters.html" %}
+
+  {% for n in notes %}<p class="note">{{ n }}</p>{% endfor %}
+
+  <div class="list" data-list>
+  {% for d in by_day %}
+    <section class="dayblock" data-day="{{ d.date.isoformat() }}" {% if not loop.first %}hidden{% endif %}>
+      <h3 class="dayblock__title">{{ d.date|long_date }}</h3>
+      {% for g in d.groups %}
+        {% set show_film = false %}
+        {% include "partials/film_group.html" %}
+      {% endfor %}
+    </section>
+  {% endfor %}
+  <p class="empty" data-empty hidden>Nothing matches these filters. <button type="button" class="linkbtn" data-reset>Clear filters</button></p>
+  </div>
+</section>
+{% elif film.release is not defined %}
+<p class="empty">No screenings are published for this film right now.</p>
+{% endif %}
+{% endblock %}

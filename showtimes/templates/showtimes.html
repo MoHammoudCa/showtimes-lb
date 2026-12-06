@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Today' if day == today else day|long_date }}: what's playing in Lebanon · Showtimes.lb{% endblock %}
+{% block content %}
+<section class="pagehead">
+  <h1>{% if day == today %}What's on today{% else %}What's on {{ day|long_date }}{% endif %}</h1>
+  <p class="lede" data-summary>{{ total }} screenings of {{ groups|length }} films</p>
+</section>
+
+<nav class="days" aria-label="Choose a day" data-days>
+  {% for t in day_tabs %}
+  <a class="day{% if t.date == day %} day--on{% endif %}" href="{{ root }}{{ t.href }}" {% if t.date == day %}aria-current="date"{% endif %}>
+    <span class="day__name">{{ t.label[0] }}</span><span class="day__date">{{ t.label[1] }}</span>
+  </a>
+  {% endfor %}
+</nav>
+
+{% set o = options %}
+{% include "partials/filters.html" %}
+
+{% for n in notes %}<p class="note">{{ n }}</p>{% endfor %}
+
+<div class="list" data-list>
+  {% for g in groups %}
+    {% set show_film = true %}
+    {% include "partials/film_group.html" %}
+  {% else %}
+  <p class="empty">No screenings published for this day yet. Cinemas usually post the new week's times on Wednesday or Thursday.</p>
+  {% endfor %}
+  <p class="empty" data-empty hidden>Nothing matches these filters. <button type="button" class="linkbtn" data-reset>Clear filters</button></p>
+</div>
+{% endblock %}
