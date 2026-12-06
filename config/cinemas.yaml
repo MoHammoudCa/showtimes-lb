@@ -1,6 +1,7 @@
 # Every cinema the site knows about.
 # `source_name` is how the chain's own website names the branch, used to map scraped rows to a cinema.
 # Set `active: false` to hide a branch without deleting it.
+# The site lists cinemas in the order they appear here.
 
 chains:
   vox:
@@ -30,6 +31,16 @@ cinemas:
     phone: "+961 1 285 582"
     active: true
 
+  - slug: cinemacity-beirut-souks
+    chain: cinemacity
+    name: Cinemacity Beirut Souks
+    short_name: Cinemacity Souks
+    source_name: Beirut Souks Cinemacity
+    city: Beirut
+    address: Beirut Souks, Saad Zaghloul Street, Downtown Beirut
+    phone: "+961 1 995 195"
+    active: true
+
   - slug: grand-abc-verdun
     chain: grand
     name: Grand Cinemas ABC Verdun
@@ -50,14 +61,14 @@ cinemas:
     phone: "+961 1 209 109"
     active: true
 
-  - slug: grand-abc-dbayeh
+  - slug: grand-the-spot-saida
     chain: grand
-    name: Grand Cinemas ABC Dbayeh
-    short_name: Grand ABC Dbayeh
-    source_name: ABC Dbayeh
-    city: Dbayeh
-    address: ABC Dbayeh, Dbayeh Highway
-    phone: "+961 4 444 650"
+    name: Grand Cinemas The Spot Saida
+    short_name: Grand The Spot Saida
+    source_name: The Spot Saida
+    city: Saida
+    address: The Spot Mall, Saida
+    phone: null
     active: true
 
   - slug: grand-las-salinas
@@ -70,24 +81,14 @@ cinemas:
     phone: "+961 6 540 970"
     active: true
 
-  - slug: grand-the-spot-saida
+  - slug: grand-abc-dbayeh
     chain: grand
-    name: Grand Cinemas The Spot Saida
-    short_name: Grand The Spot Saida
-    source_name: The Spot Saida
-    city: Saida
-    address: The Spot Mall, Saida
-    phone: null
-    active: true
-
-  - slug: cinemacity-beirut-souks
-    chain: cinemacity
-    name: Cinemacity Beirut Souks
-    short_name: Cinemacity Souks
-    source_name: Beirut Souks Cinemacity
-    city: Beirut
-    address: Beirut Souks, Saad Zaghloul Street, Downtown Beirut
-    phone: "+961 1 995 195"
+    name: Grand Cinemas ABC Dbayeh
+    short_name: Grand ABC Dbayeh
+    source_name: ABC Dbayeh
+    city: Dbayeh
+    address: ABC Dbayeh, Dbayeh Highway
+    phone: "+961 4 444 650"
     active: true
 
   - slug: cinemall-dbayeh

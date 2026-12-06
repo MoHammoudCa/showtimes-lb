@@ -258,6 +258,7 @@ class Site:
         self.env.filters["long_date"] = lambda d: _as_date(d).strftime("%A %-d %B") if d else ""
         self.env.filters["runtime"] = lambda m: f"{m // 60}h {m % 60:02d}m" if m and m >= 60 else (f"{m} min" if m else "")
         self.cinemas = {c.slug: c for c in config.cinemas()}
+        self.rank = {slug: i for i, slug in enumerate(self.cinemas)}   # cinemas.yaml order
         self.chains = config.chains()
         self.today = data.now.date()
 
@@ -287,7 +288,7 @@ class Site:
         out = []
         for slug, by_cinema in by_film.items():
             rows = []
-            for cslug, ss in sorted(by_cinema.items(), key=lambda kv: self.cinemas[kv[0]].name):
+            for cslug, ss in sorted(by_cinema.items(), key=lambda kv: self.rank[kv[0]]):
                 rows.append({"cinema": self.cinemas[cslug], "shows": sorted(ss, key=lambda s: s.starts_at)})
             out.append({"film": self.film(slug), "rows": rows, "count": sum(len(r["shows"]) for r in rows)})
         out.sort(key=lambda g: (-g["count"], g["film"]["title"]))
@@ -295,7 +296,7 @@ class Site:
 
     def filter_options(self, shows: list[Show]) -> dict:
         cities = sorted({self.cinemas[s.cinema].city for s in shows})
-        cins = sorted({s.cinema for s in shows}, key=lambda c: self.cinemas[c].name)
+        cins = sorted({s.cinema for s in shows}, key=self.rank.get)
         films = sorted({s.film for s in shows}, key=lambda f: self.d.films[f]["title"].lower())
         formats = [f for f in ["STANDARD", "VIP", "IMAX", "4DX", "MX4D", "KIDS"] if any(s.format == f for s in shows)]
         langs = sorted({s.language for s in shows if s.language})

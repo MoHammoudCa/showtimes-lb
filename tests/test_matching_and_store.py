@@ -40,3 +40,12 @@ def test_safety_rule_keeps_old_data():
     assert store.judge(_result(10), old)[0] == "suspicious"
     assert store.judge(ScrapeResult(chain="grand"), old)[0] == "suspicious"
     assert store.judge(_result(5), None)[0] == "ok"
+
+
+def test_cinema_display_order():
+    # the order cinemas are listed in on the site: config/cinemas.yaml order
+    from showtimes import config
+    order = [c.slug for c in config.cinemas()]
+    assert order[:5] == ["vox-city-centre-beirut", "cinemacity-beirut-souks", "grand-abc-verdun",
+                         "grand-abc-achrafieh", "grand-the-spot-saida"]
+    assert {c.city for c in config.cinemas()[-2:]} == {"Dbayeh"}
