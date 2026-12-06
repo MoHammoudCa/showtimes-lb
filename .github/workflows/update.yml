@@ -2,7 +2,10 @@ name: Update showtimes
 
 on:
   schedule:
-    - cron: "7 */1 * * *"      # every hour, at :07 (on the hour GitHub is busiest and runs start late)
+    # Hourly at :07 (on the hour GitHub is busiest and runs start late), 07:07-23:07 Beirut.
+    # Cron is UTC and Beirut is UTC+2 in winter, UTC+3 in summer, so this covers both and the
+    # "gate" job below drops the runs that land between midnight and 07:00 Beirut.
+    - cron: "7 4-21 * * *"
   push:
     branches: [main]
     paths:
@@ -22,7 +25,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.hour.outputs.run }}
+    steps:
+      - id: hour
+        # no scheduled updates from midnight to 07:00 Beirut; by hand or after a push always runs
+        run: |
+          h=$(TZ=Asia/Beirut date +%-H)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$h" -lt 7 ]; then
+            echo "Beirut hour is $h: skipping"; echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
