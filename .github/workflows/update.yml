@@ -6,7 +6,6 @@ on:
   push:
     branches: [main]
     paths:
-      - "data/raw/**"            # the Mac fallback pushed fresh data
       - "config/**"
       - "showtimes/**"
       - "static/**"
@@ -38,7 +37,7 @@ jobs:
 
       - name: Scrape cinemas
         if: github.event_name != 'push'
-        # VOX hangs on plain httpx from here, so its scraper goes through curl_cffi (Chrome fingerprint).
+        # VOX hangs on plain httpx from cloud servers, so its scraper goes through curl_cffi (Chrome fingerprint).
         run: python -m showtimes scrape
 
       - name: Build site

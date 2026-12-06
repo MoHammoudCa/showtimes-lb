@@ -7,7 +7,7 @@ same film across chains, and publishes a fast static site on GitHub Pages.
 
 | Chain | Branches | Where it's scraped from |
 |---|---|---|
-| VOX Cinemas | City Centre Beirut | GitHub Actions (via curl_cffi, Mac fallback as backup) |
+| VOX Cinemas | City Centre Beirut | GitHub Actions (via curl_cffi) |
 | Grand Cinemas | ABC Verdun, ABC Achrafieh, ABC Dbayeh, Las Salinas, The Spot Saida | GitHub Actions |
 | Cinemacity | Beirut Souks | GitHub Actions |
 | CineMall | Dbayeh | GitHub Actions |
@@ -17,8 +17,6 @@ same film across chains, and publishes a fast static site on GitHub Pages.
 
 ```
 GitHub Actions, daily 04:00 ──► scrape ──► data/raw/<chain>.json ──► build ──► GitHub Pages
-                                                  ▲
-           Mac (launchd, 07:00 / 13:00 / 19:00) ──┘  re-scrapes any chain the cloud couldn't reach, then pushes
 ```
 
 - `data/raw/<chain>.json` holds the last good scrape per chain. A scrape that suddenly finds almost
@@ -39,15 +37,6 @@ python -m showtimes build                            # data/ -> site/
 python -m http.server -d site 8000                   # open http://localhost:8000
 pytest
 ```
-
-## The Mac fallback
-
-```bash
-bash scripts/install_mac_fallback.sh
-```
-
-That creates the virtualenv and installs a launchd job. The job runs at 07:00, 13:00 and 19:00, and also
-when you log in. Your Mac needs to be able to `git push` to this repo (the normal GitHub login in Keychain is enough).
 
 ## Common changes
 

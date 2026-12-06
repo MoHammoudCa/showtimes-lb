@@ -4,7 +4,6 @@
     python -m showtimes scrape --chain vox     # one chain
     python -m showtimes scrape --dry-run       # print what was found, write nothing
     python -m showtimes build                  # data/ -> site/
-    python -m showtimes fallback               # Mac job: re-scrape chains the cloud couldn't reach
 """
 
 from __future__ import annotations
@@ -64,11 +63,6 @@ def cmd_build(args) -> int:
     return 0
 
 
-def cmd_fallback(args) -> int:
-    from .fallback import run
-    return run(max_age_hours=args.max_age)
-
-
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="showtimes")
     p.add_argument("-v", "--verbose", action="store_true")
@@ -79,16 +73,12 @@ def main(argv=None) -> int:
     s.add_argument("--dry-run", action="store_true")
     s.add_argument("--force", action="store_true", help="save even if the safety check fails")
     s.add_argument("--strict", action="store_true", help="exit non-zero if any chain fails")
-    s.add_argument("--ran-on", default="cloud", choices=["cloud", "mac", "local"])
+    s.add_argument("--ran-on", default="cloud", choices=["cloud", "local"])
     s.set_defaults(func=cmd_scrape)
 
     b = sub.add_parser("build", help="turn data/ into the static site in site/")
     b.add_argument("--offline", action="store_true", help="skip TMDB lookups")
     b.set_defaults(func=cmd_build)
-
-    f = sub.add_parser("fallback", help="re-scrape chains with no good run lately, then push")
-    f.add_argument("--max-age", type=float, default=26)
-    f.set_defaults(func=cmd_fallback)
 
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
