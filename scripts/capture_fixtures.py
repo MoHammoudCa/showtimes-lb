@@ -35,6 +35,8 @@ PAGES = {
     ],
     "grand": [
         ("home", "https://leb.grandcinemasme.com/en"),
+        ("soon_1", "https://leb.grandcinemasme.com/movie/the-exorcist-martyrs/en"),
+        ("soon_2", "https://leb.grandcinemasme.com/movie/dune-part-three/en"),
     ],
     "cinemacity": [
         ("schedules", "https://www.cinemacitybeirut.com/en/schedules-cinemacity"),
@@ -43,6 +45,8 @@ PAGES = {
     ],
     "cinemall": [
         ("home", "https://cine-mall.com/"),
+        ("movies", "https://cine-mall.com/movies"),
+        ("coming_soon", "https://cine-mall.com/movies/coming-soon"),
     ],
     "empire": [
         ("home", "https://www.empire.com.lb/"),
@@ -53,7 +57,7 @@ PAGES = {
 # follow-up links worth saving: (chain, source page, regex for hrefs, how many)
 FOLLOW = [
     ("grand", "home", r'href="(/movie/[^"]+)"', 4),
-    ("cinemall", "home", r'href="(https?://pass\.moviegoers\.me[^"]*)"', 3),
+    ("cinemall", "home", r'href="(https?://cine-mall\.com/ticket/[^"]+)"', 3),
     ("empire", "home", r'href="([^"]*(?:movie|showtime|schedule|film)[^"]*)"', 4),
 ]
 
