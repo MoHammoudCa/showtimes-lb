@@ -23,6 +23,30 @@ def test_grand_listing_has_now_showing_and_coming_soon():
     assert vn2["poster"].startswith("https://leb.grandcinemasme.com/Media/")
 
 
+def test_grand_seat_map():
+    # a real seat map: 74 seats drawn as available_seat.png, 7 as occupied_seat.png
+    assert grand.parse_seats_left(read("grand/seats.html")) == 74
+    assert grand.parse_seats_left("<html>Session Not Available</html>") is None
+    # counting goes straight to the seat map, skipping the slow /sponsor/ hop
+    assert grand.seat_map_url("https://leb.grandcinemasme.com/sponsor/170763/0000000006/en/STD/2026-12-06") == \
+        "https://leb.grandcinemasme.com/select-seats/170763/0000000006/en"
+
+
+def test_grand_booking_links_open_the_seat_map():
+    # Grand's own CheckUser() sends sessions without an experience to /select-seats/; /seats/ is a 404
+    now, _ = grand.parse_listing(read("grand/home.html"))
+    shows = []
+    for i, page in enumerate(["follow_1", "follow_2", "follow_3", "follow_4"]):
+        for movie in now:
+            got, _ = grand.parse_movie_page(read(f"grand/{page}.html"), movie)
+            if got:
+                shows += got
+                break
+    links = [s.booking_url for s in shows if s.booking_url]
+    assert links and not [u for u in links if "/seats/" in u]
+    assert all("/select-seats/" in u or "/sponsor/" in u for u in links)
+
+
 def test_grand_movie_page_showtimes():
     now, _ = grand.parse_listing(read("grand/home.html"))
     movie = next(m for m in now if "violent-night-2" in m["url"])
@@ -52,6 +76,13 @@ def test_cinemacity_schedule_from_page_data():
     assert any(x.format == "VIP" for x in shows)
 
 
+def test_cinemacity_seats_left():
+    shows, _ = cinemacity.parse_schedule(read("cinemacity/schedules.html"))
+    known = [s for s in shows if s.seats_left is not None]
+    assert len(known) == len(shows)
+    assert all(s.seats_left >= 0 and s.sold_out == (s.seats_left == 0) for s in known)
+
+
 def test_cinemacity_upcoming():
     soon = cinemacity.parse_upcoming(read("cinemacity/upcoming.html"), today=date(2026, 12, 6))
     gentleman = next(c for c in soon if c.raw_title == "The Gentleman")
@@ -69,6 +100,7 @@ def test_cinemall_ticket_page_and_sessions():
     shows = cinemall.parse_sessions(json.loads(read("cinemall/sessions_maserati.json")), movie, "cinemall-dbayeh")
     assert shows and shows[0].starts_at == datetime(2026, 12, 6, 15, 10, tzinfo=BEIRUT)
     assert shows[0].raw_format == "Cinema 6"
+    assert shows[0].seats_left == 119   # "seatsAvailable": "119"
 
 
 def test_cinemall_coming_soon_dates():

@@ -125,6 +125,7 @@ def parse_schedule(html: str) -> tuple[list[Showtime], list[str]]:
                         language=_language(screen, show),
                         booking_url=f"{BASE}/en/seats/{ss_id}/{md_id}/{show.get('screen_id')}" if ss_id and md_id else None,
                         sold_out=bool(total and booked >= total),
+                        seats_left=max(total - booked, 0) if total else None,
                         runtime=movie.get("runtime") or None,
                         age_rating=movie.get("rating") or None,
                         poster_url=_poster(movie, show),

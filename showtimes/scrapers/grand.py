@@ -12,12 +12,16 @@ one block per (date, branch, experience) with the times as buttons:
 
 CheckUser(session, lang, experience, cinemaId) is what their site uses to build the booking link,
 so we build the same link.
+
+Seats left: the booking link lands on a public seat map where every seat is an image,
+    <img id="1R4S8" src="/img/available_seat.png" ...>   or   src="/img/occupied_seat.png"
+so we count the free ones, for sessions in the next SEATS_WINDOW only (one page per session).
 """
 
 from __future__ import annotations
 
 import re
-from datetime import date, datetime, time
+from datetime import date, datetime, time, timedelta
 from urllib.parse import urljoin
 
 from selectolax.lexbor import LexborHTMLParser
@@ -28,6 +32,9 @@ from ..models import ComingSoon, ScrapeResult, Showtime
 from .base import Scraper
 
 BASE = "https://leb.grandcinemasme.com"
+SEAT_IMG = re.compile(r'<img[^>]*\bid="\d+R\d+S\d+"[^>]*\bsrc="/img/(available|occupied)_seat\.png"', re.I)
+SEATS_WINDOW = timedelta(hours=12)   # Grand is slow; shows further out rarely fill up
+SESSION_IN_URL = re.compile(r"/(?:sponsor|select-seats|seats)/(\d+)/(\d+)/(\w+)")
 CHECKUSER = re.compile(r"CheckUser\(\s*(\d+)\s*,\s*'(\w*)'\s*,\s*'([^']*)'\s*,\s*'(\d+)'")
 TODAY_IN_PAGE = re.compile(r"date\s*=\s*'(\d{4}-\d{2}-\d{2})'")
 RUNTIME = re.compile(r"(\d+)\s*mns?\b", re.I)
@@ -116,13 +123,12 @@ def parse_movie_page(html: str, movie: dict, today: date | None = None) -> tuple
                 if attr:
                     booking = f"{BASE}/sponsor/{session}/{cinema_id}/{lang or 'en'}/{attr}/{day.isoformat()}"
                 else:
-                    booking = f"{BASE}/seats/{session}/{cinema_id}/{lang or 'en'}"
+                    booking = f"{BASE}/select-seats/{session}/{cinema_id}/{lang or 'en'}"   # as CheckUser() does
             raw_format = "Grand Class" if is_gc else (experience if experience and experience.lower() != "offline" else "STD")
 
             starts = datetime.combine(day, t, tzinfo=BEIRUT)
             # after-midnight shows are listed under the evening's date
             if t.hour < 5:
-                from datetime import timedelta
                 starts += timedelta(days=1)
             key = (cinema.slug, starts, raw_format)
             if key in seen:
@@ -142,6 +148,20 @@ def parse_movie_page(html: str, movie: dict, today: date | None = None) -> tuple
                 source_url=movie["url"],
             ))
     return shows, warnings
+
+
+def seat_map_url(booking_url: str) -> str | None:
+    """The seat map itself. /sponsor/ links redirect there, sometimes taking seconds to do it."""
+    m = SESSION_IN_URL.search(booking_url)
+    return f"{BASE}/select-seats/{m.group(1)}/{m.group(2)}/{m.group(3)}" if m else None
+
+
+def parse_seats_left(html: str) -> int | None:
+    """Free seats on a Grand seat map, or None if the page has no seat map (session closed, error page)."""
+    states = SEAT_IMG.findall(html)
+    if not states:
+        return None
+    return sum(1 for s in states if s.lower() == "available")
 
 
 class GrandScraper(Scraper):
@@ -164,6 +184,8 @@ class GrandScraper(Scraper):
             result.showtimes.extend(shows)
             result.warnings.extend(warnings)
 
+        self.fill_seats(result)
+
         showing_titles = {m["title"].lower() for m in now_showing}
         for movie in coming:
             if movie["title"].lower() in showing_titles:
@@ -177,3 +199,21 @@ class GrandScraper(Scraper):
                 genres=movie["genres"],
             ))
         return result
+
+    def fill_seats(self, result: ScrapeResult, now: datetime | None = None) -> None:
+        """Count free seats for sessions starting in the next SEATS_WINDOW. A map that fails to load just
+        leaves that session without a count."""
+        now = now or datetime.now(BEIRUT)
+        soon = [s for s in result.showtimes
+                if s.booking_url and seat_map_url(s.booking_url) and now < s.starts_at <= now + SEATS_WINDOW]
+        failed = 0
+        for s in soon:
+            try:
+                s.seats_left = parse_seats_left(self.fetcher.get(seat_map_url(s.booking_url)).text)
+            except Exception:
+                failed += 1
+                continue
+            if s.seats_left == 0:
+                s.sold_out = True
+        if failed:
+            result.warnings.append(f"seat maps: {failed} of {len(soon)} didn't load")

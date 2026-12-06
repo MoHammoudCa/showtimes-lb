@@ -93,7 +93,8 @@ def parse_sessions(data: dict | list, movie: dict, cinema_slug: str, now: dateti
                 continue
             starts = datetime.fromisoformat(when).astimezone(BEIRUT)
             hall = _clean(s.get("cinema")) or "Standard"
-            seats = s.get("seatsAvailable")
+            seats = str(s.get("seatsAvailable") or "").strip()
+            seats_left = int(seats) if seats.isdigit() else None
             shows.append(Showtime(
                 cinema=cinema_slug,
                 raw_title=movie["title"],
@@ -101,7 +102,8 @@ def parse_sessions(data: dict | list, movie: dict, cinema_slug: str, now: dateti
                 raw_format=hall,
                 format=normalise_format(hall),
                 booking_url=movie["url"],
-                sold_out=str(seats).strip() == "0" and starts > now,
+                sold_out=seats_left == 0 and starts > now,
+                seats_left=seats_left,
                 runtime=movie.get("runtime"),
                 age_rating=movie.get("rating"),
                 poster_url=movie.get("poster"),

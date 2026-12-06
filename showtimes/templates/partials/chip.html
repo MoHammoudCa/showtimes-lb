@@ -1,15 +1,17 @@
 {# one showtime as a ticket stub; s = Show, c = Cinema #}
 {%- set fmt = s.format -%}
+{%- set few = s.seats_left is not none and 0 < s.seats_left <= 20 -%}
 {% if s.booking_url and not s.sold_out %}
 <a class="stub{% if fmt != 'STANDARD' %} stub--{{ fmt|lower }}{% endif %}" href="{{ s.booking_url }}" target="_blank" rel="noopener"
    data-ts="{{ (s.starts_at.timestamp() * 1000)|int }}" data-format="{{ fmt }}" data-lang="{{ s.language or '' }}"
-   aria-label="Book {{ s.starts_at.strftime('%H:%M') }}{% if fmt != 'STANDARD' %}, {{ fmt|fmt_label }}{% endif %}">
+   aria-label="Book {{ s.starts_at.strftime('%H:%M') }}{% if fmt != 'STANDARD' %}, {{ fmt|fmt_label }}{% endif %}{% if few %}, {{ s.seats_left }} seats left{% endif %}">
   <span class="stub__time">{{ s.starts_at.strftime('%H:%M') }}</span>{% if fmt != 'STANDARD' %}<span class="stub__fmt">{{ fmt|fmt_label if fmt != 'VIP' else 'VIP' }}</span>{% endif %}
+  {%- if few %}<span class="stub__left" title="Seats left when we last checked; it may have changed">{{ s.seats_left }} left</span>{% endif %}
 </a>
 {% else %}
 <span class="stub stub--off{% if fmt != 'STANDARD' %} stub--{{ fmt|lower }}{% endif %}"
    data-ts="{{ (s.starts_at.timestamp() * 1000)|int }}" data-format="{{ fmt }}" data-lang="{{ s.language or '' }}"
    title="{{ 'Sold out' if s.sold_out else 'Not bookable online' }}">
-  <span class="stub__time">{{ s.starts_at.strftime('%H:%M') }}</span>{% if fmt != 'STANDARD' %}<span class="stub__fmt">{{ fmt|fmt_label if fmt != 'VIP' else 'VIP' }}</span>{% endif %}{% if s.sold_out %}<span class="stub__fmt">Full</span>{% endif %}
+  <span class="stub__time">{{ s.starts_at.strftime('%H:%M') }}</span>{% if fmt != 'STANDARD' %}<span class="stub__fmt">{{ fmt|fmt_label if fmt != 'VIP' else 'VIP' }}</span>{% endif %}{% if s.sold_out %}<span class="stub__left">Full</span>{% endif %}
 </span>
 {% endif %}

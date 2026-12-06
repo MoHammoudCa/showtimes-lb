@@ -255,3 +255,8 @@ a.stub:active { transform: translateY(1px); }
 .footer { margin-top: 48px; padding-top: 18px; padding-bottom: 32px; border-top: 1px solid var(--edge); color: var(--muted); font-size: .82rem; }
 .footer p { margin: .4rem 0; max-width: 72ch; }
 .footer__updated { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+
+/* "12 left" under a time that's nearly full */
+.stub:has(.stub__left) { display: inline-grid; grid-template-columns: auto auto; justify-content: start; align-items: baseline; row-gap: 0; }
+.stub__left { grid-column: 1 / -1; font-size: .66rem; font-weight: 800; line-height: 1.1; color: #b3261e; white-space: nowrap; }
+.stub.is-past .stub__left { display: none; }

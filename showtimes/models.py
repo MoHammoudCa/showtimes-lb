@@ -16,6 +16,7 @@ class Showtime:
     language: str | None = None  # EN / AR / FR / ...
     booking_url: str | None = None
     sold_out: bool = False
+    seats_left: int | None = None   # free seats when last scraped, if the chain tells us
     runtime: int | None = None   # minutes, if the chain gives it
     age_rating: str | None = None
     poster_url: str | None = None

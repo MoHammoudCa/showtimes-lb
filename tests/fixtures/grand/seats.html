@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Select seats - GrandCinemasKSA</title>
+    <link rel="stylesheet" href="/lib/font-awesome/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="/css/site.min.css?v=oQZiUvlYepAqYfOfL0xIfy7dv7dSVj1nW3cJ4Ho9GfM" />
+    <link rel="stylesheet" href="/css/materialize.css" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <link rel="icon" href="/img/placeholder.png" />
+        <style>
+            .continueasguest {
+                left: 10px;
+                right: unset;
+                top: 110px;
+            }
+        </style>
+    <style>
+    #login-alert {
+        top: 0% !important;
+        transform: translateY(50%) !important;
+    }
+        .registernow {
+            font-size: 1.1rem;
+            text-align: left;
+        }
+        .register-div{
+            text-align: left !important;
+            width:100%;
+        }
+
+    /* Loading Icon */
+        .loading-wrapper {
+            position: fixed;
+            width: 99.9vw;
+            height: 100vh;
+            top: 0px;
+            background-color: #0D0017;
+            color: white;
+            z-index: 999999;
+            display: table;
+        }
+
+        .loading {
+            width: 200px;
+            height: 100%;
+            display: table-cell;
+            /* margin: calc((100vh - 72px)/4) auto; */
+            vertical-align: middle;
+            width: 100%;
+            text-align: center;
+        }
+
+    .loading__ring {
+        position: absolute;
+        width: 100px;
+        height: 100px;
+    }
+
+        .loading__ring:first-child {
+            -webkit-transform: skew(30deg, 20deg);
+            transform: skew(30deg, 20deg);
+        }
+
+        .loading__ring:last-child {
+            -webkit-transform: skew(-30deg, -20deg) scale(-1, 1);
+            transform: skew(-30deg, -20deg) scale(-1, 1);
+        }
+
+            .loading__ring:last-child svg {
+                -webkit-animation-delay: -0.5s;
+                animation-delay: -0.5s;
+            }
+
+        .loading__ring svg {
+            -webkit-animation: rotate 1s linear infinite;
+            animation: rotate 1s linear infinite;
+            fill: rgba(0, 0, 0, 0.2);
+        }
+    .paddingalign {
+        padding-left: 0px !important;
+        padding-right: 0px !important
+    }
+    .nomenu {
+        background-color:#19002E;
+    }
+    .nomenu-time{
+        color:white;
+    }
+      .nomenu-title{
+        color:white;
+    }
+    .order-title {
+        color:white;
+    }
+
+    .order-smalltitle {
+        color:white;
+    }
+      .order-imgtxt {
+        color:white;
+    }
+    .order-type {
+        color:white;
+
+    }
+
+    .order-price {
+        color:white;
+
+    }
+
+    .order-itype {
+        color:white;
+
+    }
+
+    .order-iprice {
+        color:white;
+
+    }
+    .login-alert {
+         background-color:#0D0017 !important;
+    }
+    #login-alert {
+         background-color:#0D0017 !important;
+    }
+    .login-alert-title {
+        color:white;
+        
+    }
+    .your-order {
+         background-color:#0D0017;
+         color: white;
+    }
+    .table-container {
+        background-color: #0D0017;
+    }
+
+    .table-title {
+        color:white;
+    }
+    .backbtn {
+        cursor: pointer;
+        margin-left: 15px;
+        vertical-align: middle
+    }
+    .timerclockdiv{
+        margin-top:10px;
+        height:90px
+    }
+    .xbtndiv {
+        margin-top: 10px;
+        height: 90px
+    }
+    @media(max-width:991px) {
+        #login-alert{
+            top:0px !important;
+            width:100%;
+            height:100vh;
+            max-height:100vh;
+            transform:unset !important;
+        }
+        .login-alert{
+            border:0px;
+            height:100vh;
+        }
+        .backbtn {
+            cursor: pointer;
+            margin-left: 0px;
+            vertical-align: middle;
+            height:25px;
+            width:auto
+        }
+        .xbtn{
+            height:16px;
+        }
+        .timerclock{
+            height:16px
+        }
+        .timerclockdiv {
+            margin-top: 5px;
+            height: unset
+        }
+        .xbtndiv {
+            margin-top: 5px;
+            height: unset
+        }
+        .order-title{
+            margin-top:10px !important
+        }
+    }
+    </style>
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+   
+</head>
+<body>
+    <div class="loading-wrapper">
+        <div class="loading">
+
+            <img src="/img/loading.gif" style="width:200px;margin:auto;" /><br /><center><h6>Loading...</h6></center>
+
+        </div>
+    </div>
+    <header>
+        <nav class="nomenu" style="z-index:999;background-color:black">
+            <div class="nav-wrappernomenu">
+                <div class="row" style="border-bottom: 2px solid #946FAF">
+                    <div class="col l4 s4 brand-logodiv">
+                            <a href="/en"><img class="backbtn" src="/img/back.png" /></a>
+                        <a class="brand-logonomenu nomenu-brandlogo" href="/en"><img src="/img/GC_logo.png" style="vertical-align:middle;width:77%;max-width:120px" /></a>
+                    </div>
+                    <div class="col l4 s4 hide-on-small-and-down" style="padding-left:0px;padding-right:0px">
+                        <div class="nomenu-title ">Select seats</div>
+                    </div>
+
+                    <div class="col l4 m4 s8">
+                        <div style="flex-grow:1"></div>
+
+                        <table style="width:auto;float:right">
+                            <tr style="border-bottom:0px">
+                                <td style="padding:0px"><div class="timerclockdiv"><img src="/img/Vector.png" class="timerclock" style="display:inline-block !important" /></div></td>
+                                <td style="padding:0px 2px"></td>
+                                <td style="padding:0px"><div id="timeLeft" style="display:inline-block !important" class="nomenu-time timelefttxt"></div>&nbsp;<div class="timelefttxt" style="display:inline-block !important">Time left</div></td>
+                                <td style="padding:0px 2px"></td>
+                                <td style="padding:0px"><div class="xbtndiv"><img style="cursor:pointer;display:inline-block !important" class="xbtn" onclick="history.go(-1); return false;" src="/img/x.png" /></div></td>
+                            </tr>
+                        </table>
+
+
+
+                    </div>
+
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <style>
+    td {
+        padding: 5px
+    }
+
+    table {
+        width: auto
+    }
+    
+    tr {
+        border-bottom: 0px
+    }
+    .table-container img {
+        width: 1.5vw;
+    }
+    .numberside img {
+        width: 1.5vw;
+    }
+    .areas {
+        width: 100%;
+
+    }
+    .noseatingtd{
+        padding:5px;
+    }
+    #ticketsContent .col {
+        padding: 0px;
+        text-align: left
+    }
+    #continueBt {
+        width: 200px;
+        font-size: 14px;
+    }
+    @media(max-width:992px) {
+        #continueBt {
+            margin-top: 0px;
+            width: 150px;
+        }
+        .table-container img {
+            width: unset;
+        }
+        .numberside img{
+            width:unset
+        }
+        .areas{
+            overflow-x:auto;
+            width:100vw
+        }
+        
+    }
+    @media(max-width:600px)
+    {
+        td {
+            padding: 0px
+        }
+        .Seating-Area{
+            width:90% !important
+        }
+        .numberside {
+            margin-right: 5px;
+            margin-left: 5px;
+        }
+        .numberside, .insidenumberside {
+            width: 20px !important;
+            margin-top: 20px;
+        }
+        .numberside img{
+            display:none
+        } 
+        .table-container img {
+            width: 4vw;
+        }
+        .continuecell{
+            padding:0px !important
+        }
+        #continueBt {
+            width: 100%;
+        }
+    }
+
+</style>
+<div class="content" style="overflow-x:hidden">
+    <table class="Seating-Popup" cellpadding="0" cellspacing="0">
+        <tbody>
+            <tr>
+                <td class="Seating-PopupMessage">
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <div class="row after-content">
+        <div id="seatSelectionDiv" style="display:block" class="col l9 s12">
+            <div class="seat-title">Seat selection</div>
+            <div><img style="margin:0 auto;width:95%;height:10px;display:block;margin-top:35px" src="/img/screen.png" /></div>
+            <div style="text-align:center;margin-top:15px;font-weight:600;font-size:1.1rem;text-transform:uppercase">Screen</div>
+            <div class="areas">
+                
+                    <table style="width:100%" class="Seating-Area" id="area_1" data-area-number="1">
+                        <tr>
+                            <td style="width:55px" class="numberside" id="numberside_1">
+                                <div class="insidenumberside" style="position:relative;width:55px">
+                                    <div style="bottom: 16px; position: sticky; width: 100%">
+                                        <div class="table-title">&nbsp;&nbsp;</div>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />10</td></tr></table>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />9</td></tr></table>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />8</td></tr></table>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />7</td></tr></table>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />6</td></tr></table>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />5</td></tr></table>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />4</td></tr></table>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />3</td></tr></table>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />2</td></tr></table>
+                                                <table style="width: 100%"><tr><td style="text-align:right"><img src="/img/available_seat.png" style="visibility:hidden" />1</td></tr></table>
+                                    </div>
+                                </div>
+                            </td>
+                            <td style="width:calc(100% - 108px)">
+                                <div class="table-container" id="table_1">
+                                    <div class="table-title">Standard  990000 LBP</div>
+                                    <table style="width:150px;margin:0 auto">
+
+                                        <tr>
+
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R10S10" style="cursor:pointer" onclick="AddSeatToSession('R10S10',10, 'Empty',1,9,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R10S9" style="cursor:pointer" onclick="AddSeatToSession('R10S9',9, 'Empty',1,9,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R10S8" style="cursor:pointer" onclick="AddSeatToSession('R10S8',8, 'Empty',1,9,7, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R10S7" style="cursor:pointer" onclick="AddSeatToSession('R10S7',7, 'Empty',1,9,6, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R10S6" style="cursor:pointer" onclick="AddSeatToSession('R10S6',6, 'Empty',1,9,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R10S5" style="cursor:pointer" onclick="AddSeatToSession('R10S5',5, 'Empty',1,9,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R10S4" style="cursor:pointer" onclick="AddSeatToSession('R10S4',4, 'Empty',1,9,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+
+
+                                        </tr>
+                                        <tr>
+
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R9S10" style="cursor:pointer" onclick="AddSeatToSession('R9S10',10, 'Empty',1,8,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R9S9" style="cursor:pointer" onclick="AddSeatToSession('R9S9',9, 'Empty',1,8,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R9S8" style="cursor:pointer" onclick="AddSeatToSession('R9S8',8, 'Empty',1,8,7, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R9S7" style="cursor:pointer" onclick="AddSeatToSession('R9S7',7, 'Empty',1,8,6, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R9S6" style="cursor:pointer" onclick="AddSeatToSession('R9S6',6, 'Empty',1,8,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R9S5" style="cursor:pointer" onclick="AddSeatToSession('R9S5',5, 'Empty',1,8,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R9S4" style="cursor:pointer" onclick="AddSeatToSession('R9S4',4, 'Empty',1,8,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+
+
+                                        </tr>
+                                        <tr>
+
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R8S10" style="cursor:pointer" onclick="AddSeatToSession('R8S10',10, 'Empty',1,7,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R8S9" style="cursor:pointer" onclick="AddSeatToSession('R8S9',9, 'Empty',1,7,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R8S8" style="cursor:pointer" onclick="AddSeatToSession('R8S8',8, 'Empty',1,7,7, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R8S7" style="cursor:pointer" onclick="AddSeatToSession('R8S7',7, 'Empty',1,7,6, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R8S6" style="cursor:pointer" onclick="AddSeatToSession('R8S6',6, 'Empty',1,7,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R8S5" style="cursor:pointer" onclick="AddSeatToSession('R8S5',5, 'Empty',1,7,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R8S4" style="cursor:pointer" onclick="AddSeatToSession('R8S4',4, 'Empty',1,7,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+
+
+                                        </tr>
+                                        <tr>
+
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R7S10" style="cursor:pointer" onclick="AddSeatToSession('R7S10',10, 'Empty',1,6,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R7S9" style="cursor:pointer" onclick="AddSeatToSession('R7S9',9, 'Empty',1,6,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R7S8" style="cursor:pointer" onclick="AddSeatToSession('R7S8',8, 'Empty',1,6,7, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R7S7" style="cursor:pointer" onclick="AddSeatToSession('R7S7',7, 'Empty',1,6,6, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R7S6" style="cursor:pointer" onclick="AddSeatToSession('R7S6',6, 'Empty',1,6,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R7S5" style="cursor:pointer" onclick="AddSeatToSession('R7S5',5, 'Empty',1,6,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R7S4" style="cursor:pointer" onclick="AddSeatToSession('R7S4',4, 'Empty',1,6,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+
+
+                                        </tr>
+                                        <tr>
+
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R6S10" style="cursor:pointer" onclick="AddSeatToSession('R6S10',10, 'Empty',1,5,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R6S9" style="cursor:pointer" onclick="AddSeatToSession('R6S9',9, 'Empty',1,5,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R6S8" style="cursor:pointer" onclick="AddSeatToSession('R6S8',8, 'Empty',1,5,7, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R6S7" style="cursor:pointer" onclick="AddSeatToSession('R6S7',7, 'Empty',1,5,6, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R6S6" style="cursor:pointer" onclick="AddSeatToSession('R6S6',6, 'Empty',1,5,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R6S5" style="cursor:pointer" onclick="AddSeatToSession('R6S5',5, 'Empty',1,5,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R6S4" style="cursor:pointer" onclick="AddSeatToSession('R6S4',4, 'Empty',1,5,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+
+
+                                        </tr>
+                                        <tr>
+
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R5S10" style="cursor:pointer" onclick="AddSeatToSession('R5S10',10, 'Empty',1,4,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R5S9" style="cursor:pointer" onclick="AddSeatToSession('R5S9',9, 'Empty',1,4,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R5S8" style="cursor:pointer" onclick="AddSeatToSession('R5S8',8, 'Empty',1,4,7, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R5S7" style="cursor:pointer" onclick="AddSeatToSession('R5S7',7, 'Empty',1,4,6, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R5S6" style="cursor:pointer" onclick="AddSeatToSession('R5S6',6, 'Empty',1,4,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R5S5" style="cursor:pointer" onclick="AddSeatToSession('R5S5',5, 'Empty',1,4,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R5S4" style="cursor:pointer" onclick="AddSeatToSession('R5S4',4, 'Empty',1,4,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+
+
+                                        </tr>
+                                        <tr>
+
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R4S10" style="cursor:pointer" onclick="AddSeatToSession('R4S10',10, 'Empty',1,3,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R4S9" style="cursor:pointer" onclick="AddSeatToSession('R4S9',9, 'Empty',1,3,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R4S8" style="cursor:default" src="/img/occupied_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R4S7" style="cursor:default" src="/img/occupied_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R4S6" style="cursor:pointer" onclick="AddSeatToSession('R4S6',6, 'Empty',1,3,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R4S5" style="cursor:pointer" onclick="AddSeatToSession('R4S5',5, 'Empty',1,3,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R4S4" style="cursor:pointer" onclick="AddSeatToSession('R4S4',4, 'Empty',1,3,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+
+
+                                        </tr>
+                                        <tr>
+
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S10" style="cursor:pointer" onclick="AddSeatToSession('R3S10',10, 'Empty',1,2,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S9" style="cursor:pointer" onclick="AddSeatToSession('R3S9',9, 'Empty',1,2,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S8" style="cursor:pointer" onclick="AddSeatToSession('R3S8',8, 'Empty',1,2,7, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S7" style="cursor:pointer" onclick="AddSeatToSession('R3S7',7, 'Empty',1,2,6, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S6" style="cursor:pointer" onclick="AddSeatToSession('R3S6',6, 'Empty',1,2,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S5" style="cursor:pointer" onclick="AddSeatToSession('R3S5',5, 'Empty',1,2,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S4" style="cursor:pointer" onclick="AddSeatToSession('R3S4',4, 'Empty',1,2,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S3" style="cursor:default" src="/img/occupied_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S2" style="cursor:default" src="/img/occupied_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R3S1" style="cursor:default" src="/img/occupied_seat.png" />
+                                            </td>
+
+
+                                        </tr>
+                                        <tr>
+
+                                        <td class="noseatingtd"></td>
+                                        <td class="noseatingtd"></td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S10" style="cursor:pointer" onclick="AddSeatToSession('R2S10',10, 'Empty',1,1,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S9" style="cursor:pointer" onclick="AddSeatToSession('R2S9',9, 'Empty',1,1,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S8" style="cursor:pointer" onclick="AddSeatToSession('R2S8',8, 'Empty',1,1,7, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S7" style="cursor:pointer" onclick="AddSeatToSession('R2S7',7, 'Empty',1,1,6, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S6" style="cursor:pointer" onclick="AddSeatToSession('R2S6',6, 'Empty',1,1,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S5" style="cursor:pointer" onclick="AddSeatToSession('R2S5',5, 'Empty',1,1,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S4" style="cursor:pointer" onclick="AddSeatToSession('R2S4',4, 'Empty',1,1,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S3" style="cursor:pointer" onclick="AddSeatToSession('R2S3',3, 'Empty',1,1,2, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S2" style="cursor:pointer" onclick="AddSeatToSession('R2S2',2, 'Empty',1,1,1, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R2S1" style="cursor:pointer" onclick="AddSeatToSession('R2S1',1, 'Empty',1,1,0, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+
+
+                                        </tr>
+                                        <tr>
+
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S12" style="cursor:pointer" onclick="AddSeatToSession('R1S12',12, 'Empty',1,0,11, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S11" style="cursor:pointer" onclick="AddSeatToSession('R1S11',11, 'Empty',1,0,10, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S10" style="cursor:pointer" onclick="AddSeatToSession('R1S10',10, 'Empty',1,0,9, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S9" style="cursor:pointer" onclick="AddSeatToSession('R1S9',9, 'Empty',1,0,8, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S8" style="cursor:default" src="/img/occupied_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S7" style="cursor:default" src="/img/occupied_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S6" style="cursor:pointer" onclick="AddSeatToSession('R1S6',6, 'Empty',1,0,5, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S5" style="cursor:pointer" onclick="AddSeatToSession('R1S5',5, 'Empty',1,0,4, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S4" style="cursor:pointer" onclick="AddSeatToSession('R1S4',4, 'Empty',1,0,3, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S3" style="cursor:pointer" onclick="AddSeatToSession('R1S3',3, 'Empty',1,0,2, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S2" style="cursor:pointer" onclick="AddSeatToSession('R1S2',2, 'Empty',1,0,1, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+                                            <td class="">
+                                                        <img class="unselected" id="1R1S1" style="cursor:pointer" onclick="AddSeatToSession('R1S1',1, 'Empty',1,0,0, '0000000001', 'Standard', 990000, '0307', 1);" src="/img/available_seat.png" />
+                                            </td>
+
+
+                                        </tr>
+                                    </table>
+                                </div>
+                            </td>
+                            <td style="position: relative;width:55px" class="numberside">
+                                <div class="insidenumberside" style="position:relative;width:55px">
+                                    <div style="bottom: 16px; position: sticky; left: 10px">
+                                        <div class="table-title">&nbsp;&nbsp;</div>
+                                                <table style="width:60px;"><tr><td>10<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                                <table style="width:60px;"><tr><td>9<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                                <table style="width:60px;"><tr><td>8<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                                <table style="width:60px;"><tr><td>7<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                                <table style="width:60px;"><tr><td>6<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                                <table style="width:60px;"><tr><td>5<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                                <table style="width:60px;"><tr><td>4<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                                <table style="width:60px;"><tr><td>3<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                                <table style="width:60px;"><tr><td>2<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                                <table style="width:60px;"><tr><td>1<img src="/img/available_seat.png" style="visibility:hidden" /></td></tr></table>
+                                    </div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+            </div>
+            <div style="width:100%">
+
+                    <table style="width:auto;margin:auto">
+
+
+                        <tr>
+                            <td style="padding:0px">
+                                <img src="/img/available_seat.png" />
+
+                            </td>
+                            <td style="padding:0px"><span class="seatDescription">Available</span></td>
+                            <td style="padding:0px">
+                                <img src="/img/occupied_seat.png" />
+
+                            </td>
+                            <td style="padding:0px"><span class="seatDescription">Occupied</span></td>
+                            <td style="padding:0px">
+                                <img src="/img/selected_seat.png" />
+
+                            </td>
+                            <td style="padding:0px"><span class="seatDescription">Selected</span></td>
+                        </tr>
+                    </table>
+
+
+
+
+                </div>
+        </div>
+        <div id="refreshSession" style="display:none" class="col l9 s12">
+            <div class="seat-title">Seat selection</div>
+            <div><img style="margin:0 auto;width:95%;height:10px;display:block;margin-top:35px" src="/img/screen.png" /></div>
+            <center class="sessionTimeOutText">Session timeout</center>
+            <a class="refreshSession waves-effect waves-light btn" style="margin-top:75px;margin:0 auto" onclick="location.reload();">Refresh session</a>
+        </div>
+            <div class="col l3 s12" >
+                <div class="order-title" style="margin-top:175px">Order summary</div>
+                <div class="col s12 paddingalign">
+                    <div class="order-divider"></div>
+                </div>
+                <div class="col s12 paddingalign">
+                    <div class="col s5 paddingalign rightmoviedetails">
+                            <img src="/Media/431d9a3f-5533-4ba6-80b9-baca9dabc13f.jpg" width="100%" />
+                    </div>
+                    <div class="col s7 rightmoviedetails" style="margin-bottom:25px">
+                        <div class="order-smalltitle">
+                            SPIDER-MAN: BRAND NEW DAY (Re-Release)
+                        </div>
+                        <div class="order-imgtxt">
+                            <img src="/img/date.png" />Dec 06 2026
+                        </div>
+                        <div class="order-imgtxt">
+                            <img src="/img/location.png" style="width:12px !important" />Grand ABC Dbayeh
+                        </div>
+                        <div class="order-imgtxt">
+                            <img src="/img/cinemachair.png" /> Cinema 4
+                        </div>
+                        <div class="order-imgtxt">
+                            <img src="/img/time2.png" /> 09:00 PM
+                        </div>
+                    </div>
+                    <div class="col s12 paddingalign">
+                        <div class="order-divider"></div>
+                        <div class="order-smalltitle">
+                            Tickets
+                        </div>
+                    </div>
+                    <div id="ticketsContent"></div>
+                    <div class="col s12">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="your-order" id="yourorderfooter" style="position:fixed;bottom:0px;z-index:1000;left:0px">
+            <div class="content">
+                <div class="row" style="display:flex;margin-bottom:0px;">
+                    <div class="col s8 your-ordertitle">
+                        You selected <span id="countSeats" style="margin-left:10px;margin-right:10px">0</span> Seats <br/><img class="footerSeat" src="/img/selected_seat.png" /><span style="margin-left:10px;text-transform:initial;font-weight:regular;" id="descriptionSeats"></span>
+                    </div>
+                    <div class="col s4 continuecell" style="display:table;margin-top:-5px;">
+                        <div style="display:table-cell;vertical-align:middle;height:100%">
+                        <a id="continueBt" class="waves-effect waves-light btn continuebtn" style="float:right;" disabled onclick="Continue()">Continue</a>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row" >
+            <div class="col l9 s12">
+                
+            </div>
+        </div>
+        <div class="row" id="orderseats" style="height:100px"></div>
+    </div>
+<script>
+                        window.addEventListener('resize', adapt);
+    function adapt() {
+        var h = $("#yourorderfooter").height();
+        $("#orderseats").height(h);
+        
+    }
+</script>
+<script>
+    window.onresize = function () {
+
+
+    }
+    // Set the date we're counting down to
+    var countDownDate = new Date(new Date().getTime() + 5 * 60000);
+    // Update the count down every 1 second
+    var x = setInterval(function () {
+        // Get today's date and time
+        var now = new Date().getTime();
+        // Find the distance between now and the count down date
+        var distance = countDownDate - now;
+        var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        var seconds = Math.floor((distance % (1000 * 60)) / 1000)
+        if (seconds < 10) {
+            seconds = "0" + seconds;
+        }
+        document.getElementById("timeLeft").innerHTML = minutes + ":" + seconds + "";
+        // If the count down is finished, write some text
+        if (distance < 0) {
+            clearInterval(x);
+            document.getElementById("timeLeft").innerHTML = "0:00";
+            document.getElementById("seatSelectionDiv").style.display = "none";
+            document.getElementById("refreshSession").style.display = "block";
+            document.getElementById("continueBt").style.display = "none";
+
+        }
+        $.post("/SelectSeats/SaveRemainingTime", { distance: distance });
+    }, 1000);
+    countSeats = 0;
+
+    const pIds = [];
+    var List = [];
+    /*var prices = [];*/
+    var firstArea = "";
+    var globalQty = 1;
+    function calculateDiscountedPrice(tickets, pricePerTicket, ticketQty) {
+        const totalTickets = tickets.length;
+        const groupsOfFour = Math.floor(totalTickets / ticketQty);
+        const leftoverTickets = totalTickets % ticketQty;
+
+        // Price for groups of four (each group of four tickets counts as one ticket)
+        const discountedPrice = groupsOfFour * pricePerTicket;
+
+        // Price for leftover tickets (treat as one ticket if any leftovers exist)
+        const leftoverPrice = leftoverTickets > 0 ? pricePerTicket : 0;
+
+        const totalPrice = discountedPrice + leftoverPrice;
+        return totalPrice;
+    }
+    function AddSeatToSession(pId, id, status, AreaNumber, rI, cI, areaCategoryCode, areaDescription, price, ticketTypeCode, ticketQty=1) {
+        globalQty = ticketQty
+
+        if (List.length == 0) {
+            firstArea = AreaNumber;
+        }
+                    if (firstArea != AreaNumber) {
+                M.toast({ html: "Please choose seats in the same area!", classes: 'rounded white red-text' });
+            }
+            else {
+                if (document.getElementById(AreaNumber.toString() + pId.toString()).className == "unselected") {
+
+                    if (status != "Sold" && status != "Reserved") {
+                        if(status == "Special")
+                            document.getElementById(AreaNumber.toString() + pId.toString()).src = '/img/handicap_selected_seat.png';
+                        else if (status == "Companion")
+                            document.getElementById(AreaNumber.toString() + pId.toString()).src = '/img/companion_selected_seat.png';
+                        else
+                            document.getElementById(AreaNumber.toString() + pId.toString()).src = '/img/selected_seat.png';
+                        document.getElementById(AreaNumber.toString() + pId.toString()).classList.remove('unselected');
+                        document.getElementById(AreaNumber.toString() + pId.toString()).classList.add('selected');
+                        countSeats++;
+                        document.getElementById("countSeats").innerHTML = countSeats;
+                        var h = $("#yourorderfooter").height();
+                        $("#orderseats").height(h);
+                        pIds.push(pId);
+
+                        List.push({ pId: pId, areaCategoryCode: areaCategoryCode, areaDescription: areaDescription, price: price });
+                        document.getElementById("ticketsContent").innerHTML = "";
+                        var groupedByArea = groupArrayOfObjects(List, "areaCategoryCode");
+                        var index = 0;
+                        for (const key in groupedByArea) {
+                            var arr = groupedByArea[key];
+                            var p = calculateDiscountedPrice(arr, arr[0].price, ticketQty)
+                            let div = document.createElement('div');
+                            div.classList.add('col');
+                            div.classList.add('s12');
+                            //div.style.display = "flex";
+
+                            let orderType = document.createElement('div');
+                            orderType.classList.add('order-type');
+                            orderType.classList.add('col');
+                            orderType.classList.add('s9');
+                            //orderType.style.flexGrow = "2";
+                            orderType.innerHTML = arr.length + " x " + arr[0].areaDescription;
+
+                            let orderPrice = document.createElement('div');
+                            orderPrice.classList.add('order-price');
+                            orderPrice.classList.add('col');
+                            orderPrice.classList.add('s3');
+                            orderPrice.innerHTML = p + ' LBP';
+                            /*prices[index] = arr.length * arr[0].price;*/
+                            div.appendChild(orderType);
+                            div.appendChild(orderPrice);
+
+
+                            let div2 = document.createElement('div');
+                            div2.classList.add('col');
+                            div2.classList.add('s12');
+                            div2.classList.add('marginbottom-col');
+                            //div2.style.display = "flex";
+
+                            let orderiType = document.createElement('div');
+                            orderiType.classList.add('order-itype');
+                            orderiType.classList.add('col');
+                            orderiType.classList.add('s9');
+                            //orderiType.style.flexGrow = "2";
+                            var orderiTypeText = " ";
+                            for (var j = 0; j < arr.length; j++) {
+                                if (j === 0) {
+                                    orderiTypeText += arr[j].pId;
+                                }
+                                else
+                                    orderiTypeText += ', ' + arr[j].pId;
+                            }
+                            orderiType.innerHTML = "Seats" + orderiTypeText;
+
+                            let orderiPrice = document.createElement('div');
+                            orderiPrice.classList.add('order-iprice');
+                            orderiPrice.classList.add('col');
+                            orderiPrice.classList.add('s3');
+                            orderiPrice.innerHTML = arr.length + ' x ' + arr[0].price + ' LBP';
+                            div2.appendChild(orderiType);
+                            div2.appendChild(orderiPrice);
+                            document.getElementById('ticketsContent').append(div);
+                            document.getElementById('ticketsContent').append(div2);
+                            index++;
+
+                        }
+                        $.ajax({
+                            type: "POST",
+                            url: "/SelectSeats/AddSeatToSession",
+                            data: { id: id, status: status, AreaNumber: AreaNumber, rI: rI, cI: cI, AreaCategoryCode: areaCategoryCode, AreaDescription: areaDescription, Price: price, PId: pId, ticketTypeCode: ticketTypeCode, ticketQty },
+                            dataType: 'json',
+                            success: function (data) {
+                                //document.getElementById("totalPrice").innerHTML = (data.orderTotalValueInCents / 100) + ' LBP';
+                                // document.getElementById("totalPrice2").innerHTML = (data.orderTotalValueInCents / 100) + ' LBP';
+                                // document.getElementById("vat").innerHTML = (data.taxValueInCents / 100) + 'LBP';
+                                // var subtotal = (data.orderTotalValueInCents - data.taxValueInCents - data.bookingFeeTotalValueInCents) / 100;
+                                // document.getElementById("subtotal").innerHTML = subtotal + ' LBP';
+                                //  document.getElementById("bookingfees").innerHTML = (data.bookingFeeTotalValueInCents/100) + ' LBP';
+                            },
+                            error: function (req, status, error) {
+                                console.log(error);
+                            }
+                        });
+                    }
+                    document.getElementById("descriptionSeats").innerHTML = '';
+                    //document.getElementById("totalPrice").innerHTML = '0 LBP';
+                    //document.getElementById("totalPrice2").innerHTML = '0 LBP';
+
+
+                    for (var i = 0; i < pIds.length; i++) {
+                        if (i === 0) {
+                            document.getElementById("descriptionSeats").innerHTML += pIds[i];
+                        }
+                        else
+                            document.getElementById("descriptionSeats").innerHTML += ', ' + pIds[i];
+                    }
+                    var totalprice = 0;
+
+                    for (var i = 0; i < List.length; i++) {
+                        totalprice += List[i].price;
+
+                    }
+                    // var vat = (totalprice * 0.15);
+                    //var subtotal = totalprice - vat;
+                    // $("#vat").html(vat + ' LBP')
+                    // $("#subtotal").html(subtotal + ' LBP')
+                    // document.getElementById("totalPrice").innerHTML = totalprice + ' LBP';
+                    // document.getElementById("totalPrice2").innerHTML = 'Total ' + totalprice + ' LBP';
+                    // document.getElementById("vat").innerHTML = (data.taxValueInCents / 100) + 'LBP';
+
+                }
+                else {
+
+                    if (document.getElementById(AreaNumber.toString() + pId.toString()).className == "selected") {
+                        countSeats--;
+                        document.getElementById("countSeats").innerHTML = countSeats;
+                        if (status == "Special")
+                            document.getElementById(AreaNumber.toString() + pId.toString()).src = '/img/handicap_seat.png';
+                        else if (status == "Companion")
+                            document.getElementById(AreaNumber.toString() + pId.toString()).src = '/img/companion_seat.png';
+                        else
+                            document.getElementById(AreaNumber.toString() + pId.toString()).src = '/img/available_seat.png';
+
+                        document.getElementById(AreaNumber.toString() + pId.toString()).classList.remove('selected');
+                        document.getElementById(AreaNumber.toString() + pId.toString()).classList.add('unselected');
+                        $.ajax({
+                            type: "POST",
+                            url: "/SelectSeats/RemoveSeatFromSession",
+                            data: { id: id, status: status, AreaNumber: AreaNumber, rI: rI, cI: cI, AreaCategoryCode: areaCategoryCode, AreaDescription: areaDescription, Price: price, PId: pId },
+                            dataType: 'json',
+                            success: function (data) {
+                                //  document.getElementById("totalPrice").innerHTML = (data.orderTotalValueInCents / 100) + ' LBP';
+                                //   document.getElementById("totalPrice2").innerHTML = (data.orderTotalValueInCents / 100) + ' LBP';
+                                //   document.getElementById("vat").innerHTML = (data.taxValueInCents / 100) + 'LBP';
+                                //    var subtotal = (data.orderTotalValueInCents - data.taxValueInCents - data.bookingFeeTotalValueInCents) / 100;
+                                //    document.getElementById("subtotal").innerHTML = subtotal + ' LBP';
+                                //    document.getElementById("bookingfees").innerHTML = (data.bookingFeeTotalValueInCents/100) + ' LBP';
+                            },
+                            error: function (req, status, error) {
+                                console.log(error);
+                            }
+                        });
+                    }
+                    for (var i = 0; i < pIds.length; i++) {
+                        if (pIds[i] === pId) {
+                            var spliced = pIds.splice(i, 1);
+                        }
+                    }
+                    document.getElementById("ticketsContent").innerHTML = "";
+                    for (var i = 0; i < List.length; i++) {
+                        if (List[i].pId === pId) {
+                            var spliced = List.splice(i, 1);
+                        }
+                    }
+
+                    var groupedByArea = groupArrayOfObjects(List, "areaCategoryCode");
+                    var index = 0;
+                    for (const key in groupedByArea) {
+                        var arr = groupedByArea[key];
+                        var p = calculateDiscountedPrice(arr, arr[0].price, ticketQty)
+                        let div = document.createElement('div');
+                        div.classList.add('col');
+                        div.classList.add('s12');
+                        //div.style.display = "flex";
+                        let orderType = document.createElement('div');
+                        orderType.classList.add('order-type');
+                        orderType.classList.add('col');
+                        orderType.classList.add('s9');
+                        //orderType.style.flexGrow = "2";
+                        orderType.innerHTML = arr.length + " x " + arr[0].areaDescription;
+
+                        let orderPrice = document.createElement('div');
+                        orderPrice.classList.add('order-price');
+                        orderPrice.classList.add('col');
+                        orderPrice.classList.add('s3');
+                        orderPrice.innerHTML = p + ' LBP';
+                        /*prices[index] = arr.length * arr[0].price;*/
+                        div.appendChild(orderType);
+                        div.appendChild(orderPrice);
+
+
+                        let div2 = document.createElement('div');
+                        div2.classList.add('col');
+                        div2.classList.add('s12');
+                        div2.classList.add('marginbottom-col');
+                        //div2.style.display = "flex";
+                        let orderiType = document.createElement('div');
+                        orderiType.classList.add('order-itype');
+                        orderiType.classList.add('col');
+                        orderiType.classList.add('s9');
+                        //orderiType.style.flexGrow = "2";
+                        var orderiTypeText = " ";
+                        for (var j = 0; j < arr.length; j++) {
+                            if (j === 0) {
+                                orderiTypeText += arr[j].pId;
+                            }
+                            else
+                                orderiTypeText += ', ' + arr[j].pId;
+                        }
+                        orderiType.innerHTML = "Seats" + orderiTypeText;
+                        let orderiPrice = document.createElement('div');
+                        orderiPrice.classList.add('order-iprice');
+                        orderiPrice.classList.add('col');
+                        orderiPrice.classList.add('s3');
+                        orderiPrice.innerHTML = arr.length + ' x ' + arr[0].price + ' LBP';
+                        div2.appendChild(orderiType);
+                        div2.appendChild(orderiPrice);
+                        document.getElementById('ticketsContent').append(div);
+                        document.getElementById('ticketsContent').append(div2);
+                        index++;
+                    }
+                    document.getElementById("descriptionSeats").innerHTML = '';
+                    //document.getElementById("totalPrice").innerHTML = '';
+                    //document.getElementById("totalPrice2").innerHTML = '';
+
+
+                    for (var i = 0; i < pIds.length; i++) {
+                        if (i === 0) {
+                            document.getElementById("descriptionSeats").innerHTML += pIds[i];
+                        }
+                        else
+                            document.getElementById("descriptionSeats").innerHTML += ', ' + pIds[i];
+                    }
+                    var totalprice = 0;
+                    for (var i = 0; i < List.length; i++) {
+                        totalprice += List[i].price;
+
+                    }
+                    // var vat = (totalprice * 0.15);
+                    //var subtotal = totalprice - vat;
+                    //$("#vat").html(vat + ' LBP')
+                    //$("#subtotal").html(subtotal + ' LBP')
+                    //document.getElementById("totalPrice").innerHTML = totalprice + ' LBP';
+                    //document.getElementById("totalPrice2").innerHTML = 'Total ' + totalprice + ' LBP';
+
+                }
+                if (List.length > 0) {
+                    $("#continueBt").removeAttr("disabled");
+                }
+                else {
+                    $("#continueBt").attr("disabled", true);
+                }
+            }
+    }
+    function Continue() {
+        if (globalQty > 1 && List.length % globalQty != 0) {
+alert("You need a set of " + (globalQty).toString() + " seats to continue ");
+        }
+        else {
+            if (status != "Sold" && status != "Reserved") {
+                $(".loading-wrapper").fadeIn();
+                $.ajax({
+                    type: "POST",
+                    url: "/SelectSeats/Continue",
+                    data: { cinemaId: '0000000006', sessionId: '170763', ticketQty: globalQty },
+                    dataType: 'json',
+                    success: function (data) {
+                        window.location.href = '/add-concessions/170763/0000000006/en'
+                    },
+                    error: function (req, status, error) {
+
+                        $(".loading-wrapper").fadeOut();
+                        alert("An error occured, please try again later!")
+                        console.log("Error", error);
+                    }
+                });
+            }
+        }
+    }
+    function groupArrayOfObjects(list, key) {
+        return list.reduce(function (rv, x) {
+            (rv[x[key]] = rv[x[key]] || []).push(x);
+            return rv;
+        }, {});
+    };
+</script>
+
+    <div id="login-alert" class="modal" style="background-color:transparent !important">
+        <div class="modal-content" style="background-color:transparent;padding:0px">
+            <div class="login-alert">
+                <a class="right btn-flat modal-close" style="text-align:right">
+                    <img src="/img/alert-close2.png" style="width:30px" />
+                </a>
+                <form method="post" action="/home/SignInPop">
+                    <input type="hidden" id="redirecthidden" name="redirecthidden" />
+                    <input type="hidden" id="lang" name="lang" value="en" />
+                    <div class="row login-alertrow">
+                        <div class="col s12">
+                            <div class="login-alert-title">
+                                sign in
+                            </div>
+                        </div>
+                        <div class="col l6 s12">
+                            <input type="email" id="email" name="email" placeholder="Email" style="margin-bottom:25px;width:calc(100% - 10px);" />
+                            <input type="password" id="password" name="password" placeholder="Password" style="width: calc(100% - 10px);" />
+                            <a id="forgot-password" href="/Identity/Account/ForgotPassword" class="forgotpass">
+                                Forgot password
+                            </a>
+                            <div class="">
+                                    <p>
+                                        <label>
+                                            <input type="checkbox" id="rememberme" name="rememberme" class="filled-in" checked="checked" />
+                                            <span style="color:white">Remember me</span>
+                                        </label>
+                                    </p>
+                            </div>
+                            <button type="submit" style="" class="waves-effect waves-light btn signin-btn">sign in</button>
+                            <div class="clearfix"></div>
+
+
+                        </div>
+                        <div class="col l6 s12 registerdiv">
+                            <div class="registernow">Register now to benefit from offers and discount!</div>
+                            <div class="register-div">
+                                <span class="white-text">Don&#x27;t have an account ?</span>
+                                <a id="popregbtn" href="/Identity/Account/Register/en" style="color: #A952E8">Register here</a>
+                            </div>
+                            <div class="clearfix"></div>
+                            <a href="/home/ContinueAsGuest?lang=en" id="continueasguest" class="continueasguest">
+                                Continue as Guest
+                            </a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="/js/site.js?v=4q1jwFhaPaZgr8WAUSrux6hAuh0XDg9kPS3xIVq36I0"></script>
+    <script src="/js/materialize.js"></script>
+    <script>
+        //$('.carousel.carousel-slider').carousel({
+        //    fullWidth: true,
+        //    indicators: true
+        //});
+        window.addEventListener("beforeunload", function () {
+            $(".loading-wrapper").fadeIn();
+        });
+        window.addEventListener("pageshow", function (event) {
+            var historyTraversal = event.persisted ||
+                (typeof window.performance != "undefined" &&
+                    window.performance.navigation.type === 2);
+            if (historyTraversal) {
+                // Handle page restore.
+                $(".loading-wrapper").fadeOut();
+            }
+        });
+        $(document).ready(function () {
+            $(".loading-wrapper").fadeOut();
+            $('.slider').slider({ full_width: true });
+            $('.modal').modal({
+                onCloseEnd: function () {
+                    try {
+                        var iframe = $(this)[0].el.getElementsByTagName("iframe")[0];
+                        iframe.src = iframe.src.replace("autoplay=1", "");
+                    }
+                    catch (e) { }
+                }
+            });
+        });
+    </script>
+    <script>
+        function renderWorkflow() {
+            var width = $(window).width();
+            var height = $(window).height();
+            if (width <= 600) {
+                //   document.getElementById('desktopView').remove();
+                //   document.getElementById('mobileView').style.display = 'block';
+            }
+        }
+
+        $(document).ready(function () {
+            $('.tabs').tabs();
+            renderWorkflow();
+        });
+    </script>
+    
+
+</body>
+</html>

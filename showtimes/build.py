@@ -72,6 +72,7 @@ class Show:
     language: str | None
     booking_url: str | None
     sold_out: bool
+    seats_left: int | None = None
 
     @property
     def day(self) -> date:
@@ -83,7 +84,7 @@ class Show:
             "film": self.film, "cinema": self.cinema, "starts_at": self.starts_at.isoformat(),
             "day": self.day.isoformat(), "time": self.starts_at.strftime("%H:%M"), "format": self.format,
             "raw_format": self.raw_format, "language": self.language, "booking_url": self.booking_url,
-            "sold_out": self.sold_out,
+            "sold_out": self.sold_out, "seats_left": self.seats_left,
         }
 
 
@@ -153,7 +154,7 @@ def collect(fetch_tmdb: bool = True, now: datetime | None = None) -> SiteData:
             if s.cinema not in active or s.starts_at < today_start:
                 continue
             slug = film_for(s)
-            show = Show(slug, s.cinema, s.starts_at, s.format, s.raw_format, s.language, s.booking_url, s.sold_out)
+            show = Show(slug, s.cinema, s.starts_at, s.format, s.raw_format, s.language, s.booking_url, s.sold_out, s.seats_left)
             shows.append(show)
             horizon[chain] = max(horizon.get(chain, show.day), show.day)
         for c in result.coming_soon:
