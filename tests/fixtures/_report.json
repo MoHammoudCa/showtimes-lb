@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-06T12:43:25+00:00",
+ "captured_at": "2026-12-06T12:49:36+00:00",
  "pages": [
   {
    "chain": "vox",
@@ -31,7 +31,25 @@
    "url": "https://leb.grandcinemasme.com/en",
    "status": 200,
    "final_url": "https://leb.grandcinemasme.com/en",
-   "bytes": 132252,
+   "bytes": 132248,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "grand",
+   "name": "soon_1",
+   "url": "https://leb.grandcinemasme.com/movie/the-exorcist-martyrs/en",
+   "status": 200,
+   "final_url": "https://leb.grandcinemasme.com/movie/the-exorcist-martyrs/en",
+   "bytes": 47982,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "grand",
+   "name": "soon_2",
+   "url": "https://leb.grandcinemasme.com/movie/dune-part-three/en",
+   "status": 200,
+   "final_url": "https://leb.grandcinemasme.com/movie/dune-part-three/en",
+   "bytes": 48070,
    "content_type": "text/html; charset=utf-8"
   },
   {
@@ -58,7 +76,7 @@
    "url": "https://www.cinemacitybeirut.com/en/now-showing",
    "status": 200,
    "final_url": "https://www.cinemacitybeirut.com/en/now-showing",
-   "bytes": 107419,
+   "bytes": 107869,
    "content_type": "text/html; charset=utf-8"
   },
   {
@@ -68,6 +86,24 @@
    "status": 200,
    "final_url": "https://cine-mall.com/",
    "bytes": 18817,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "cinemall",
+   "name": "movies",
+   "url": "https://cine-mall.com/movies",
+   "status": 200,
+   "final_url": "https://cine-mall.com/movies",
+   "bytes": 14045,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "cinemall",
+   "name": "coming_soon",
+   "url": "https://cine-mall.com/movies/coming-soon",
+   "status": 200,
+   "final_url": "https://cine-mall.com/movies/coming-soon",
+   "bytes": 11268,
    "content_type": "text/html; charset=utf-8"
   },
   {
@@ -115,16 +151,34 @@
    "url": "https://leb.grandcinemasme.com/movie/spider-man-brand-new-day-re-release/en",
    "status": 200,
    "final_url": "https://leb.grandcinemasme.com/movie/spider-man-brand-new-day-re-release/en",
-   "bytes": 105506,
+   "bytes": 105248,
    "content_type": "text/html; charset=utf-8"
   },
   {
    "chain": "cinemall",
    "name": "follow_1",
-   "url": "https://pass.moviegoers.me/",
+   "url": "https://cine-mall.com/ticket/maserati-the-brothers",
    "status": 200,
-   "final_url": "https://pass.moviegoers.me/",
-   "bytes": 10505,
+   "final_url": "https://cine-mall.com/ticket/maserati-the-brothers",
+   "bytes": 9548,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "cinemall",
+   "name": "follow_2",
+   "url": "https://cine-mall.com/ticket/hexed",
+   "status": 200,
+   "final_url": "https://cine-mall.com/ticket/hexed",
+   "bytes": 9367,
+   "content_type": "text/html; charset=utf-8"
+  },
+  {
+   "chain": "cinemall",
+   "name": "follow_3",
+   "url": "https://cine-mall.com/ticket/car",
+   "status": 200,
+   "final_url": "https://cine-mall.com/ticket/car",
+   "bytes": 8753,
    "content_type": "text/html; charset=utf-8"
   }
  ]
