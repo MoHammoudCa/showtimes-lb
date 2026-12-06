@@ -1,4 +1,5 @@
 import json
+import re
 from datetime import date, datetime
 from pathlib import Path
 
@@ -121,6 +122,25 @@ def test_vox_day_page():
     assert gold and all(s.format == "VIP" and s.booking_url is None for s in gold)
     late = max(shows, key=lambda s: s.starts_at)
     assert late.starts_at == datetime(2026, 12, 7, 0, 15, tzinfo=BEIRUT)   # 12:15am rolls to the next day
+
+
+def test_vox_greyed_time_is_full_when_the_film_is_on_sale():
+    # Manzel's GOLD times have no booking link while its Standard times do: VOX sold them out
+    now = datetime(2026, 12, 6, 15, 0, tzinfo=BEIRUT)
+    shows, _ = vox.parse_day(read("vox/sample_day.html"), date(2026, 12, 6), now=now)
+    gold = [s for s in shows if s.raw_title.startswith("Manzel") and s.raw_format == "GOLD"]
+    assert gold and all(s.sold_out for s in gold)
+    assert not any(s.sold_out for s in shows if s.booking_url)
+
+
+def test_vox_greyed_time_is_not_full_when_nothing_is_on_sale():
+    # an event whose every time is greyed just isn't on sale yet (BTS on 29 Dec)
+    now = datetime(2026, 12, 6, 15, 0, tzinfo=BEIRUT)
+    html = read("vox/sample_day.html")
+    greyed = re.sub(r'<a [^>]*href="[^"]*/booking/[^"]*"[^>]*>(.*?)</a>', r"<span>\1</span>", html)
+    shows, _ = vox.parse_day(greyed, date(2026, 12, 6), now=now)
+    assert shows and not any(s.booking_url for s in shows)
+    assert not any(s.sold_out for s in shows)
 
 
 def test_vox_dates_and_coming_soon():

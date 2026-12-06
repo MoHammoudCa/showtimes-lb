@@ -260,3 +260,4 @@ a.stub:active { transform: translateY(1px); }
 .stub:has(.stub__left) { display: inline-grid; grid-template-columns: auto auto; justify-content: start; align-items: baseline; row-gap: 0; }
 .stub__left { grid-column: 1 / -1; font-size: .66rem; font-weight: 800; line-height: 1.1; color: #b3261e; white-space: nowrap; }
 .stub.is-past .stub__left { display: none; }
+.stub--off .stub__left { color: #ff9a92; }   /* "Full" on the dark grey stub */

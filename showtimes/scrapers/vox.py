@@ -146,12 +146,18 @@ def parse_day(html: str, day: date, now: datetime | None = None) -> tuple[list[S
                         format=normalise_format(raw_format),
                         language=language,
                         booking_url=urljoin(BASE, link.attributes["href"]) if link and link.attributes.get("href") else None,
-                        sold_out=False,  # a greyed-out VOX time can mean full or just not sold online
+                        sold_out=False,  # decided below, once we've seen the film's other times
                         runtime=runtime,
                         age_rating=rating,
                         poster_url=poster,
                         source_url=movie_url,
                     ))
+    # A greyed-out time (no booking link) means sold out when the film is on sale that day, i.e. some
+    # other time of it is bookable. If none are, it just isn't on sale yet (e.g. a one-off event).
+    on_sale = {s.raw_title for s in shows if s.booking_url}
+    for s in shows:
+        if not s.booking_url and s.raw_title in on_sale and s.starts_at > now:
+            s.sold_out = True
     return shows, warnings
 
 
