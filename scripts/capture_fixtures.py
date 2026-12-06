@@ -48,9 +48,7 @@ PAGES = {
         ("movies", "https://cine-mall.com/movies"),
         ("coming_soon", "https://cine-mall.com/movies/coming-soon"),
         ("app_js", "https://cine-mall.com/js/app.js"),
-        ("v_probe_id", "https://www.cine-mall.com/v.php?id=0010003275"),
-        ("v_probe_film", "https://www.cine-mall.com/v.php?film=0010003275"),
-        ("v_probe_bare", "https://www.cine-mall.com/v.php"),
+        ("sessions_maserati", "https://www.cine-mall.com/v.php?function=sessionList&movieId=0010003275"),
     ],
     "empire": [
         ("home", "https://www.empire.com.lb/"),
