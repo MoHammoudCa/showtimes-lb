@@ -21,7 +21,7 @@
    "Above the Below"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796340283357-500x706.jpg",
   "announced_by": {
    "cinemacity": "2026-12-10"
   }
@@ -49,6 +49,17 @@
    "grand": null
   }
  },
+ "avengers-doomsday-infinity-vision": {
+  "title": "Avengers: Doomsday (Infinity Vision)",
+  "titles": [
+   "Avengers: Doomsday (Infinity Vision)"
+  ],
+  "first_seen": "2026-12-06",
+  "runtime": 150,
+  "languages": [
+   "EN"
+  ]
+ },
  "ballet-romeo-and-juliette": {
   "title": "Ballet = Romeo & Juliette",
   "titles": [
@@ -75,6 +86,17 @@
    "RU"
   ]
  },
+ "bts-world-tour-arirang-in-jakarta-live-viewing": {
+  "title": "Bts World Tour 'arirang' in Jakarta: Live Viewing",
+  "titles": [
+   "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING"
+  ],
+  "first_seen": "2026-12-06",
+  "runtime": 200,
+  "languages": [
+   "EN"
+  ]
+ },
  "carlo-acutis-the-millennial-saint": {
   "title": "Carlo Acutis the Millennial Saint",
   "titles": [
@@ -91,7 +113,7 @@
    "Chickenhare and the Secret of the Groundhog"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796392647005-500x706.jpg",
   "cinema_genres": [
    "Animation"
   ],
@@ -138,6 +160,18 @@
   "cinema_poster": "https://leb.grandcinemasme.com/Media/65700d83-c94b-44d7-8c64-c049b4492d57.jpg",
   "age_rating": "PG13"
  },
+ "dune-part-one": {
+  "title": "Dune: Part One (Re-Release)",
+  "titles": [
+   "Dune: Part One (Re-Release)"
+  ],
+  "first_seen": "2026-12-06",
+  "runtime": 165,
+  "age_rating": "PG13",
+  "languages": [
+   "EN"
+  ]
+ },
  "dune-part-three": {
   "title": "Dune: Part Three",
   "titles": [
@@ -158,7 +192,19 @@
   ],
   "announced_by": {
    "cinemall": "2026-12-17",
-   "grand": null
+   "grand": null,
+   "vox": "2026-12-17"
+  }
+ },
+ "dune-part-three-preview-screening": {
+  "title": "Dune: Part Three -Preview Screening",
+  "titles": [
+   "Dune: Part Three -Preview Screening"
+  ],
+  "first_seen": "2026-12-06",
+  "cinema_poster": "https://assets.voxcinemas.com/posters/P_HO00013911_1795099058494.jpg",
+  "announced_by": {
+   "vox": "2026-12-15"
   }
  },
  "dune-part-two": {
@@ -193,7 +239,8 @@
   "titles": [
    "FOCKER IN LAW",
    "Focker In Law",
-   "FOCKER IN-LAW"
+   "FOCKER IN-LAW",
+   "Focker In-Law"
   ],
   "first_seen": "2026-12-06",
   "runtime": 105,
@@ -209,7 +256,7 @@
    "FROSTBITE"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796506411818-500x706.jpg",
   "cinema_genres": [
    "Action"
   ],
@@ -235,7 +282,8 @@
   "title": "Hadoota",
   "titles": [
    "HADOOTA",
-   "HADOOTA (Arabic)"
+   "HADOOTA (Arabic)",
+   "Hadoota"
   ],
   "first_seen": "2026-12-06",
   "runtime": 120,
@@ -288,7 +336,8 @@
   ],
   "announced_by": {
    "cinemacity": "2026-12-24",
-   "grand": null
+   "grand": null,
+   "vox": "2026-12-24"
   }
  },
  "jumbo": {
@@ -297,7 +346,7 @@
    "JUMBO"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795905770315-500x705.jpg",
   "cinema_genres": [
    "Animation"
   ],
@@ -328,7 +377,7 @@
    "MAMSOUS"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/gallery/1795731308793-9x16.jpg",
   "cinema_genres": [
    "Horror"
   ],
@@ -342,14 +391,16 @@
    "Manzel El Sayed Ibrahim Al Mohtaram منزل السيد ابراهيم المحترم",
    "manzel el sayed ibrahim al mohtaram",
    "Manzel Al Sayyed Ibrahim Al Mo7taram",
-   "Manzel Al Sayyed Ibrahim Al Mo7taram (GC)"
+   "Manzel Al Sayyed Ibrahim Al Mo7taram (GC)",
+   "Manzel El Sayed Ibrahim Al Mohtaram"
   ],
   "first_seen": "2026-12-06",
   "runtime": 123,
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1793312881370-500x706.jpg",
   "age_rating": "PG16",
   "languages": [
-   "EN"
+   "EN",
+   "AR"
   ]
  },
  "mar-charbel-movie": {
@@ -364,7 +415,8 @@
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/gallery/1791574311055-charbel1080x1920.png",
   "age_rating": "G",
   "languages": [
-   "EN"
+   "EN",
+   "AR"
   ]
  },
  "marsupilami": {
@@ -373,7 +425,7 @@
    "Marsupilami"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795916152432-500x706.jpg",
   "cinema_genres": [
    "Adventure"
   ],
@@ -425,15 +477,17 @@
  "narnia-the-magician-s-nephew": {
   "title": "Narnia: The Magician's Nephew",
   "titles": [
-   "NARNIA: THE MAGICIAN'S NEPHEW"
+   "NARNIA: THE MAGICIAN'S NEPHEW",
+   "Narnia: The Magician's Nephew"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792068970327-500x706.jpg",
   "cinema_genres": [
    "Adventure"
   ],
   "announced_by": {
-   "cinemacity": "2027-02-11"
+   "cinemacity": "2027-02-11",
+   "vox": "2027-02-11"
   }
  },
  "november-1963": {
@@ -442,7 +496,7 @@
    "NOVEMBER 1963"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796390773922-500x706.jpg",
   "cinema_genres": [
    "Crime"
   ],
@@ -456,7 +510,7 @@
    "PENDULUM"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/gallery/1796391581251-pendulum_mainposter_667x1000_px.jpg",
   "cinema_genres": [
    "Horror"
   ],
@@ -470,7 +524,7 @@
    "REMAIN (WB)"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792875667660-500x706.jpg",
   "cinema_genres": [
    "Drama"
   ],
@@ -484,7 +538,7 @@
    "RIVER"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1793313223247-500x706.jpg",
   "cinema_genres": [
    "Horror"
   ],
@@ -518,7 +572,8 @@
   "cinema_poster": "https://leb.grandcinemasme.com/Media/8bb0dc78-757a-42fe-9437-6b54e2cc3b36.jpg",
   "announced_by": {
    "cinemacity": "2026-12-10",
-   "grand": null
+   "grand": null,
+   "vox": "2026-12-10"
   },
   "cinema_genres": [
    "Comedy"
@@ -540,7 +595,8 @@
   "titles": [
    "Spider-Man: Brand New Day’ Extended",
    "SPIDER-MAN: BRAND NEW DAY (Re-Release)",
-   "SPIDER-MAN: (Brand New) BRAND NEW DAY"
+   "SPIDER-MAN: (Brand New) BRAND NEW DAY",
+   "Spider-Man: (Brand New) Brand New Day"
   ],
   "first_seen": "2026-12-06",
   "runtime": 152,
@@ -562,7 +618,8 @@
   "title": "The Angry Birds Movie 3",
   "titles": [
    "THE ANGRY BIRDS MOVIE 3",
-   "Angry Birds 3"
+   "Angry Birds 3",
+   "The Angry Birds Movie 3"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://cine-mall.com/images/movies/1713072217180190952026-03-28-03-27-23.jpg",
@@ -572,13 +629,15 @@
   "announced_by": {
    "cinemacity": "2026-12-24",
    "cinemall": "2026-12-24",
-   "grand": null
+   "grand": null,
+   "vox": "2026-12-24"
   }
  },
  "the-beekeeper-2": {
   "title": "The Beekeeper 2",
   "titles": [
-   "THE BEEKEEPER 2"
+   "THE BEEKEEPER 2",
+   "The Beekeeper 2"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://cine-mall.com/images/movies/thebeekeeper-9857.jpg",
@@ -588,14 +647,16 @@
   "announced_by": {
    "cinemacity": "2027-01-14",
    "cinemall": "2027-01-14",
-   "grand": null
+   "grand": null,
+   "vox": "2027-01-14"
   }
  },
  "the-cat-in-the-hat": {
   "title": "The Cat in the Hat",
   "titles": [
    "The Cat in the Hat",
-   "The Cat IN The Hat"
+   "The Cat IN The Hat",
+   "The Cat In The Hat"
   ],
   "first_seen": "2026-12-06",
   "runtime": 91,
@@ -667,7 +728,7 @@
    "THE NIGHTINGALE"
   ],
   "first_seen": "2026-12-06",
-  "cinema_poster": null,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795462988723-500x706.jpg",
   "cinema_genres": [
    "Drama"
   ],
