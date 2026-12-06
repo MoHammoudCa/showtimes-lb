@@ -16,7 +16,7 @@ same film across chains, and publishes a fast static site on GitHub Pages.
 ## How it works
 
 ```
-GitHub Actions, daily 04:00 ──► scrape ──► data/raw/<chain>.json ──► build ──► GitHub Pages
+GitHub Actions, hourly ────► scrape ──► data/raw/<chain>.json ──► build ──► GitHub Pages
 ```
 
 - `data/raw/<chain>.json` holds the last good scrape per chain. A scrape that suddenly finds almost
@@ -40,7 +40,7 @@ pytest
 
 ## Common changes
 
-- **Scrape hourly:** in `.github/workflows/update.yml` change the cron to `"0 * * * *"`.
+- **Scrape less often:** in `.github/workflows/update.yml` change the cron, e.g. `"7 2 * * *"` for once a day.
 - **A film got matched wrong, or two films didn't merge:** add a line to `config/aliases.yaml`.
 - **Add or hide a branch:** edit `config/cinemas.yaml` (`active: false` hides it).
 - **A cinema redesigned its site:** the status page will show it as `suspicious` or `error`. Run the

@@ -2,7 +2,7 @@ name: Update showtimes
 
 on:
   schedule:
-    - cron: "0 2 * * *"        # 04:00 Beirut. For hourly, change to "0 * * * *"
+    - cron: "7 * * * *"        # every hour, at :07 (on the hour GitHub is busiest and runs start late)
   push:
     branches: [main]
     paths:
