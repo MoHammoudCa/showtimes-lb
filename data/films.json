@@ -371,6 +371,20 @@
    "Romance"
   ]
  },
+ "lords-of-war": {
+  "title": "Lords of War",
+  "titles": [
+   "Lords of War"
+  ],
+  "first_seen": "2026-12-07",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796595256878-500x707.jpg",
+  "cinema_genres": [
+   "Crime"
+  ],
+  "announced_by": {
+   "cinemacity": "2027-01-21"
+  }
+ },
  "mamsous": {
   "title": "Mamsous",
   "titles": [
@@ -614,6 +628,17 @@
    "grand": null
   }
  },
+ "star-wars-starfighter": {
+  "title": "Star Wars: Starfighter",
+  "titles": [
+   "Star Wars: Starfighter"
+  ],
+  "first_seen": "2026-12-07",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796592760257-500x706.jpg",
+  "announced_by": {
+   "cinemacity": "2027-05-27"
+  }
+ },
  "the-angry-birds-movie-3": {
   "title": "The Angry Birds Movie 3",
   "titles": [
@@ -704,7 +729,8 @@
   ],
   "announced_by": {
    "cinemacity": "2026-12-10",
-   "grand": null
+   "grand": null,
+   "vox": "2026-12-10"
   }
  },
  "the-hunger-games-sunrise-on-the-reaping": {
@@ -722,6 +748,20 @@
    "EN"
   ]
  },
+ "the-last-dinosaur": {
+  "title": "The Last Dinosaur",
+  "titles": [
+   "The Last Dinosaur"
+  ],
+  "first_seen": "2026-12-07",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796594772951-500x706.jpg",
+  "cinema_genres": [
+   "Adventure"
+  ],
+  "announced_by": {
+   "cinemacity": "2027-01-07"
+  }
+ },
  "the-nightingale": {
   "title": "The Nightingale",
   "titles": [
@@ -734,6 +774,17 @@
   ],
   "announced_by": {
    "cinemacity": "2027-03-18"
+  }
+ },
+ "the-odyssey": {
+  "title": "The Odyssey (Re-Release)",
+  "titles": [
+   "The Odyssey (Re-Release)"
+  ],
+  "first_seen": "2026-12-07",
+  "cinema_poster": "https://lbn.voxcinemas.com/assets/images/placeholder-poster.webp",
+  "announced_by": {
+   "vox": "2026-12-10"
   }
  },
  "violent-night-2": {
