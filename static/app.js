@@ -115,6 +115,55 @@
     applyShowFilters();
   }
 
+  /* ---------- the real "today" ----------
+     Pages are built ahead of time, so "Today" is whatever day the last update ran. If that was
+     before today in Beirut, drop the past days, relabel the tabs, and leave a past day's page. */
+  function beirutDate(offsetDays) {
+    var d = new Date(Date.now() + (offsetDays || 0) * 864e5);
+    return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Beirut" }).format(d);   // YYYY-MM-DD
+  }
+
+  function fixStaleDays() {
+    var today = beirutDate(0), tomorrow = beirutDate(1);
+    var nav = $("[data-days]");
+    if (nav && nav.dataset.day && nav.dataset.day < today) {
+      var tabs = $$("a.day[data-date]", nav).filter(function (a) { return a.dataset.date >= today; });
+      if (tabs.length) {
+        location.replace(tabs[0].getAttribute("href").split("?")[0] + location.search);
+        return true;
+      }
+    }
+    $$("a.day[data-date], button[data-day-tab]").forEach(function (el) {
+      var date = el.dataset.date || el.dataset.dayTab;
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return;
+      if (date < today) {
+        var block = el.dataset.dayTab && $('[data-day="' + date + '"]');
+        if (block) block.remove();
+        el.remove();
+        return;
+      }
+      var name = $(".day__name", el);
+      if (!name) return;
+      name.textContent = date === today ? "Today" : date === tomorrow ? "Tomorrow"
+        : new Date(date + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", timeZone: "UTC" });
+    });
+    // movie + cinema pages: if the day that was open is gone, open the first one left
+    $$(".days").forEach(function (n) {
+      var first = $("[data-day-tab]", n);
+      if (first && first.dataset.dayTab !== "all" && !$("[data-day-tab].day--on", n)) {
+        first.classList.add("day--on");
+        var block = $('[data-day="' + first.dataset.dayTab + '"]');
+        if (block) block.hidden = false;
+      }
+    });
+    var h1 = $("[data-day-title]");
+    if (h1 && nav && nav.dataset.day === today && !/today/.test(h1.textContent)) {
+      h1.textContent = "What's on today";
+      document.title = document.title.replace(/^[^:]+:/, "Today:");
+    }
+    return false;
+  }
+
   /* ---------- day tabs inside a page (movie + cinema pages) ---------- */
   function initDayTabs() {
     var tabs = $$("[data-day-tab]");
@@ -242,6 +291,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    if (fixStaleDays()) return;
     markPast();
     initDayTabs();
     initShowFilters();

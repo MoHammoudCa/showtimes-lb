@@ -2,13 +2,13 @@
 {% block title %}{{ 'Today' if day == today else day|long_date }}: what's playing in Lebanon · Showtimes.lb{% endblock %}
 {% block content %}
 <section class="pagehead">
-  <h1>{% if day == today %}What's on today{% else %}What's on {{ day|long_date }}{% endif %}</h1>
+  <h1 data-day-title>{% if day == today %}What's on today{% else %}What's on {{ day|long_date }}{% endif %}</h1>
   <p class="lede" data-summary>{{ total }} screenings of {{ groups|length }} films</p>
 </section>
 
-<nav class="days" aria-label="Choose a day" data-days>
+<nav class="days" aria-label="Choose a day" data-days data-day="{{ day.isoformat() }}">
   {% for t in day_tabs %}
-  <a class="day{% if t.date == day %} day--on{% endif %}" href="{{ root }}{{ t.href }}" {% if t.date == day %}aria-current="date"{% endif %}>
+  <a class="day{% if t.date == day %} day--on{% endif %}" data-date="{{ t.date.isoformat() }}" href="{{ root }}{{ t.href }}" {% if t.date == day %}aria-current="date"{% endif %}>
     <span class="day__name">{{ t.label[0] }}</span><span class="day__date">{{ t.label[1] }}</span>
   </a>
   {% endfor %}
