@@ -198,5 +198,45 @@
   "note": "",
   "ran_on": "cloud",
   "warnings": []
+ },
+ {
+  "chain": "vox",
+  "at": "2026-12-08T18:32:03+02:00",
+  "status": "ok",
+  "showtimes": 98,
+  "coming_soon": 15,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "grand",
+  "at": "2026-12-08T18:34:36+02:00",
+  "status": "ok",
+  "showtimes": 225,
+  "coming_soon": 15,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemacity",
+  "at": "2026-12-08T18:34:39+02:00",
+  "status": "ok",
+  "showtimes": 70,
+  "coming_soon": 27,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemall",
+  "at": "2026-12-08T18:35:04+02:00",
+  "status": "ok",
+  "showtimes": 32,
+  "coming_soon": 7,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
  }
 ]

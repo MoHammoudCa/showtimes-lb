@@ -23,7 +23,8 @@
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796340283357-500x706.jpg",
   "announced_by": {
-   "cinemacity": "2026-12-10"
+   "cinemacity": "2026-12-10",
+   "vox": "2026-12-10"
   }
  },
  "avengers-doomsday": {
@@ -83,7 +84,8 @@
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796304418488-500x706.jpg",
   "age_rating": "TBA",
   "languages": [
-   "RU"
+   "RU",
+   "EN"
   ]
  },
  "bts-world-tour-arirang-in-jakarta-live-viewing": {
@@ -100,12 +102,16 @@
  "carlo-acutis-the-millennial-saint": {
   "title": "Carlo Acutis the Millennial Saint",
   "titles": [
-   "carlo acutis the millennial saint"
+   "carlo acutis the millennial saint",
+   "Carlo Acutis: The Millennial Saint"
   ],
   "first_seen": "2026-12-06",
   "runtime": 86,
   "cinema_poster": "https://cine-mall.com/images/movies/car-3342.jpg",
-  "age_rating": "PG"
+  "age_rating": "PG",
+  "announced_by": {
+   "vox": "2026-12-10"
+  }
  },
  "chickenhare-and-the-secret-of-the-groundhog": {
   "title": "Chickenhare and the Secret of the Groundhog",
@@ -135,6 +141,17 @@
    "cinemall": "2027-01-14"
   }
  },
+ "de-gaulle-resistance": {
+  "title": "De Gaulle: Resistance",
+  "titles": [
+   "De Gaulle: Resistance"
+  ],
+  "first_seen": "2026-12-08",
+  "cinema_poster": "https://lbn.voxcinemas.com/assets/images/placeholder-poster.webp",
+  "announced_by": {
+   "vox": "2026-12-10"
+  }
+ },
  "double-oh-7": {
   "title": "Double Oh 7",
   "titles": [
@@ -147,7 +164,7 @@
    "Comedy"
   ],
   "announced_by": {
-   "cinemacity": "2026-12-10",
+   "cinemacity": "2026-12-17",
    "grand": null
   }
  },
@@ -343,7 +360,8 @@
  "jumbo": {
   "title": "Jumbo",
   "titles": [
-   "JUMBO"
+   "JUMBO",
+   "Jumbo"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795905770315-500x705.jpg",
@@ -351,7 +369,22 @@
    "Animation"
   ],
   "announced_by": {
-   "cinemacity": "2026-12-10"
+   "cinemacity": "2026-12-10",
+   "vox": "2026-12-10"
+  }
+ },
+ "king-hindi": {
+  "title": "King (hindi)",
+  "titles": [
+   "KING (HINDI)"
+  ],
+  "first_seen": "2026-12-08",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796683142451-500x706.jpg",
+  "cinema_genres": [
+   "Action"
+  ],
+  "announced_by": {
+   "cinemacity": "2026-12-24"
   }
  },
  "liste-de-mariage-2": {
@@ -444,7 +477,8 @@
    "Adventure"
   ],
   "announced_by": {
-   "cinemacity": "2026-12-17"
+   "cinemacity": "2026-12-17",
+   "vox": "2026-12-17"
   }
  },
  "maserati-the-brothers": {
@@ -516,6 +550,20 @@
   ],
   "announced_by": {
    "cinemacity": "2027-01-07"
+  }
+ },
+ "panic-carefully": {
+  "title": "Panic Carefully",
+  "titles": [
+   "Panic Carefully"
+  ],
+  "first_seen": "2026-12-08",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796684658972-500x706.jpg",
+  "cinema_genres": [
+   "Crime"
+  ],
+  "announced_by": {
+   "cinemacity": "2027-04-08"
   }
  },
  "pendulum": {
@@ -602,6 +650,22 @@
   "cinema_poster": "https://leb.grandcinemasme.com/Media/f961e80a-a979-47d9-bb86-d3889385216b.jpg",
   "announced_by": {
    "grand": null
+  }
+ },
+ "sophia": {
+  "title": "Sophia",
+  "titles": [
+   "SOPHIA",
+   "Sophia"
+  ],
+  "first_seen": "2026-12-08",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796683772207-500x706.jpg",
+  "cinema_genres": [
+   "Thiller"
+  ],
+  "announced_by": {
+   "cinemacity": "2026-12-10",
+   "vox": "2026-12-10"
   }
  },
  "spider-man-brand-new-day": {
