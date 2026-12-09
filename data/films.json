@@ -25,7 +25,12 @@
   "announced_by": {
    "cinemacity": "2026-12-10",
    "vox": "2026-12-10"
-  }
+  },
+  "runtime": 87,
+  "age_rating": "TBA",
+  "languages": [
+   "EN"
+  ]
  },
  "avengers-doomsday": {
   "title": "Avengers: Doomsday",
@@ -150,7 +155,9 @@
   "cinema_poster": "https://lbn.voxcinemas.com/assets/images/placeholder-poster.webp",
   "announced_by": {
    "vox": "2026-12-10"
-  }
+  },
+  "runtime": 160,
+  "age_rating": "PG13"
  },
  "double-oh-7": {
   "title": "Double Oh 7",
@@ -371,7 +378,12 @@
   "announced_by": {
    "cinemacity": "2026-12-10",
    "vox": "2026-12-10"
-  }
+  },
+  "runtime": 101,
+  "age_rating": "TBA",
+  "languages": [
+   "EN"
+  ]
  },
  "king-hindi": {
   "title": "King (hindi)",
@@ -520,7 +532,12 @@
   "announced_by": {
    "cinemacity": "2026-12-10",
    "grand": null
-  }
+  },
+  "runtime": 83,
+  "age_rating": "TBA",
+  "languages": [
+   "EN"
+  ]
  },
  "narnia-the-magician-s-nephew": {
   "title": "Narnia: The Magician's Nephew",
@@ -628,7 +645,8 @@
   "title": "Six to Six",
   "titles": [
    "Six to Six",
-   "SIX TO SIX"
+   "SIX TO SIX",
+   "Six to Six Lebanese film"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://leb.grandcinemasme.com/Media/8bb0dc78-757a-42fe-9437-6b54e2cc3b36.jpg",
@@ -639,6 +657,12 @@
   },
   "cinema_genres": [
    "Comedy"
+  ],
+  "runtime": 78,
+  "age_rating": "PG13",
+  "languages": [
+   "EN",
+   "AR"
   ]
  },
  "sohor-ghali": {
@@ -666,7 +690,13 @@
   "announced_by": {
    "cinemacity": "2026-12-10",
    "vox": "2026-12-10"
-  }
+  },
+  "runtime": 117,
+  "age_rating": "PG13",
+  "languages": [
+   "EN",
+   "AR"
+  ]
  },
  "spider-man-brand-new-day": {
   "title": "Spider-Man: Brand New Day",
@@ -795,14 +825,20 @@
    "cinemacity": "2026-12-10",
    "grand": null,
    "vox": "2026-12-10"
-  }
+  },
+  "runtime": 90,
+  "age_rating": "TBA",
+  "languages": [
+   "EN"
+  ]
  },
  "the-hunger-games-sunrise-on-the-reaping": {
   "title": "The Hunger Games: Sunrise on the Reaping",
   "titles": [
    "The Hunger Games: Sunrise on the Reaping",
    "The hunger games: sunrise on the reaping",
-   "The Hunger Games: Sunrise on the Reaping (GC)"
+   "The Hunger Games: Sunrise on the Reaping (GC)",
+   "The Hunger Games: Sunrise on the Reaping (MX4D)"
   ],
   "first_seen": "2026-12-06",
   "runtime": 158,
@@ -849,7 +885,12 @@
   "cinema_poster": "https://lbn.voxcinemas.com/assets/images/placeholder-poster.webp",
   "announced_by": {
    "vox": "2026-12-10"
-  }
+  },
+  "runtime": 175,
+  "age_rating": "PG16",
+  "languages": [
+   "EN"
+  ]
  },
  "violent-night-2": {
   "title": "Violent Night 2",

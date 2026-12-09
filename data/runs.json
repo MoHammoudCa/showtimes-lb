@@ -238,5 +238,47 @@
   "note": "",
   "ran_on": "cloud",
   "warnings": []
+ },
+ {
+  "chain": "vox",
+  "at": "2026-12-09T19:48:52+02:00",
+  "status": "ok",
+  "showtimes": 434,
+  "coming_soon": 7,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "grand",
+  "at": "2026-12-09T19:53:54+02:00",
+  "status": "ok",
+  "showtimes": 212,
+  "coming_soon": 15,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": [
+   "seat maps: 1 of 31 didn't load"
+  ]
+ },
+ {
+  "chain": "cinemacity",
+  "at": "2026-12-09T19:53:58+02:00",
+  "status": "ok",
+  "showtimes": 153,
+  "coming_soon": 21,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemall",
+  "at": "2026-12-09T19:54:23+02:00",
+  "status": "ok",
+  "showtimes": 97,
+  "coming_soon": 7,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
  }
 ]
