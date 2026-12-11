@@ -20,7 +20,8 @@
   "titles": [
    "Above the Below",
    "ABOVE THE BELOW",
-   "ABOVE THE BELOW (GC)"
+   "ABOVE THE BELOW (GC)",
+   "above the below"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796340283357-500x706.jpg",
@@ -131,7 +132,9 @@
    "Animation"
   ],
   "announced_by": {
-   "cinemacity": "2026-12-31"
+   "cinemacity": "2026-12-31",
+   "grand": null,
+   "vox": "2026-12-31"
   }
  },
  "children-of-blood-and-bones": {
@@ -279,7 +282,8 @@
  "frostbite": {
   "title": "Frostbite",
   "titles": [
-   "FROSTBITE"
+   "FROSTBITE",
+   "Frostbite"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796506411818-500x706.jpg",
@@ -287,7 +291,8 @@
    "Action"
   ],
   "announced_by": {
-   "cinemacity": "2027-01-07"
+   "cinemacity": "2027-01-07",
+   "vox": "2027-01-07"
   }
  },
  "gatto": {
@@ -335,6 +340,21 @@
    "EN"
   ]
  },
+ "jamais-sans-mon-psy": {
+  "title": "Jamais Sans Mon Psy",
+  "titles": [
+   "JAMAIS SANS MON PSY"
+  ],
+  "first_seen": "2026-12-11",
+  "cinema_poster": "https://leb.grandcinemasme.com/Media/669f6b1e-7f71-465b-9f64-f92f943c0972.jpg",
+  "cinema_genres": [
+   "French",
+   "Comedy"
+  ],
+  "announced_by": {
+   "grand": null
+  }
+ },
  "jumanji-new-world": {
   "title": "Jumanji New World",
   "titles": [
@@ -370,7 +390,8 @@
   "title": "Jumbo",
   "titles": [
    "JUMBO",
-   "Jumbo"
+   "Jumbo",
+   "jumbo"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795905770315-500x705.jpg",
@@ -524,7 +545,8 @@
  "monster-mia": {
   "title": "Monster Mia",
   "titles": [
-   "Monster Mia"
+   "Monster Mia",
+   "MONSTER MIA"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://leb.grandcinemasme.com/Media/d0980759-6917-4512-8451-ce67b85f43f4.jpg",
@@ -648,7 +670,8 @@
   "titles": [
    "Six to Six",
    "SIX TO SIX",
-   "Six to Six Lebanese film"
+   "Six to Six Lebanese film",
+   "six to six"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://leb.grandcinemasme.com/Media/8bb0dc78-757a-42fe-9437-6b54e2cc3b36.jpg",
@@ -682,7 +705,8 @@
   "title": "Sophia",
   "titles": [
    "SOPHIA",
-   "Sophia"
+   "Sophia",
+   "sophia"
   ],
   "first_seen": "2026-12-08",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796683772207-500x706.jpg",
@@ -833,6 +857,16 @@
   "languages": [
    "EN"
   ]
+ },
+ "the-gentlemen": {
+  "title": "The Gentlemen",
+  "titles": [
+   "The Gentlemen"
+  ],
+  "first_seen": "2026-12-11",
+  "runtime": 113,
+  "cinema_poster": "https://cine-mall.com/images/movies/the-gentlemen-6954.jpg",
+  "age_rating": "PG-16"
  },
  "the-hunger-games-sunrise-on-the-reaping": {
   "title": "The Hunger Games: Sunrise on the Reaping",
