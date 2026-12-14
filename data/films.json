@@ -3,7 +3,8 @@
   "title": "A Mouse Hunt for Christmas",
   "titles": [
    "A MOUSE HUNT FOR CHRISTMAS",
-   "A Mouse Hunt for Christmas"
+   "A Mouse Hunt for Christmas",
+   "A Mouse Hunt For Christmas"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://leb.grandcinemasme.com/Media/92c2673b-2844-495e-b1a4-fe65c82bb7c2.jpg",
@@ -13,7 +14,11 @@
   "announced_by": {
    "cinemacity": "2026-12-17",
    "grand": null
-  }
+  },
+  "runtime": 80,
+  "languages": [
+   "EN"
+  ]
  },
  "above-the-below": {
   "title": "Above the Below",
@@ -67,7 +72,8 @@
   "runtime": 150,
   "languages": [
    "EN"
-  ]
+  ],
+  "age_rating": "PG13"
  },
  "ballet-romeo-and-juliette": {
   "title": "Ballet = Romeo & Juliette",
@@ -514,7 +520,8 @@
   "announced_by": {
    "cinemacity": "2026-12-17",
    "vox": "2026-12-17"
-  }
+  },
+  "runtime": 100
  },
  "maserati-the-brothers": {
   "title": "Maserati: The Brothers",
