@@ -18,7 +18,8 @@
   "runtime": 80,
   "languages": [
    "EN"
-  ]
+  ],
+  "age_rating": "TBA"
  },
  "above-the-below": {
   "title": "Above the Below",
@@ -184,7 +185,12 @@
   "announced_by": {
    "cinemacity": "2026-12-17",
    "grand": null
-  }
+  },
+  "runtime": 106,
+  "age_rating": "PG13",
+  "languages": [
+   "EN"
+  ]
  },
  "dune": {
   "title": "Dune",
@@ -510,7 +516,8 @@
  "marsupilami": {
   "title": "Marsupilami",
   "titles": [
-   "Marsupilami"
+   "Marsupilami",
+   "MARSUPILAMI"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795916152432-500x706.jpg",
@@ -519,9 +526,14 @@
   ],
   "announced_by": {
    "cinemacity": "2026-12-17",
-   "vox": "2026-12-17"
+   "vox": "2026-12-17",
+   "grand": null
   },
-  "runtime": 100
+  "runtime": 100,
+  "age_rating": "TBA",
+  "languages": [
+   "FR"
+  ]
  },
  "maserati-the-brothers": {
   "title": "Maserati: The Brothers",
@@ -706,6 +718,17 @@
   "cinema_poster": "https://leb.grandcinemasme.com/Media/f961e80a-a979-47d9-bb86-d3889385216b.jpg",
   "announced_by": {
    "grand": null
+  }
+ },
+ "sonic-the-hedgehog-4": {
+  "title": "Sonic The Hedgehog 4",
+  "titles": [
+   "Sonic The Hedgehog 4"
+  ],
+  "first_seen": "2026-12-15",
+  "cinema_poster": "https://lbn.voxcinemas.com/assets/images/placeholder-poster.webp",
+  "announced_by": {
+   "vox": "2027-03-18"
   }
  },
  "sophia": {
