@@ -41,6 +41,17 @@
    "EN"
   ]
  },
+ "artificial": {
+  "title": "Artificial",
+  "titles": [
+   "Artificial"
+  ],
+  "first_seen": "2026-12-16",
+  "cinema_poster": "https://assets.voxcinemas.com/posters/P_HO00013968_1797425041988.jpg",
+  "announced_by": {
+   "vox": "2027-01-07"
+  }
+ },
  "avengers-doomsday": {
   "title": "Avengers: Doomsday",
   "titles": [
@@ -184,7 +195,8 @@
   ],
   "announced_by": {
    "cinemacity": "2026-12-17",
-   "grand": null
+   "grand": null,
+   "vox": "2026-12-17"
   },
   "runtime": 106,
   "age_rating": "PG13",
@@ -532,7 +544,8 @@
   "runtime": 100,
   "age_rating": "TBA",
   "languages": [
-   "FR"
+   "FR",
+   "EN"
   ]
  },
  "maserati-the-brothers": {
