@@ -4,7 +4,8 @@
   "titles": [
    "A MOUSE HUNT FOR CHRISTMAS",
    "A Mouse Hunt for Christmas",
-   "A Mouse Hunt For Christmas"
+   "A Mouse Hunt For Christmas",
+   "a mouse hunt for christmas"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://leb.grandcinemasme.com/Media/92c2673b-2844-495e-b1a4-fe65c82bb7c2.jpg",
@@ -203,8 +204,19 @@
   "runtime": 106,
   "age_rating": "PG13",
   "languages": [
-   "EN"
+   "EN",
+   "AR"
   ]
+ },
+ "double-oh-sabea": {
+  "title": "Double Oh Sabe3",
+  "titles": [
+   "double oh sabe3"
+  ],
+  "first_seen": "2026-12-17",
+  "runtime": 100,
+  "cinema_poster": "https://cine-mall.com/images/movies/double-oh-sabe3-0679.jpg",
+  "age_rating": "PG13"
  },
  "dune": {
   "title": "Dune",
@@ -531,7 +543,8 @@
   "title": "Marsupilami",
   "titles": [
    "Marsupilami",
-   "MARSUPILAMI"
+   "MARSUPILAMI",
+   "marsupilami"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795916152432-500x706.jpg",
