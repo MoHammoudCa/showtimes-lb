@@ -58,7 +58,9 @@
    "Avengers: Doomsday",
    "AVENGERS DOOMSDAY",
    "Avengers Doomsday",
-   "AVENGERS: DOOMSDAY"
+   "AVENGERS: DOOMSDAY",
+   "AVENGERS DOOMSDAY (GC)",
+   "AVENGERS DOOMSDAY (MX4D)"
   ],
   "first_seen": "2026-12-06",
   "runtime": 165,
@@ -625,6 +627,19 @@
    "cinemacity": "2027-01-07"
   }
  },
+ "opera-samson-et-dalila": {
+  "title": "Opera = Samson Et Dalila",
+  "titles": [
+   "OPERA = SAMSON ET DALILA"
+  ],
+  "first_seen": "2026-12-17",
+  "runtime": 200,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/gallery/1796305751860-samson_et_dalila.webp",
+  "age_rating": "TBA",
+  "languages": [
+   "FR"
+  ]
+ },
  "panic-carefully": {
   "title": "Panic Carefully",
   "titles": [
@@ -788,7 +803,8 @@
    "Sci-Fi"
   ],
   "announced_by": {
-   "grand": null
+   "grand": null,
+   "cinemacity": "2026-12-03"
   }
  },
  "star-wars-starfighter": {
