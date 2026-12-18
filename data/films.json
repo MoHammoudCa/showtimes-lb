@@ -50,8 +50,12 @@
   "first_seen": "2026-12-16",
   "cinema_poster": "https://assets.voxcinemas.com/posters/P_HO00013968_1797425041988.jpg",
   "announced_by": {
-   "vox": "2027-01-07"
-  }
+   "vox": "2027-01-07",
+   "cinemacity": "2027-01-07"
+  },
+  "cinema_genres": [
+   "Biography"
+  ]
  },
  "avengers-doomsday": {
   "title": "Avengers: Doomsday",
@@ -81,14 +85,16 @@
  "avengers-doomsday-infinity-vision": {
   "title": "Avengers: Doomsday (Infinity Vision)",
   "titles": [
-   "Avengers: Doomsday (Infinity Vision)"
+   "Avengers: Doomsday (Infinity Vision)",
+   "AVENGERS DOOMSDAY (InfinityVision)"
   ],
   "first_seen": "2026-12-06",
   "runtime": 150,
   "languages": [
    "EN"
   ],
-  "age_rating": "PG13"
+  "age_rating": "PG13",
+  "cinema_poster": "https://leb.grandcinemasme.com/Media/c53c7d5d-a287-4531-90cc-ded69f231ef0.jpg"
  },
  "ballet-romeo-and-juliette": {
   "title": "Ballet = Romeo & Juliette",
@@ -794,6 +800,17 @@
    "EN",
    "AR"
   ]
+ },
+ "spider-man-beyond-the-spider-verse": {
+  "title": "Spider-Man: Beyond the Spider-Verse",
+  "titles": [
+   "Spider-Man: Beyond the Spider-Verse"
+  ],
+  "first_seen": "2026-12-18",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1797549352387-500x706.jpg",
+  "announced_by": {
+   "cinemacity": "2027-06-17"
+  }
  },
  "spider-man-brand-new-day": {
   "title": "Spider-Man: Brand New Day",

@@ -1,6 +1,6 @@
 {
  "chain": "cinemacity",
- "scraped_at": "2026-12-17T23:57:52.589419+02:00",
+ "scraped_at": "2026-12-18T11:23:03.098779+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
@@ -13,7 +13,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4257/142/11",
    "sold_out": false,
-   "seats_left": 96,
+   "seats_left": 91,
    "runtime": 80,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796341522403-amousehuntforchrismas1080x1080.jpg",
@@ -77,7 +77,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4268/85/15",
    "sold_out": false,
-   "seats_left": 25,
+   "seats_left": 24,
    "runtime": 165,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795261489969-500x706.jpg",
@@ -189,7 +189,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4272/43/2",
    "sold_out": false,
-   "seats_left": 324,
+   "seats_left": 323,
    "runtime": 165,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796341073374-avemgers_dm.webp",
@@ -333,7 +333,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/3934/43/5",
    "sold_out": false,
-   "seats_left": 157,
+   "seats_left": 152,
    "runtime": 165,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796341073374-avemgers_dm.webp",
@@ -445,7 +445,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4261/109/13",
    "sold_out": false,
-   "seats_left": 72,
+   "seats_left": 70,
    "runtime": 158,
    "age_rating": "PG13",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1794791286743-500x706.jpg",
@@ -461,7 +461,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4273/43/2",
    "sold_out": false,
-   "seats_left": 316,
+   "seats_left": 311,
    "runtime": 165,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796341073374-avemgers_dm.webp",
@@ -909,7 +909,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4196/43/6",
    "sold_out": false,
-   "seats_left": 124,
+   "seats_left": 118,
    "runtime": 165,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796341073374-avemgers_dm.webp",
@@ -1005,7 +1005,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/3942/44/4",
    "sold_out": false,
-   "seats_left": 248,
+   "seats_left": 247,
    "runtime": 150,
    "age_rating": "PG13",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797027640910-ae_english_dune3_vert_standoff_2764x4096_intl__copy.jpg",
@@ -1469,7 +1469,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4332/85/14",
    "sold_out": false,
-   "seats_left": 30,
+   "seats_left": 28,
    "runtime": 165,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795261489969-500x706.jpg",
@@ -1613,7 +1613,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4348/43/5",
    "sold_out": false,
-   "seats_left": 233,
+   "seats_left": 226,
    "runtime": 165,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796341073374-avemgers_dm.webp",
@@ -1832,10 +1832,10 @@
  "coming_soon": [
   {
    "chain": "cinemacity",
-   "raw_title": "KING (HINDI)",
+   "raw_title": "JUMANJI: OPEN WORLD",
    "release_date": "2026-12-24",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796683142451-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/110/1",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792619969113-500x706.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/53/1",
    "runtime": null,
    "genres": [
     "Action"
@@ -1845,10 +1845,23 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "JUMANJI: OPEN WORLD",
+   "raw_title": "THE ANGRY BIRDS MOVIE 3",
    "release_date": "2026-12-24",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792619969113-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/53/1",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796339992805-ab3_intl_insta_1080x1350_character_teaser_1sheet_marcello_hernandez_ov.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/98/1",
+   "runtime": null,
+   "genres": [
+    "Animation"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemacity",
+   "raw_title": "KING (HINDI)",
+   "release_date": "2026-12-24",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796683142451-500x706.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/110/1",
    "runtime": null,
    "genres": [
     "Action"
@@ -1869,26 +1882,13 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "THE ANGRY BIRDS MOVIE 3",
-   "release_date": "2026-12-24",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796339992805-ab3_intl_insta_1080x1350_character_teaser_1sheet_marcello_hernandez_ov.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/98/1",
-   "runtime": null,
-   "genres": [
-    "Animation"
-   ],
-   "synopsis": null,
-   "film": null
-  },
-  {
-   "chain": "cinemacity",
-   "raw_title": "Chickenhare and the Secret of the Groundhog",
+   "raw_title": "MAMSOUS",
    "release_date": "2026-12-31",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796392647005-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/104/1",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1795731308793-9x16.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/67/1",
    "runtime": null,
    "genres": [
-    "Animation"
+    "Horror"
    ],
    "synopsis": null,
    "film": null
@@ -1908,26 +1908,26 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "MAMSOUS",
+   "raw_title": "Chickenhare and the Secret of the Groundhog",
    "release_date": "2026-12-31",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1795731308793-9x16.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/67/1",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796392647005-500x706.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/104/1",
    "runtime": null,
    "genres": [
-    "Horror"
+    "Animation"
    ],
    "synopsis": null,
    "film": null
   },
   {
    "chain": "cinemacity",
-   "raw_title": "The Last Dinosaur",
+   "raw_title": "NOVEMBER 1963",
    "release_date": "2027-01-07",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796594772951-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/108/1",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796390773922-500x706.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/101/1",
    "runtime": null,
    "genres": [
-    "Adventure"
+    "Crime"
    ],
    "synopsis": null,
    "film": null
@@ -1947,13 +1947,26 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "NOVEMBER 1963",
+   "raw_title": "The Last Dinosaur",
    "release_date": "2027-01-07",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796390773922-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/101/1",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796594772951-500x706.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/108/1",
    "runtime": null,
    "genres": [
-    "Crime"
+    "Adventure"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemacity",
+   "raw_title": "Artificial",
+   "release_date": "2027-01-07",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797551023504-artificial_667x1000_px__copy.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/114/1",
+   "runtime": null,
+   "genres": [
+    "Biography"
    ],
    "synopsis": null,
    "film": null
@@ -2014,7 +2027,7 @@
    "chain": "cinemacity",
    "raw_title": "NARNIA: THE MAGICIAN'S NEPHEW",
    "release_date": "2027-02-11",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792068970327-500x706.jpg",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797550137798-en_gh_ot_main_aslan_sky_sony_4_x_5_v_1080px1350p_rgb_onlyintheaters_1.jpg",
    "source_url": "https://www.cinemacitybeirut.com/movie-details/48/1",
    "runtime": null,
    "genres": [
@@ -2055,6 +2068,17 @@
    "release_date": "2027-05-27",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796592760257-500x706.jpg",
    "source_url": "https://www.cinemacitybeirut.com/movie-details/107/1",
+   "runtime": null,
+   "genres": [],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemacity",
+   "raw_title": "Spider-Man: Beyond the Spider-Verse",
+   "release_date": "2027-06-17",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1797549352387-500x706.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/113/1",
    "runtime": null,
    "genres": [],
    "synopsis": null,
