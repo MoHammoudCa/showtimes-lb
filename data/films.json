@@ -107,7 +107,10 @@
   "age_rating": "TBA",
   "languages": [
    "EN"
-  ]
+  ],
+  "announced_by": {
+   "cinemacity": "2027-01-21"
+  }
  },
  "ballet-the-nutcracker": {
   "title": "Ballet = The Nutcracker",
