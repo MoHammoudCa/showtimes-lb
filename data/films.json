@@ -220,12 +220,16 @@
  "double-oh-sabea": {
   "title": "Double Oh Sabe3",
   "titles": [
-   "double oh sabe3"
+   "double oh sabe3",
+   "Double Oh Sabe3"
   ],
   "first_seen": "2026-12-17",
   "runtime": 100,
   "cinema_poster": "https://cine-mall.com/images/movies/double-oh-sabe3-0679.jpg",
-  "age_rating": "PG13"
+  "age_rating": "PG13",
+  "languages": [
+   "AR"
+  ]
  },
  "dune": {
   "title": "Dune",
