@@ -435,7 +435,12 @@
    "cinemacity": "2026-12-24",
    "grand": null,
    "vox": "2026-12-24"
-  }
+  },
+  "runtime": 120,
+  "age_rating": "TBA",
+  "languages": [
+   "EN"
+  ]
  },
  "jumbo": {
   "title": "Jumbo",
