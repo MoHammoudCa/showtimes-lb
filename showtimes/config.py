@@ -26,6 +26,8 @@ class Cinema:
     address: str
     phone: str | None
     active: bool = True
+    booking_url: str | None = None    # used when a chain has no per-show booking links
+    booking_note: str | None = None
 
     @property
     def maps_url(self) -> str:

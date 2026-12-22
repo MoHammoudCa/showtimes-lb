@@ -218,3 +218,30 @@ def test_vox_fetches_like_a_browser():
     scraper = vox.VoxScraper()
     assert scraper.fetcher.impersonate == "chrome"
     scraper.fetcher.close()
+
+
+# ---------------------------------------------------------------- Metropolis
+
+from showtimes.scrapers import metropolis
+
+
+def test_metropolis_weekly_program():
+    slots, films = metropolis.parse_weekly(read("metropolis/weekly_program.html"))
+    assert films["1174"]["title"] == "MASERATI: THE BROTHERS"
+    assert films["1187"]["director"] == "Nathan Fielder, Lance Oppenheim"
+    days = sorted({s["day"] for s in slots})
+    assert days[0] == date(2026, 12, 22) and days[-1] == date(2026, 12, 28)
+    dune_23 = [s for s in slots if s["film_id"] == "1185" and s["day"] == date(2026, 12, 23)]
+    assert [s["time"].strftime("%H:%M") for s in dune_23] == ["20:15"]
+
+
+def test_metropolis_film_page_runs_into_next_year():
+    info = metropolis.parse_film_page(read("metropolis/film_1187.html"), date(2026, 12, 22))
+    assert info["runtime"] == 174 and info["language"] == "EN"
+    assert info["slots"][0] == (date(2026, 12, 22), datetime(2026, 1, 1, 17, 0).time())
+    assert info["slots"][-1][0] == date(2027, 1, 6)
+
+
+def test_metropolis_showing_now_posters():
+    now = metropolis.parse_showing_now(read("metropolis/showing_now.html"))
+    assert now["1187"]["poster"].startswith("https://metropoliscinema.net/films/images/")

@@ -10,6 +10,7 @@
     {% if cinema.phone %}<a class="button button--ghost" href="tel:{{ cinema.phone|replace(' ', '') }}">Call {{ cinema.phone }}</a>{% endif %}
     <a class="button button--ghost" href="{{ chain.website }}" target="_blank" rel="noopener">{{ chain.name }} website</a>
   </p>
+  {% if cinema.booking_note %}<p class="note">{{ cinema.booking_note }}</p>{% endif %}
   {% if formats|reject('equalto','STANDARD')|list %}
   <p class="meta">Also screens in {% for f in formats if f != 'STANDARD' %}<span class="badge">{{ f|fmt_label }}</span>{% endfor %}</p>
   {% endif %}

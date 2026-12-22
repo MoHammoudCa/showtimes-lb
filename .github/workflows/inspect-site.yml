@@ -4,10 +4,6 @@ name: Inspect a cinema site
 # which data requests they make, so we know how to read their schedule.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - scripts/inspect_site.py
-      - .github/workflows/inspect-site.yml
 
 permissions:
   contents: write

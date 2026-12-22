@@ -10,6 +10,7 @@ REGISTRY = {
     "grand": "grand:GrandScraper",
     "cinemacity": "cinemacity:CinemacityScraper",
     "cinemall": "cinemall:CinemallScraper",
+    "metropolis": "metropolis:MetropolisScraper",
     "empire": "empire:EmpireScraper",
 }
 

@@ -154,7 +154,8 @@ def collect(fetch_tmdb: bool = True, now: datetime | None = None) -> SiteData:
             if s.cinema not in active or s.starts_at < today_start:
                 continue
             slug = film_for(s)
-            show = Show(slug, s.cinema, s.starts_at, s.format, s.raw_format, s.language, s.booking_url, s.sold_out, s.seats_left)
+            booking = s.booking_url or active[s.cinema].booking_url
+            show = Show(slug, s.cinema, s.starts_at, s.format, s.raw_format, s.language, booking, s.sold_out, s.seats_left)
             shows.append(show)
             horizon[chain] = max(horizon.get(chain, show.day), show.day)
         for c in result.coming_soon:

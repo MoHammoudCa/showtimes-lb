@@ -16,6 +16,9 @@ chains:
   cinemall:
     name: CineMall
     website: https://cine-mall.com
+  metropolis:
+    name: Metropolis
+    website: https://metropoliscinema.net
   empire:
     name: Empire Cinemas
     website: https://www.empire.com.lb
@@ -69,6 +72,19 @@ cinemas:
     city: Saida
     address: The Spot Mall, Saida
     phone: null
+    active: true
+
+  - slug: metropolis-mar-mikhael
+    chain: metropolis
+    name: Metropolis Cinema
+    short_name: Metropolis
+    source_name: Metropolis Cinema
+    city: Mar Mikhael
+    address: Pharaon Street, Mar Mikhael, Beirut
+    phone: "+961 81 069 530"
+    # no online booking: reservations by WhatsApp or at the box office, both from 4 PM
+    booking_url: https://wa.me/96181069530
+    booking_note: Reserve on WhatsApp at 81 069 530 or at the box office, both from 4 PM. Collect reserved tickets at least 10 minutes before the film.
     active: true
 
   - slug: grand-las-salinas
