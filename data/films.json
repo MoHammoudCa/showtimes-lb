@@ -464,6 +464,17 @@
    "EN"
   ]
  },
+ "king": {
+  "title": "King",
+  "titles": [
+   "King"
+  ],
+  "first_seen": "2026-12-22",
+  "cinema_poster": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg",
+  "announced_by": {
+   "vox": "2026-12-24"
+  }
+ },
  "king-hindi": {
   "title": "King (hindi)",
   "titles": [
@@ -476,7 +487,36 @@
   ],
   "announced_by": {
    "cinemacity": "2026-12-24"
-  }
+  },
+  "runtime": 197,
+  "age_rating": "TBA",
+  "languages": [
+   "EN"
+  ]
+ },
+ "la-bataille-de-gaulle-l-ge-de-fer": {
+  "title": "La Bataille de Gaulle: L'Âge de fer",
+  "titles": [
+   "La Bataille de Gaulle: L'Âge de fer"
+  ],
+  "first_seen": "2026-12-22",
+  "runtime": 160,
+  "cinema_poster": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+  "languages": [
+   "FR"
+  ]
+ },
+ "la-mort-en-direct": {
+  "title": "La Mort En Direct",
+  "titles": [
+   "La Mort en direct"
+  ],
+  "first_seen": "2026-12-22",
+  "runtime": 128,
+  "cinema_poster": "https://metropoliscinema.net/films/images/1796899716imageLaMortendirectAffiche12x16300dpi.jpg",
+  "languages": [
+   "EN"
+  ]
  },
  "liste-de-mariage-2": {
   "title": "Liste de Mariage 2",
@@ -498,7 +538,8 @@
  "lords-of-war": {
   "title": "Lords of War",
   "titles": [
-   "Lords of War"
+   "Lords of War",
+   "LORDS OF WAR"
   ],
   "first_seen": "2026-12-07",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796595256878-500x707.jpg",
@@ -506,7 +547,8 @@
    "Crime"
   ],
   "announced_by": {
-   "cinemacity": "2027-01-21"
+   "cinemacity": "2027-01-21",
+   "grand": null
   }
  },
  "mamsous": {
@@ -520,7 +562,7 @@
    "Horror"
   ],
   "announced_by": {
-   "cinemacity": "2026-12-31"
+   "cinemacity": "2027-01-07"
   }
  },
  "manzel-el-sayed-ibrahim-al-mohtaram": {
@@ -813,6 +855,17 @@
    "AR"
   ]
  },
+ "souraya-mon-amour": {
+  "title": "Souraya Mon Amour",
+  "titles": [
+   "Souraya mon amour"
+  ],
+  "first_seen": "2026-12-22",
+  "runtime": 81,
+  "languages": [
+   "FR"
+  ]
+ },
  "spider-man-beyond-the-spider-verse": {
   "title": "Spider-Man: Beyond the Spider-Verse",
   "titles": [
@@ -877,7 +930,12 @@
    "cinemall": "2026-12-24",
    "grand": null,
    "vox": "2026-12-24"
-  }
+  },
+  "runtime": 98,
+  "age_rating": "PG",
+  "languages": [
+   "EN"
+  ]
  },
  "the-beekeeper-2": {
   "title": "The Beekeeper 2",
@@ -996,7 +1054,7 @@
    "Adventure"
   ],
   "announced_by": {
-   "cinemacity": "2027-01-07"
+   "cinemacity": "2027-05-06"
   }
  },
  "the-nightingale": {
@@ -1046,7 +1104,8 @@
  "you-can-see-everything": {
   "title": "You Can See Everything",
   "titles": [
-   "YOU CAN SEE EVERYTHING"
+   "YOU CAN SEE EVERYTHING",
+   "You Can See Everything"
   ],
   "first_seen": "2026-12-06",
   "runtime": 174,
