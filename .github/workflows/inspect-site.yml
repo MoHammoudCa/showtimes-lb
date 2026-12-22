@@ -1,0 +1,38 @@
+name: Inspect a cinema site
+
+# One-off helper: renders a JavaScript site's pages in a headless browser and records
+# which data requests they make, so we know how to read their schedule.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/inspect_site.py
+      - .github/workflows/inspect-site.yml
+
+permissions:
+  contents: write
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: >
+          python scripts/inspect_site.py metropolis
+          https://metropoliscinema.net/page/showingNow/
+          https://metropoliscinema.net/page/screenings/
+          https://metropoliscinema.net/page/events/
+          https://metropoliscinema.net/page/home/
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add tests/fixtures/metropolis
+          git diff --cached --quiet || git commit -m "fixtures: inspect Metropolis pages"
+          git pull --rebase
+          git push
