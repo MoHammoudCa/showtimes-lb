@@ -25,9 +25,9 @@ jobs:
       - run: >
           python scripts/inspect_site.py metropolis
           https://metropoliscinema.net/page/showingNow/
-          https://metropoliscinema.net/page/screenings/
+          https://metropoliscinema.net/page/weeklyprogram/
+          https://metropoliscinema.net/film/1187/You+Can+See+Everything
           https://metropoliscinema.net/page/events/
-          https://metropoliscinema.net/page/home/
       - name: Save results
         run: |
           git config user.name "github-actions[bot]"
