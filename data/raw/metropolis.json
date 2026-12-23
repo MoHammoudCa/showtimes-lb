@@ -1,73 +1,9 @@
 {
  "chain": "metropolis",
- "scraped_at": "2026-12-22T21:07:48.003587+02:00",
+ "scraped_at": "2026-12-23T13:36:48.553118+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
-  {
-   "cinema": "metropolis-mar-mikhael",
-   "raw_title": "La Bataille de Gaulle: L'Âge de fer",
-   "starts_at": "2026-12-22T17:00:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "FR",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 160,
-   "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
-   "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
-   "film": null
-  },
-  {
-   "cinema": "metropolis-mar-mikhael",
-   "raw_title": "You Can See Everything",
-   "starts_at": "2026-12-22T17:00:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 174,
-   "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
-   "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
-   "film": null
-  },
-  {
-   "cinema": "metropolis-mar-mikhael",
-   "raw_title": "La Mort en direct",
-   "starts_at": "2026-12-22T20:00:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 128,
-   "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1796899716imageLaMortendirectAffiche12x16300dpi.jpg",
-   "source_url": "https://metropoliscinema.net/film/1184/La+Mort+en+direct",
-   "film": null
-  },
-  {
-   "cinema": "metropolis-mar-mikhael",
-   "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-22T20:15:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 150,
-   "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
-   "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
-   "film": null
-  },
   {
    "cinema": "metropolis-mar-mikhael",
    "raw_title": "Souraya mon amour",
@@ -80,7 +16,7 @@
    "seats_left": null,
    "runtime": 81,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1791973838imageComingsoonOfficialPoster.jpg",
    "source_url": "https://metropoliscinema.net/film/1149/Souraya+mon+amour",
    "film": null
   },
@@ -96,7 +32,7 @@
    "seats_left": null,
    "runtime": 97,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1796144256imageimage001.jpg",
    "source_url": "https://metropoliscinema.net/film/1174/MASERATI%3A+THE+BROTHERS",
    "film": null
   },
@@ -208,7 +144,7 @@
    "seats_left": null,
    "runtime": 160,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
    "film": null
   },
@@ -256,7 +192,7 @@
    "seats_left": null,
    "runtime": 160,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
    "film": null
   },
@@ -272,7 +208,7 @@
    "seats_left": null,
    "runtime": 97,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1796144256imageimage001.jpg",
    "source_url": "https://metropoliscinema.net/film/1174/MASERATI%3A+THE+BROTHERS",
    "film": null
   },
@@ -320,7 +256,7 @@
    "seats_left": null,
    "runtime": 160,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
    "film": null
   },
@@ -336,7 +272,7 @@
    "seats_left": null,
    "runtime": 97,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1796144256imageimage001.jpg",
    "source_url": "https://metropoliscinema.net/film/1174/MASERATI%3A+THE+BROTHERS",
    "film": null
   },
@@ -384,7 +320,7 @@
    "seats_left": null,
    "runtime": 160,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
    "film": null
   },
@@ -400,7 +336,7 @@
    "seats_left": null,
    "runtime": 97,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1796144256imageimage001.jpg",
    "source_url": "https://metropoliscinema.net/film/1174/MASERATI%3A+THE+BROTHERS",
    "film": null
   },
@@ -512,7 +448,7 @@
    "seats_left": null,
    "runtime": 160,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
    "film": null
   },
@@ -560,7 +496,7 @@
    "seats_left": null,
    "runtime": 160,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
    "film": null
   },
@@ -608,7 +544,7 @@
    "seats_left": null,
    "runtime": 160,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
    "film": null
   },
@@ -656,7 +592,7 @@
    "seats_left": null,
    "runtime": 160,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
    "film": null
   },
@@ -704,7 +640,7 @@
    "seats_left": null,
    "runtime": 160,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
    "film": null
   }
