@@ -473,7 +473,12 @@
   "cinema_poster": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg",
   "announced_by": {
    "vox": "2026-12-24"
-  }
+  },
+  "runtime": 210,
+  "age_rating": "PG16",
+  "languages": [
+   "HI"
+  ]
  },
  "king-hindi": {
   "title": "King (hindi)",
@@ -489,6 +494,19 @@
    "cinemacity": "2026-12-24"
   },
   "runtime": 197,
+  "age_rating": "TBA",
+  "languages": [
+   "EN"
+  ]
+ },
+ "king-hindi-shah-rukh-khan": {
+  "title": "KING (HINDI) Shah Rukh Khan",
+  "titles": [
+   "KING (HINDI) Shah Rukh Khan"
+  ],
+  "first_seen": "2026-12-23",
+  "runtime": 197,
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796683142451-500x706.jpg",
   "age_rating": "TBA",
   "languages": [
    "EN"
@@ -935,7 +953,8 @@
   "runtime": 98,
   "age_rating": "PG",
   "languages": [
-   "EN"
+   "EN",
+   "AR"
   ]
  },
  "the-beekeeper-2": {
