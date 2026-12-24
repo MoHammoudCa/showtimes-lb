@@ -164,7 +164,8 @@
   "announced_by": {
    "cinemacity": "2026-12-31",
    "grand": null,
-   "vox": "2026-12-31"
+   "vox": "2026-12-31",
+   "cinemall": "2026-12-31"
   }
  },
  "children-of-blood-and-bones": {
@@ -390,6 +391,20 @@
   "languages": [
    "EN"
   ]
+ },
+ "ice-age-6-boiling-point": {
+  "title": "Ice Age 6 Boiling Point",
+  "titles": [
+   "ice age 6 boiling point"
+  ],
+  "first_seen": "2026-12-24",
+  "cinema_poster": "https://cine-mall.com/images/movies/ice-age-6-boiling-0646.jpg",
+  "cinema_genres": [
+   "Animal"
+  ],
+  "announced_by": {
+   "cinemall": "2027-01-12"
+  }
  },
  "jamais-mon-psy": {
   "title": "Jamais Mon Psy",
@@ -702,6 +717,20 @@
    "EN"
   ]
  },
+ "narnia-the-magical-world": {
+  "title": "Narnia the Magical World",
+  "titles": [
+   "narnia the magical world"
+  ],
+  "first_seen": "2026-12-24",
+  "cinema_poster": "https://cine-mall.com/images/movies/narnia-the-magical-world-5154.jpg",
+  "cinema_genres": [
+   "Adventure Epic · 2h 00min · PG"
+  ],
+  "announced_by": {
+   "cinemall": "2027-02-11"
+  }
+ },
  "narnia-the-magician-s-nephew": {
   "title": "Narnia: The Magician's Nephew",
   "titles": [
@@ -798,7 +827,8 @@
    "Horror"
   ],
   "announced_by": {
-   "cinemacity": "2027-01-21"
+   "cinemacity": "2027-01-21",
+   "cinemall": "2027-01-18"
   }
  },
  "shaun-the-sheep-the-beast-of-mossy-bottom": {
@@ -1095,7 +1125,8 @@
  "the-nightingale": {
   "title": "The Nightingale",
   "titles": [
-   "THE NIGHTINGALE"
+   "THE NIGHTINGALE",
+   "the nightgale"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795462988723-500x706.jpg",
@@ -1103,7 +1134,8 @@
    "Drama"
   ],
   "announced_by": {
-   "cinemacity": "2027-03-18"
+   "cinemacity": "2027-03-18",
+   "cinemall": "2027-03-18"
   }
  },
  "the-odyssey": {

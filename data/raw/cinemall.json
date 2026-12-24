@@ -1,6 +1,6 @@
 {
  "chain": "cinemall",
- "scraped_at": "2026-12-24T11:20:27.438426+02:00",
+ "scraped_at": "2026-12-24T13:35:21.948710+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
@@ -13,7 +13,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 99,
+   "seats_left": 97,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -29,7 +29,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/a-mouse-hunt-for-christmas",
    "sold_out": false,
-   "seats_left": 91,
+   "seats_left": 89,
    "runtime": 80,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/a-mouse-hunt-for-christmas-5249.jpg",
@@ -45,7 +45,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/jumanjiopenworld",
    "sold_out": false,
-   "seats_left": 192,
+   "seats_left": 187,
    "runtime": 126,
    "age_rating": "PG13",
    "poster_url": "https://cine-mall.com/images/movies/jumanjinewworld-6247.jpg",
@@ -157,7 +157,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 99,
+   "seats_left": 98,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -253,7 +253,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 99,
+   "seats_left": 97,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -365,7 +365,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 99,
+   "seats_left": 95,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -381,7 +381,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/jumanjiopenworld",
    "sold_out": false,
-   "seats_left": 191,
+   "seats_left": 192,
    "runtime": 126,
    "age_rating": "PG13",
    "poster_url": "https://cine-mall.com/images/movies/jumanjinewworld-6247.jpg",
@@ -582,6 +582,22 @@
   },
   {
    "cinema": "cinemall-dbayeh",
+   "raw_title": "Mar Charbel Movie",
+   "starts_at": "2026-12-25T22:00:00+02:00",
+   "raw_format": "Cinema 3",
+   "format": "STANDARD",
+   "language": null,
+   "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
+   "sold_out": false,
+   "seats_left": 91,
+   "runtime": 130,
+   "age_rating": "PG",
+   "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
+   "source_url": "https://cine-mall.com/ticket/marcharbelmovie",
+   "film": null
+  },
+  {
+   "cinema": "cinemall-dbayeh",
    "raw_title": "jamais mon psy",
    "starts_at": "2026-12-25T22:15:00+02:00",
    "raw_format": "Cinema 7",
@@ -749,7 +765,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 85,
+   "seats_left": 81,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -893,7 +909,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 102,
+   "seats_left": 87,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -962,6 +978,22 @@
    "age_rating": "PG13",
    "poster_url": "https://cine-mall.com/images/movies/avengersdoomsdayvip-6586.jpg",
    "source_url": "https://cine-mall.com/ticket/avengersdoomsdayvip",
+   "film": null
+  },
+  {
+   "cinema": "cinemall-dbayeh",
+   "raw_title": "Mar Charbel Movie",
+   "starts_at": "2026-12-26T22:00:00+02:00",
+   "raw_format": "Cinema 3",
+   "format": "STANDARD",
+   "language": null,
+   "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
+   "sold_out": false,
+   "seats_left": 91,
+   "runtime": 130,
+   "age_rating": "PG",
+   "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
+   "source_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "film": null
   },
   {
@@ -1149,7 +1181,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 99,
+   "seats_left": 93,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -1229,7 +1261,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/avengersdoomsdayvip",
    "sold_out": false,
-   "seats_left": 19,
+   "seats_left": 17,
    "runtime": 151,
    "age_rating": "PG13",
    "poster_url": "https://cine-mall.com/images/movies/avengersdoomsdayvip-6586.jpg",
@@ -1293,7 +1325,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 104,
+   "seats_left": 102,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -1346,6 +1378,22 @@
    "age_rating": "PG13",
    "poster_url": "https://cine-mall.com/images/movies/avengersdoomsdayvip-6586.jpg",
    "source_url": "https://cine-mall.com/ticket/avengersdoomsdayvip",
+   "film": null
+  },
+  {
+   "cinema": "cinemall-dbayeh",
+   "raw_title": "Mar Charbel Movie",
+   "starts_at": "2026-12-27T22:00:00+02:00",
+   "raw_format": "Cinema 3",
+   "format": "STANDARD",
+   "language": null,
+   "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
+   "sold_out": false,
+   "seats_left": 91,
+   "runtime": 130,
+   "age_rating": "PG",
+   "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
+   "source_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "film": null
   },
   {
@@ -1661,7 +1709,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 101,
+   "seats_left": 99,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -1730,6 +1778,22 @@
    "age_rating": "Action,Drama",
    "poster_url": "https://cine-mall.com/images/movies/dune-part-three-0381.jpg",
    "source_url": "https://cine-mall.com/ticket/dune-part-three",
+   "film": null
+  },
+  {
+   "cinema": "cinemall-dbayeh",
+   "raw_title": "Mar Charbel Movie",
+   "starts_at": "2026-12-28T22:00:00+02:00",
+   "raw_format": "Cinema 3",
+   "format": "STANDARD",
+   "language": null,
+   "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
+   "sold_out": false,
+   "seats_left": 91,
+   "runtime": 130,
+   "age_rating": "PG",
+   "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
+   "source_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "film": null
   },
   {
@@ -2061,7 +2125,7 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "sold_out": false,
-   "seats_left": 102,
+   "seats_left": 104,
    "runtime": 130,
    "age_rating": "PG",
    "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
@@ -2125,11 +2189,27 @@
    "language": null,
    "booking_url": "https://cine-mall.com/ticket/avengersdoomsdayvip",
    "sold_out": false,
-   "seats_left": 19,
+   "seats_left": 17,
    "runtime": 151,
    "age_rating": "PG13",
    "poster_url": "https://cine-mall.com/images/movies/avengersdoomsdayvip-6586.jpg",
    "source_url": "https://cine-mall.com/ticket/avengersdoomsdayvip",
+   "film": null
+  },
+  {
+   "cinema": "cinemall-dbayeh",
+   "raw_title": "Mar Charbel Movie",
+   "starts_at": "2026-12-29T22:00:00+02:00",
+   "raw_format": "Cinema 3",
+   "format": "STANDARD",
+   "language": null,
+   "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
+   "sold_out": false,
+   "seats_left": 91,
+   "runtime": 130,
+   "age_rating": "PG",
+   "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
+   "source_url": "https://cine-mall.com/ticket/marcharbelmovie",
    "film": null
   },
   {
@@ -2534,6 +2614,22 @@
   },
   {
    "cinema": "cinemall-dbayeh",
+   "raw_title": "Mar Charbel Movie",
+   "starts_at": "2026-12-30T22:00:00+02:00",
+   "raw_format": "Cinema 3",
+   "format": "STANDARD",
+   "language": null,
+   "booking_url": "https://cine-mall.com/ticket/marcharbelmovie",
+   "sold_out": false,
+   "seats_left": 91,
+   "runtime": 130,
+   "age_rating": "PG",
+   "poster_url": "https://cine-mall.com/images/movies/marcharbelmovie-3005.jpg",
+   "source_url": "https://cine-mall.com/ticket/marcharbelmovie",
+   "film": null
+  },
+  {
+   "cinema": "cinemall-dbayeh",
    "raw_title": "manzel el sayed ibrahim al mohtaram",
    "starts_at": "2026-12-30T22:00:00+02:00",
    "raw_format": "Cinema 6",
@@ -2584,6 +2680,32 @@
  "coming_soon": [
   {
    "chain": "cinemall",
+   "raw_title": "Chickenhare and the Secret of the Groundhog",
+   "release_date": "2026-12-31",
+   "poster_url": "https://cine-mall.com/images/movies/chickenhare-4177.jpg",
+   "source_url": "https://cine-mall.com/ticket/chickenhare",
+   "runtime": null,
+   "genres": [
+    "Action · 1h 28min"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemall",
+   "raw_title": "ice age 6 boiling point",
+   "release_date": "2027-01-12",
+   "poster_url": "https://cine-mall.com/images/movies/ice-age-6-boiling-0646.jpg",
+   "source_url": "https://cine-mall.com/ticket/ice-age-6-boiling",
+   "runtime": null,
+   "genres": [
+    "Animal"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemall",
    "raw_title": "Children of blood and bones",
    "release_date": "2027-01-14",
    "poster_url": "https://cine-mall.com/images/movies/children-of-blood-and-bones-4195.jpeg",
@@ -2604,6 +2726,45 @@
    "runtime": null,
    "genres": [
     "Action"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemall",
+   "raw_title": "RIVER",
+   "release_date": "2027-01-18",
+   "poster_url": "https://cine-mall.com/images/movies/river-9021.jpg",
+   "source_url": "https://cine-mall.com/ticket/river",
+   "runtime": null,
+   "genres": [
+    "survival · 1h 32min"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemall",
+   "raw_title": "narnia the magical world",
+   "release_date": "2027-02-11",
+   "poster_url": "https://cine-mall.com/images/movies/narnia-the-magical-world-5154.jpg",
+   "source_url": "https://cine-mall.com/ticket/narnia-the-magical-world",
+   "runtime": null,
+   "genres": [
+    "Adventure Epic · 2h 00min · PG"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemall",
+   "raw_title": "the nightgale",
+   "release_date": "2027-03-18",
+   "poster_url": "https://cine-mall.com/images/movies/the-nightgale-1459.jpg",
+   "source_url": "https://cine-mall.com/ticket/the-nightgale",
+   "runtime": null,
+   "genres": [
+    "Drama"
    ],
    "synopsis": null,
    "film": null
