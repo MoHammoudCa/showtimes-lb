@@ -391,6 +391,16 @@
    "EN"
   ]
  },
+ "jamais-mon-psy": {
+  "title": "Jamais Mon Psy",
+  "titles": [
+   "jamais mon psy"
+  ],
+  "first_seen": "2026-12-24",
+  "runtime": 90,
+  "cinema_poster": "https://cine-mall.com/images/movies/jamais-mon-psy-2580.jpg",
+  "age_rating": "PG13"
+ },
  "jamais-sans-mon-psy": {
   "title": "Jamais Sans Mon Psy",
   "titles": [
@@ -404,7 +414,9 @@
   ],
   "announced_by": {
    "grand": null
-  }
+  },
+  "runtime": 91,
+  "age_rating": "PG13"
  },
  "jumanji-new-world": {
   "title": "Jumanji New World",
@@ -424,7 +436,9 @@
   "title": "Jumanji: Open World",
   "titles": [
    "JUMANJI: OPEN WORLD",
-   "Jumanji: Open World"
+   "Jumanji: Open World",
+   "jumanji open world",
+   "Jumanji: Open World (GC)"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://leb.grandcinemasme.com/Media/aea2525f-8dfa-4392-a42d-0ca900567afe.jpg",
@@ -937,7 +951,8 @@
   "titles": [
    "THE ANGRY BIRDS MOVIE 3",
    "Angry Birds 3",
-   "The Angry Birds Movie 3"
+   "The Angry Birds Movie 3",
+   "the angry birds movie 3"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://cine-mall.com/images/movies/1713072217180190952026-03-28-03-27-23.jpg",
@@ -1106,6 +1121,20 @@
   "languages": [
    "EN"
   ]
+ },
+ "the-thomas-crown-affair": {
+  "title": "The Thomas Crown Affair",
+  "titles": [
+   "The Thomas Crown Affair"
+  ],
+  "first_seen": "2026-12-24",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1798063563724-354x500.jpg",
+  "cinema_genres": [
+   "Crime"
+  ],
+  "announced_by": {
+   "cinemacity": "2027-03-04"
+  }
  },
  "violent-night-2": {
   "title": "Violent Night 2",

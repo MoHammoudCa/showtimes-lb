@@ -1,73 +1,9 @@
 {
  "chain": "metropolis",
- "scraped_at": "2026-12-23T20:58:10.787625+02:00",
+ "scraped_at": "2026-12-24T11:20:48.615925+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
-  {
-   "cinema": "metropolis-mar-mikhael",
-   "raw_title": "Souraya mon amour",
-   "starts_at": "2026-12-23T18:00:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "FR",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 81,
-   "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1791973838imageComingsoonOfficialPoster.jpg",
-   "source_url": "https://metropoliscinema.net/film/1149/Souraya+mon+amour",
-   "film": null
-  },
-  {
-   "cinema": "metropolis-mar-mikhael",
-   "raw_title": "MASERATI: THE BROTHERS",
-   "starts_at": "2026-12-23T18:15:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 97,
-   "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1796144256imageimage001.jpg",
-   "source_url": "https://metropoliscinema.net/film/1174/MASERATI%3A+THE+BROTHERS",
-   "film": null
-  },
-  {
-   "cinema": "metropolis-mar-mikhael",
-   "raw_title": "You Can See Everything",
-   "starts_at": "2026-12-23T19:45:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 174,
-   "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
-   "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
-   "film": null
-  },
-  {
-   "cinema": "metropolis-mar-mikhael",
-   "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-23T20:15:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 150,
-   "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
-   "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
-   "film": null
-  },
   {
    "cinema": "metropolis-mar-mikhael",
    "raw_title": "You Can See Everything",
@@ -80,7 +16,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -96,7 +32,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -112,7 +48,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -128,7 +64,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -160,7 +96,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -176,7 +112,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -208,7 +144,7 @@
    "seats_left": null,
    "runtime": 97,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1796144256imageimage001.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1174/MASERATI%3A+THE+BROTHERS",
    "film": null
   },
@@ -224,7 +160,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -240,7 +176,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -272,7 +208,7 @@
    "seats_left": null,
    "runtime": 97,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1796144256imageimage001.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1174/MASERATI%3A+THE+BROTHERS",
    "film": null
   },
@@ -288,7 +224,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -304,7 +240,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -336,7 +272,7 @@
    "seats_left": null,
    "runtime": 97,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1796144256imageimage001.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1174/MASERATI%3A+THE+BROTHERS",
    "film": null
   },
@@ -352,7 +288,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -368,7 +304,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -384,7 +320,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -400,7 +336,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -416,7 +352,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -432,7 +368,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -464,7 +400,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -480,7 +416,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -512,7 +448,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -528,7 +464,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -560,7 +496,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -576,7 +512,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -608,7 +544,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -624,7 +560,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
+   "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },

@@ -1,153 +1,9 @@
 {
  "chain": "cinemacity",
- "scraped_at": "2026-12-23T20:57:48.449516+02:00",
+ "scraped_at": "2026-12-24T11:20:24.525500+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
-  {
-   "cinema": "cinemacity-beirut-souks",
-   "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-23T21:00:00+02:00",
-   "raw_format": "REGULAR",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://www.cinemacitybeirut.com/en/seats/4520/161/3",
-   "sold_out": false,
-   "seats_left": 273,
-   "runtime": 151,
-   "age_rating": "PG13",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1797895760128-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "film": null
-  },
-  {
-   "cinema": "cinemacity-beirut-souks",
-   "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-23T21:15:00+02:00",
-   "raw_format": "VIP 1",
-   "format": "VIP",
-   "language": "EN",
-   "booking_url": "https://www.cinemacitybeirut.com/en/seats/4470/85/14",
-   "sold_out": false,
-   "seats_left": 19,
-   "runtime": 165,
-   "age_rating": "TBA",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795261489969-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "film": null
-  },
-  {
-   "cinema": "cinemacity-beirut-souks",
-   "raw_title": "The Hunger Games: Sunrise on the Reaping",
-   "starts_at": "2026-12-23T21:15:00+02:00",
-   "raw_format": "REGULAR",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://www.cinemacitybeirut.com/en/seats/4491/109/13",
-   "sold_out": false,
-   "seats_left": 72,
-   "runtime": 158,
-   "age_rating": "PG13",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1794791286743-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "film": null
-  },
-  {
-   "cinema": "cinemacity-beirut-souks",
-   "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-23T21:30:00+02:00",
-   "raw_format": "REGULAR",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://www.cinemacitybeirut.com/en/seats/4518/161/2",
-   "sold_out": false,
-   "seats_left": 325,
-   "runtime": 151,
-   "age_rating": "PG13",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1797895760128-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "film": null
-  },
-  {
-   "cinema": "cinemacity-beirut-souks",
-   "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-23T21:30:00+02:00",
-   "raw_format": "REGULAR",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://www.cinemacitybeirut.com/en/seats/4482/44/10",
-   "sold_out": false,
-   "seats_left": 100,
-   "runtime": 150,
-   "age_rating": "PG13",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797027640910-ae_english_dune3_vert_standoff_2764x4096_intl__copy.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "film": null
-  },
-  {
-   "cinema": "cinemacity-beirut-souks",
-   "raw_title": "FOCKER IN LAW",
-   "starts_at": "2026-12-23T21:30:00+02:00",
-   "raw_format": "REGULAR",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://www.cinemacitybeirut.com/en/seats/4516/106/6",
-   "sold_out": false,
-   "seats_left": 140,
-   "runtime": 105,
-   "age_rating": "PG13",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1794693951168-500x707.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "film": null
-  },
-  {
-   "cinema": "cinemacity-beirut-souks",
-   "raw_title": "JUMANJI: OPEN WORLD",
-   "starts_at": "2026-12-23T21:30:00+02:00",
-   "raw_format": "REGULAR",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://www.cinemacitybeirut.com/en/seats/4502/70/7",
-   "sold_out": false,
-   "seats_left": 128,
-   "runtime": 120,
-   "age_rating": "PG13",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792619969113-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "film": null
-  },
-  {
-   "cinema": "cinemacity-beirut-souks",
-   "raw_title": "HADOOTA",
-   "starts_at": "2026-12-23T21:45:00+02:00",
-   "raw_format": "REGULAR",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://www.cinemacitybeirut.com/en/seats/4478/57/12",
-   "sold_out": false,
-   "seats_left": 96,
-   "runtime": 120,
-   "age_rating": "PG13",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1794089080495-9x16.png",
-   "source_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "film": null
-  },
-  {
-   "cinema": "cinemacity-beirut-souks",
-   "raw_title": "Manzel El Sayed Ibrahim Al Mohtaram منزل السيد ابراهيم المحترم",
-   "starts_at": "2026-12-23T21:45:00+02:00",
-   "raw_format": "REGULAR",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://www.cinemacitybeirut.com/en/seats/4488/76/8",
-   "sold_out": false,
-   "seats_left": 123,
-   "runtime": 123,
-   "age_rating": "PG16",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1793312881370-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/en/schedules-cinemacity",
-   "film": null
-  },
   {
    "cinema": "cinemacity-beirut-souks",
    "raw_title": "Avengers: Doomsday (Infinity Vision)",
@@ -205,7 +61,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4527/142/4",
    "sold_out": false,
-   "seats_left": 253,
+   "seats_left": 251,
    "runtime": 80,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796341522403-amousehuntforchrismas1080x1080.jpg",
@@ -253,7 +109,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4537/44/5",
    "sold_out": false,
-   "seats_left": 233,
+   "seats_left": 231,
    "runtime": 150,
    "age_rating": "PG13",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797027640910-ae_english_dune3_vert_standoff_2764x4096_intl__copy.jpg",
@@ -413,7 +269,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4544/57/10",
    "sold_out": false,
-   "seats_left": 102,
+   "seats_left": 100,
    "runtime": 120,
    "age_rating": "PG13",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1794089080495-9x16.png",
@@ -461,7 +317,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4562/85/14",
    "sold_out": false,
-   "seats_left": 28,
+   "seats_left": 25,
    "runtime": 165,
    "age_rating": "TBA",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1795261489969-500x706.jpg",
@@ -877,7 +733,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4565/70/8",
    "sold_out": false,
-   "seats_left": 130,
+   "seats_left": 127,
    "runtime": 120,
    "age_rating": "PG13",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792619969113-500x706.jpg",
@@ -1181,7 +1037,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4582/76/9",
    "sold_out": false,
-   "seats_left": 117,
+   "seats_left": 111,
    "runtime": 123,
    "age_rating": "PG16",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1793312881370-500x706.jpg",
@@ -3176,13 +3032,13 @@
  "coming_soon": [
   {
    "chain": "cinemacity",
-   "raw_title": "LISTE DE MARIAGE 2",
-   "release_date": "2026-12-24",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796391119057-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/102/1",
+   "raw_title": "Chickenhare and the Secret of the Groundhog",
+   "release_date": "2026-12-31",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796392647005-500x706.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/104/1",
    "runtime": null,
    "genres": [
-    "Comedy"
+    "Animation"
    ],
    "synopsis": null,
    "film": null
@@ -3202,13 +3058,13 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "Chickenhare and the Secret of the Groundhog",
-   "release_date": "2026-12-31",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796392647005-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/104/1",
+   "raw_title": "Artificial",
+   "release_date": "2027-01-07",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797551023504-artificial_667x1000_px__copy.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/114/1",
    "runtime": null,
    "genres": [
-    "Animation"
+    "Biography"
    ],
    "synopsis": null,
    "film": null
@@ -3228,19 +3084,6 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "NOVEMBER 1963",
-   "release_date": "2027-01-07",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796390773922-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/101/1",
-   "runtime": null,
-   "genres": [
-    "Crime"
-   ],
-   "synopsis": null,
-   "film": null
-  },
-  {
-   "chain": "cinemacity",
    "raw_title": "FROSTBITE",
    "release_date": "2027-01-07",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796506411818-500x706.jpg",
@@ -3254,13 +3097,13 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "Artificial",
+   "raw_title": "NOVEMBER 1963",
    "release_date": "2027-01-07",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797551023504-artificial_667x1000_px__copy.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/114/1",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796390773922-500x706.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/101/1",
    "runtime": null,
    "genres": [
-    "Biography"
+    "Crime"
    ],
    "synopsis": null,
    "film": null
@@ -3274,6 +3117,19 @@
    "runtime": null,
    "genres": [
     "Action"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemacity",
+   "raw_title": "RIVER",
+   "release_date": "2027-01-21",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796859250030-river_jan_21.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/59/1",
+   "runtime": null,
+   "genres": [
+    "Horror"
    ],
    "synopsis": null,
    "film": null
@@ -3304,19 +3160,6 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "RIVER",
-   "release_date": "2027-01-21",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796859250030-river_jan_21.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/59/1",
-   "runtime": null,
-   "genres": [
-    "Horror"
-   ],
-   "synopsis": null,
-   "film": null
-  },
-  {
-   "chain": "cinemacity",
    "raw_title": "REMAIN (WB)",
    "release_date": "2027-02-04",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792875667660-500x706.jpg",
@@ -3337,6 +3180,19 @@
    "runtime": null,
    "genres": [
     "Adventure"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemacity",
+   "raw_title": "The Thomas Crown Affair",
+   "release_date": "2027-03-04",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1798063563724-354x500.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/116/1",
+   "runtime": null,
+   "genres": [
+    "Crime"
    ],
    "synopsis": null,
    "film": null
