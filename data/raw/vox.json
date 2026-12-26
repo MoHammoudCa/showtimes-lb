@@ -1,301 +1,13 @@
 {
  "chain": "vox",
- "scraped_at": "2026-12-26T18:49:35.068822+02:00",
+ "scraped_at": "2026-12-26T22:45:12.139141+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
   {
    "cinema": "vox-city-centre-beirut",
-   "raw_title": "Manzel El Sayed Ibrahim Al Mohtaram",
-   "starts_at": "2026-12-26T18:40:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "AR",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 125,
-   "age_rating": "16+",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/manzel-el-sayed-ibrahim-al-mohtaram-arabic",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-26T18:45:00+02:00",
-   "raw_format": "GOLD",
-   "format": "VIP",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 125,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "A Mouse Hunt For Christmas",
-   "starts_at": "2026-12-26T19:00:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-413024",
-   "sold_out": false,
-   "seats_left": 33,
-   "runtime": 80,
-   "age_rating": "PG",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/a-mouse-hunt-for-christmas",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-26T19:30:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412737",
-   "sold_out": false,
-   "seats_left": 102,
-   "runtime": 150,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "King",
-   "starts_at": "2026-12-26T19:40:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "HI",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412895",
-   "sold_out": false,
-   "seats_left": 24,
-   "runtime": 210,
-   "age_rating": "PG16",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/king-hindi",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-26T20:00:00+02:00",
-   "raw_format": "4DX",
-   "format": "4DX",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": true,
-   "seats_left": null,
-   "runtime": 150,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-26T20:15:00+02:00",
-   "raw_format": "GOLD",
-   "format": "VIP",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412987",
-   "sold_out": false,
-   "seats_left": 8,
-   "runtime": 150,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Hadoota",
-   "starts_at": "2026-12-26T20:15:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "AR",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-413021",
-   "sold_out": false,
-   "seats_left": 13,
-   "runtime": 120,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/hadoota-arabic",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-26T20:25:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412699",
-   "sold_out": false,
-   "seats_left": 101,
-   "runtime": 150,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-26T20:30:00+02:00",
-   "raw_format": "GOLD",
-   "format": "VIP",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412938",
-   "sold_out": false,
-   "seats_left": 5,
-   "runtime": 150,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-26T20:40:00+02:00",
-   "raw_format": "IMAX",
-   "format": "IMAX",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412653",
-   "sold_out": false,
-   "seats_left": 345,
-   "runtime": 150,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Hadoota",
-   "starts_at": "2026-12-26T20:50:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "AR",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412818",
-   "sold_out": false,
-   "seats_left": 66,
-   "runtime": 120,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/hadoota-arabic",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-26T21:00:00+02:00",
-   "raw_format": "GOLD",
-   "format": "VIP",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412917",
-   "sold_out": false,
-   "seats_left": 1,
-   "runtime": 150,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-26T21:00:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412677",
-   "sold_out": false,
-   "seats_left": 157,
-   "runtime": 150,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Double Oh Sabe3",
-   "starts_at": "2026-12-26T21:15:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "AR",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-413023",
-   "sold_out": false,
-   "seats_left": 65,
-   "runtime": 105,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/double-oh-sabe3-arabic",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-26T21:15:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412762",
-   "sold_out": false,
-   "seats_left": 113,
-   "runtime": 125,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-26T21:30:00+02:00",
-   "raw_format": "GOLD",
-   "format": "VIP",
-   "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412962",
-   "sold_out": false,
-   "seats_left": 4,
-   "runtime": 125,
-   "age_rating": "PG13",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Manzel El Sayed Ibrahim Al Mohtaram",
-   "starts_at": "2026-12-26T21:30:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "AR",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412868",
-   "sold_out": false,
-   "seats_left": 5,
-   "runtime": 125,
-   "age_rating": "16+",
-   "poster_url": null,
-   "source_url": "https://lbn.voxcinemas.com/movies/manzel-el-sayed-ibrahim-al-mohtaram-arabic",
-   "film": null
-  },
-  {
-   "cinema": "vox-city-centre-beirut",
-   "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-27T11:00:00+02:00",
+   "starts_at": "2026-12-26T11:00:00+02:00",
    "raw_format": "4DX",
    "format": "4DX",
    "language": "EN",
@@ -303,7 +15,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -311,7 +23,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "The Angry Birds Movie 3",
-   "starts_at": "2026-12-27T11:00:00+02:00",
+   "starts_at": "2026-12-26T11:00:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -327,7 +39,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-27T11:10:00+02:00",
+   "starts_at": "2026-12-26T11:10:00+02:00",
    "raw_format": "IMAX",
    "format": "IMAX",
    "language": "EN",
@@ -335,7 +47,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -343,7 +55,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "A Mouse Hunt For Christmas",
-   "starts_at": "2026-12-27T11:15:00+02:00",
+   "starts_at": "2026-12-26T11:15:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -359,7 +71,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-27T11:30:00+02:00",
+   "starts_at": "2026-12-26T11:30:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -367,7 +79,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -375,7 +87,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "The Angry Birds Movie 3",
-   "starts_at": "2026-12-27T11:30:00+02:00",
+   "starts_at": "2026-12-26T11:30:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -391,7 +103,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T12:40:00+02:00",
+   "starts_at": "2026-12-26T12:40:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -399,7 +111,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -407,7 +119,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-27T12:45:00+02:00",
+   "starts_at": "2026-12-26T12:45:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -415,7 +127,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -423,7 +135,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "The Angry Birds Movie 3",
-   "starts_at": "2026-12-27T13:00:00+02:00",
+   "starts_at": "2026-12-26T13:00:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -439,7 +151,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T13:10:00+02:00",
+   "starts_at": "2026-12-26T13:10:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -447,7 +159,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -455,7 +167,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Manzel El Sayed Ibrahim Al Mohtaram",
-   "starts_at": "2026-12-27T13:10:00+02:00",
+   "starts_at": "2026-12-26T13:10:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -471,7 +183,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "King",
-   "starts_at": "2026-12-27T13:15:00+02:00",
+   "starts_at": "2026-12-26T13:15:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "HI",
@@ -487,7 +199,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "A Mouse Hunt For Christmas",
-   "starts_at": "2026-12-27T13:25:00+02:00",
+   "starts_at": "2026-12-26T13:25:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -503,7 +215,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T13:30:00+02:00",
+   "starts_at": "2026-12-26T13:30:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -511,7 +223,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -519,7 +231,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-27T13:45:00+02:00",
+   "starts_at": "2026-12-26T13:45:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -527,7 +239,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -535,7 +247,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "The Angry Birds Movie 3",
-   "starts_at": "2026-12-27T13:50:00+02:00",
+   "starts_at": "2026-12-26T13:50:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -551,7 +263,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T14:00:00+02:00",
+   "starts_at": "2026-12-26T14:00:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -559,7 +271,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -567,15 +279,15 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-27T14:05:00+02:00",
+   "starts_at": "2026-12-26T14:05:00+02:00",
    "raw_format": "4DX",
    "format": "4DX",
    "language": "EN",
-   "booking_url": "https://lbn.voxcinemas.com/booking/0008-413005",
+   "booking_url": null,
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -583,7 +295,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T14:10:00+02:00",
+   "starts_at": "2026-12-26T14:10:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -591,7 +303,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -599,7 +311,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-27T14:20:00+02:00",
+   "starts_at": "2026-12-26T14:20:00+02:00",
    "raw_format": "IMAX",
    "format": "IMAX",
    "language": "EN",
@@ -607,7 +319,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -615,7 +327,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-27T14:40:00+02:00",
+   "starts_at": "2026-12-26T14:40:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -623,7 +335,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -631,7 +343,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Hadoota",
-   "starts_at": "2026-12-27T15:25:00+02:00",
+   "starts_at": "2026-12-26T15:25:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -647,7 +359,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-27T15:40:00+02:00",
+   "starts_at": "2026-12-26T15:40:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -655,7 +367,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -663,7 +375,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-27T15:45:00+02:00",
+   "starts_at": "2026-12-26T15:45:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -671,7 +383,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -679,7 +391,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Manzel El Sayed Ibrahim Al Mohtaram",
-   "starts_at": "2026-12-27T15:55:00+02:00",
+   "starts_at": "2026-12-26T15:55:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -695,7 +407,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Mar Charbel Movie",
-   "starts_at": "2026-12-27T16:00:00+02:00",
+   "starts_at": "2026-12-26T16:00:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -703,7 +415,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 130,
-   "age_rating": "G",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/mar-charbel-movie-arabic",
    "film": null
@@ -711,7 +423,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "The Angry Birds Movie 3",
-   "starts_at": "2026-12-27T16:10:00+02:00",
+   "starts_at": "2026-12-26T16:10:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -727,7 +439,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T16:20:00+02:00",
+   "starts_at": "2026-12-26T16:20:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -735,7 +447,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -743,7 +455,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-27T16:50:00+02:00",
+   "starts_at": "2026-12-26T16:50:00+02:00",
    "raw_format": "4DX",
    "format": "4DX",
    "language": "EN",
@@ -751,7 +463,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -759,7 +471,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T17:00:00+02:00",
+   "starts_at": "2026-12-26T17:00:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -767,7 +479,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -775,7 +487,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Manzel El Sayed Ibrahim Al Mohtaram",
-   "starts_at": "2026-12-27T17:15:00+02:00",
+   "starts_at": "2026-12-26T17:15:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "AR",
@@ -791,7 +503,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T17:20:00+02:00",
+   "starts_at": "2026-12-26T17:20:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -799,7 +511,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -807,7 +519,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "The Angry Birds Movie 3",
-   "starts_at": "2026-12-27T17:20:00+02:00",
+   "starts_at": "2026-12-26T17:20:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -823,7 +535,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T17:30:00+02:00",
+   "starts_at": "2026-12-26T17:30:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -831,7 +543,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -839,7 +551,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-27T17:30:00+02:00",
+   "starts_at": "2026-12-26T17:30:00+02:00",
    "raw_format": "IMAX",
    "format": "IMAX",
    "language": "EN",
@@ -847,7 +559,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -855,7 +567,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-27T17:50:00+02:00",
+   "starts_at": "2026-12-26T17:50:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -863,7 +575,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -871,7 +583,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "A Mouse Hunt For Christmas",
-   "starts_at": "2026-12-27T18:05:00+02:00",
+   "starts_at": "2026-12-26T18:05:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -887,7 +599,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-27T18:30:00+02:00",
+   "starts_at": "2026-12-26T18:30:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -895,7 +607,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -903,7 +615,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "The Angry Birds Movie 3",
-   "starts_at": "2026-12-27T18:30:00+02:00",
+   "starts_at": "2026-12-26T18:30:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -919,7 +631,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Manzel El Sayed Ibrahim Al Mohtaram",
-   "starts_at": "2026-12-27T18:40:00+02:00",
+   "starts_at": "2026-12-26T18:40:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -935,7 +647,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-27T18:45:00+02:00",
+   "starts_at": "2026-12-26T18:45:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -943,7 +655,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -951,7 +663,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "A Mouse Hunt For Christmas",
-   "starts_at": "2026-12-27T19:00:00+02:00",
+   "starts_at": "2026-12-26T19:00:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -967,7 +679,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T19:30:00+02:00",
+   "starts_at": "2026-12-26T19:30:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -975,7 +687,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -983,7 +695,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "King",
-   "starts_at": "2026-12-27T19:40:00+02:00",
+   "starts_at": "2026-12-26T19:40:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "HI",
@@ -999,15 +711,15 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-27T20:00:00+02:00",
+   "starts_at": "2026-12-26T20:00:00+02:00",
    "raw_format": "4DX",
    "format": "4DX",
    "language": "EN",
-   "booking_url": null,
-   "sold_out": true,
+   "booking_url": "https://lbn.voxcinemas.com/booking/0008-412722",
+   "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -1015,7 +727,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-27T20:15:00+02:00",
+   "starts_at": "2026-12-26T20:15:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -1023,7 +735,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -1031,7 +743,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Manzel El Sayed Ibrahim Al Mohtaram",
-   "starts_at": "2026-12-27T20:15:00+02:00",
+   "starts_at": "2026-12-26T20:15:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -1047,7 +759,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T20:30:00+02:00",
+   "starts_at": "2026-12-26T20:30:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -1055,7 +767,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1063,7 +775,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T20:30:00+02:00",
+   "starts_at": "2026-12-26T20:30:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -1071,7 +783,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1079,7 +791,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Dune: Part Three",
-   "starts_at": "2026-12-27T20:40:00+02:00",
+   "starts_at": "2026-12-26T20:40:00+02:00",
    "raw_format": "IMAX",
    "format": "IMAX",
    "language": "EN",
@@ -1087,7 +799,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -1095,7 +807,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Hadoota",
-   "starts_at": "2026-12-27T20:50:00+02:00",
+   "starts_at": "2026-12-26T20:50:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -1111,7 +823,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday",
-   "starts_at": "2026-12-27T21:00:00+02:00",
+   "starts_at": "2026-12-26T21:00:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -1119,7 +831,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1127,7 +839,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Avengers: Doomsday (Infinity Vision)",
-   "starts_at": "2026-12-27T21:00:00+02:00",
+   "starts_at": "2026-12-26T21:00:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -1135,7 +847,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -1143,7 +855,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Double Oh Sabe3",
-   "starts_at": "2026-12-27T21:15:00+02:00",
+   "starts_at": "2026-12-26T21:15:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -1159,7 +871,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-27T21:15:00+02:00",
+   "starts_at": "2026-12-26T21:15:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "EN",
@@ -1167,7 +879,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -1175,7 +887,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Jumanji: Open World",
-   "starts_at": "2026-12-27T21:30:00+02:00",
+   "starts_at": "2026-12-26T21:30:00+02:00",
    "raw_format": "GOLD",
    "format": "VIP",
    "language": "EN",
@@ -1183,7 +895,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -1191,7 +903,7 @@
   {
    "cinema": "vox-city-centre-beirut",
    "raw_title": "Manzel El Sayed Ibrahim Al Mohtaram",
-   "starts_at": "2026-12-27T21:30:00+02:00",
+   "starts_at": "2026-12-26T21:30:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "AR",
@@ -1263,7 +975,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1295,7 +1007,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -1327,7 +1039,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -1359,7 +1071,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1375,7 +1087,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -1391,7 +1103,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1407,7 +1119,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -1423,7 +1135,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -1487,7 +1199,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -1503,7 +1215,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -1535,7 +1247,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1551,7 +1263,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1567,7 +1279,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -1615,7 +1327,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1663,7 +1375,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1679,7 +1391,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -1695,7 +1407,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -1743,7 +1455,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -1759,7 +1471,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -1775,7 +1487,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 130,
-   "age_rating": "G",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/mar-charbel-movie-arabic",
    "film": null
@@ -1807,7 +1519,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1839,7 +1551,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -1855,7 +1567,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -1871,7 +1583,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1887,7 +1599,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1903,7 +1615,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -1935,7 +1647,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -1951,7 +1663,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -1967,7 +1679,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -1983,7 +1695,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2047,7 +1759,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2079,7 +1791,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2127,7 +1839,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -2159,7 +1871,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2175,7 +1887,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2191,7 +1903,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -2207,7 +1919,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -2255,7 +1967,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2287,7 +1999,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2303,7 +2015,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -2367,7 +2079,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2383,7 +2095,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -2399,7 +2111,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -2431,7 +2143,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2447,7 +2159,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 130,
-   "age_rating": "G",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/mar-charbel-movie-arabic",
    "film": null
@@ -2479,7 +2191,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2511,7 +2223,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -2527,7 +2239,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -2543,7 +2255,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2559,7 +2271,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2575,7 +2287,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -2607,7 +2319,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2623,7 +2335,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -2639,7 +2351,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2655,7 +2367,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2735,7 +2447,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2767,7 +2479,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2815,7 +2527,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -2847,7 +2559,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2863,7 +2575,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2879,7 +2591,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -2895,7 +2607,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -2911,7 +2623,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -2959,7 +2671,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -2991,7 +2703,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -3023,7 +2735,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -3039,7 +2751,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -3055,7 +2767,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -3103,7 +2815,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -3151,7 +2863,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -3167,7 +2879,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -3183,7 +2895,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -3199,7 +2911,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -3247,7 +2959,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -3263,7 +2975,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 130,
-   "age_rating": "G",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/mar-charbel-movie-arabic",
    "film": null
@@ -3295,7 +3007,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -3327,7 +3039,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -3343,7 +3055,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -3359,7 +3071,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -3375,7 +3087,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -3391,7 +3103,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/dune-part-three",
    "film": null
@@ -3423,7 +3135,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday",
    "film": null
@@ -3439,7 +3151,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 150,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/avengers-doomsday-infinity-vision",
    "film": null
@@ -3455,7 +3167,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
@@ -3471,7 +3183,7 @@
    "sold_out": false,
    "seats_left": null,
    "runtime": 125,
-   "age_rating": "PG13",
+   "age_rating": null,
    "poster_url": null,
    "source_url": "https://lbn.voxcinemas.com/movies/jumanji-open-world",
    "film": null
