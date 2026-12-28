@@ -166,7 +166,12 @@
    "grand": null,
    "vox": "2026-12-31",
    "cinemall": "2026-12-31"
-  }
+  },
+  "runtime": 90,
+  "age_rating": "PG",
+  "languages": [
+   "EN"
+  ]
  },
  "children-of-blood-and-bones": {
   "title": "Children of Blood and Bones",
@@ -758,7 +763,8 @@
    "Crime"
   ],
   "announced_by": {
-   "cinemacity": "2027-01-07"
+   "cinemacity": "2027-01-07",
+   "grand": null
   }
  },
  "opera-samson-et-dalila": {
@@ -791,7 +797,8 @@
  "pendulum": {
   "title": "Pendulum",
   "titles": [
-   "PENDULUM"
+   "PENDULUM",
+   "Pendulum"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/gallery/1796391581251-pendulum_mainposter_667x1000_px.jpg",
@@ -799,8 +806,14 @@
    "Horror"
   ],
   "announced_by": {
-   "cinemacity": "2026-12-31"
-  }
+   "cinemacity": "2026-12-31",
+   "vox": "2026-12-31"
+  },
+  "runtime": 110,
+  "age_rating": "TBA",
+  "languages": [
+   "EN"
+  ]
  },
  "remain-wb": {
   "title": "Remain (WB)",
