@@ -28,7 +28,7 @@
   <li class="poster" data-title="{{ (f.title ~ ' ' ~ (f.titles or [])|join(' '))|lower }}" data-genres="{{ f.genres_list|join('|') }}"
       data-count="{{ f.count }}" data-next="{{ (f.next_show.starts_at.timestamp()*1000)|int if f.next_show else 9e15 }}" data-az="{{ f.title|lower }}">
     <a href="{{ root }}movies/{{ f.slug }}/">
-      <span class="poster__img">{% if f.poster %}<img src="{{ f.poster }}" alt="" loading="lazy" width="300" height="450" onerror="this.remove()">{% else %}<span class="poster-fallback">{{ f.title[:1] }}</span>{% endif %}</span>
+      <span class="poster__img">{% if f.poster %}<img src="{{ f.poster }}" alt="" loading="lazy" width="300" height="450">{% else %}<span class="poster-fallback">{{ f.title[:1] }}</span>{% endif %}</span>
       <span class="poster__title">{{ f.title }}</span>
       <span class="poster__meta">{% if f.next_show %}Next at {{ f.next_show.starts_at.strftime('%H:%M') }}{% if f.next_show.starts_at.date() != today %} on {{ f.next_show.starts_at.strftime('%a') }}{% endif %}{% else %}{{ f.count }} screenings{% endif %}, {{ f.cinema_count }} cinema{{ 's' if f.cinema_count != 1 }}</span>
     </a>

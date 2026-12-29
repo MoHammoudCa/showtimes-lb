@@ -60,6 +60,11 @@ def display_title(raw: str) -> str:
     return t
 
 
+def web_url(url: str | None) -> str | None:
+    """Links come from other people's sites, so only real web links get through (no javascript: and the like)."""
+    return url if url and re.match(r"https?://", url, re.I) else None
+
+
 # ---------------------------------------------------------------- data shaping
 
 @dataclass
@@ -154,7 +159,7 @@ def collect(fetch_tmdb: bool = True, now: datetime | None = None) -> SiteData:
             if s.cinema not in active or s.starts_at < today_start:
                 continue
             slug = film_for(s)
-            booking = s.booking_url or active[s.cinema].booking_url
+            booking = web_url(s.booking_url) or active[s.cinema].booking_url
             show = Show(slug, s.cinema, s.starts_at, s.format, s.raw_format, s.language, booking, s.sold_out, s.seats_left)
             shows.append(show)
             horizon[chain] = max(horizon.get(chain, show.day), show.day)
@@ -262,7 +267,7 @@ class Site:
         self.env.filters["runtime"] = lambda m: f"{m // 60}h {m % 60:02d}m" if m and m >= 60 else (f"{m} min" if m else "")
         self.cinemas = {c.slug: c for c in config.cinemas()}
         # ?v=<hash> on our CSS/JS: a changed file gets a new URL, so no cache can hand out the old one
-        self.asset_v = {n: hashlib.sha1((STATIC_DIR / n).read_bytes()).hexdigest()[:10] for n in ("style.css", "classic.css", "app.js")}
+        self.asset_v = {n: hashlib.sha1((STATIC_DIR / n).read_bytes()).hexdigest()[:10] for n in ("style.css", "classic.css", "app.js", "early.js")}
         self.rank = {slug: i for i, slug in enumerate(self.cinemas)}   # cinemas.yaml order
         self.chains = config.chains()
         self.today = data.now.date()
@@ -271,7 +276,7 @@ class Site:
     def film(self, slug: str) -> dict:
         f = dict(self.d.films[slug])
         f["slug"] = slug
-        f["poster"] = f.get("poster_url") or f.get("cinema_poster")
+        f["poster"] = web_url(f.get("poster_url")) or web_url(f.get("cinema_poster"))
         f["genres_list"] = f.get("genres") or f.get("cinema_genres") or []
         f["rating"] = f.get("age_rating")
         langs = f.get("languages") or []

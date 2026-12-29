@@ -1,7 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-root="{{ root }}">
 <head>
 <meta charset="utf-8">
+{# only our own scripts may run: titles, links and posters on these pages come from other websites #}
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; object-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{% block title %}Showtimes.lb{% endblock %}</title>
 <meta name="description" content="{% block description %}Every movie showtime in Lebanon in one place: VOX, Grand Cinemas, Cinemacity and CineMall.{% endblock %}">
@@ -16,13 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" id="design-css" href="{{ root }}assets/style.css?v={{ asset_v['style.css'] }}"
       data-classic="{{ root }}assets/classic.css?v={{ asset_v['classic.css'] }}">
-<script>/* someone who picked the classic look gets it before the first paint */
-try { if (localStorage.getItem("design") === "classic") {
-  var l = document.getElementById("design-css"); l.dataset.new = l.href; l.href = l.dataset.classic;
-  document.documentElement.dataset.design = "classic";
-  document.querySelector('meta[name="theme-color"]').content = "#151729";
-} } catch (e) {}</script>
-<script>window.SITE_ROOT = "{{ root }}";</script>
+<script src="{{ root }}assets/early.js?v={{ asset_v['early.js'] }}"></script>
 <script src="{{ root }}assets/app.js?v={{ asset_v['app.js'] }}" defer></script>
 </head>
 <body data-page="{{ nav }}">

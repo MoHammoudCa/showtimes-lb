@@ -26,7 +26,7 @@
     {% for f in m.films %}
     <li class="poster" data-chains="{{ f.chain_names|join('|') }}">
       <a href="{{ root }}movies/{{ f.slug }}/">
-        <span class="poster__img">{% if f.poster %}<img src="{{ f.poster }}" alt="" loading="lazy" width="300" height="450" onerror="this.remove()">{% else %}<span class="poster-fallback">{{ f.title[:1] }}</span>{% endif %}
+        <span class="poster__img">{% if f.poster %}<img src="{{ f.poster }}" alt="" loading="lazy" width="300" height="450">{% else %}<span class="poster-fallback">{{ f.title[:1] }}</span>{% endif %}
           {% if f.release %}<span class="poster__date">{{ f.release|nice_date }}</span>{% endif %}</span>
         <span class="poster__title">{{ f.title }}</span>
         <span class="poster__meta">{{ f.chain_names|join(', ') }}</span>

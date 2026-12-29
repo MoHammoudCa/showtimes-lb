@@ -5,7 +5,7 @@
 <section class="film">
   {% if film.backdrop_url %}<div class="film__backdrop" style="background-image:url('{{ film.backdrop_url }}')" aria-hidden="true"></div>{% endif %}
   <div class="film__poster">
-    {% if film.poster %}<img src="{{ film.poster }}" alt="{{ film.title }} poster" width="300" height="450" onerror="this.remove()">{% else %}<span class="poster-fallback">{{ film.title[:1] }}</span>{% endif %}
+    {% if film.poster %}<img src="{{ film.poster }}" alt="{{ film.title }} poster" width="300" height="450">{% else %}<span class="poster-fallback">{{ film.title[:1] }}</span>{% endif %}
   </div>
   <div class="film__info">
     <h1>{{ film.title }}</h1>

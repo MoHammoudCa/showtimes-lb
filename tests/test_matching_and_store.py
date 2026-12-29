@@ -49,3 +49,11 @@ def test_cinema_display_order():
     assert order[:5] == ["vox-city-centre-beirut", "cinemacity-beirut-souks", "grand-abc-verdun",
                          "grand-abc-achrafieh", "grand-the-spot-saida"]
     assert {c.city for c in config.cinemas()[-2:]} == {"Dbayeh"}
+
+
+def test_only_web_links_reach_the_pages():
+    from showtimes.build import web_url
+    assert web_url("https://lbn.voxcinemas.com/book/1") == "https://lbn.voxcinemas.com/book/1"
+    assert web_url("javascript:alert(1)") is None
+    assert web_url("data:text/html,hi") is None
+    assert web_url(None) is None

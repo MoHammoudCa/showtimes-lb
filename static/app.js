@@ -287,7 +287,7 @@
   /* ---------- offline cache ---------- */
   function initServiceWorker() {
     if (!("serviceWorker" in navigator) || location.protocol === "file:") return;
-    navigator.serviceWorker.register((window.SITE_ROOT || "./") + "sw.js").catch(function () {});
+    navigator.serviceWorker.register((document.documentElement.dataset.root || "./") + "sw.js").catch(function () {});
   }
 
   document.addEventListener("DOMContentLoaded", function () {

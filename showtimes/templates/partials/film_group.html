@@ -2,7 +2,7 @@
 <article class="screening" data-film="{{ g.film.slug }}">
   {% if show_film %}
   <a class="screening__poster" href="{{ root }}movies/{{ g.film.slug }}/" tabindex="-1" aria-hidden="true">
-    {% if g.film.poster %}<img src="{{ g.film.poster }}" alt="" loading="lazy" width="92" height="138" onerror="this.remove()">{% else %}<span class="poster-fallback">{{ g.film.title[:1] }}</span>{% endif %}
+    {% if g.film.poster %}<img src="{{ g.film.poster }}" alt="" loading="lazy" width="92" height="138">{% else %}<span class="poster-fallback">{{ g.film.title[:1] }}</span>{% endif %}
   </a>
   {% endif %}
   <div class="screening__body">
