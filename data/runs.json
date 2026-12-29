@@ -2102,5 +2102,55 @@
   "note": "",
   "ran_on": "cloud",
   "warnings": []
+ },
+ {
+  "chain": "vox",
+  "at": "2026-12-29T11:38:02+02:00",
+  "status": "error",
+  "showtimes": 0,
+  "coming_soon": 0,
+  "note": "FetchError: 403 from https://lbn.voxcinemas.com/showtimes",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "grand",
+  "at": "2026-12-29T11:40:33+02:00",
+  "status": "ok",
+  "showtimes": 236,
+  "coming_soon": 9,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemacity",
+  "at": "2026-12-29T11:40:36+02:00",
+  "status": "ok",
+  "showtimes": 124,
+  "coming_soon": 17,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemall",
+  "at": "2026-12-29T11:40:57+02:00",
+  "status": "ok",
+  "showtimes": 47,
+  "coming_soon": 8,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "metropolis",
+  "at": "2026-12-29T11:41:02+02:00",
+  "status": "ok",
+  "showtimes": 25,
+  "coming_soon": 0,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
  }
 ]
