@@ -1,6 +1,6 @@
 {
  "chain": "cinemacity",
- "scraped_at": "2026-12-30T12:18:43.999019+02:00",
+ "scraped_at": "2026-12-30T13:49:32.431375+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
@@ -1469,7 +1469,7 @@
    "language": "EN",
    "booking_url": "https://www.cinemacitybeirut.com/en/seats/4916/70/6",
    "sold_out": false,
-   "seats_left": 143,
+   "seats_left": 141,
    "runtime": 120,
    "age_rating": "PG13",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792619969113-500x706.jpg",
