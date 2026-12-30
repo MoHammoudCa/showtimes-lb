@@ -755,7 +755,8 @@
  "november-1963": {
   "title": "November 1963",
   "titles": [
-   "NOVEMBER 1963"
+   "NOVEMBER 1963",
+   "November 1963"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796390773922-500x706.jpg",
@@ -764,7 +765,8 @@
   ],
   "announced_by": {
    "cinemacity": "2027-01-07",
-   "grand": null
+   "grand": null,
+   "vox": "2027-01-07"
   }
  },
  "opera-samson-et-dalila": {
@@ -807,7 +809,8 @@
   ],
   "announced_by": {
    "cinemacity": "2026-12-31",
-   "vox": "2026-12-31"
+   "vox": "2026-12-31",
+   "grand": null
   },
   "runtime": 110,
   "age_rating": "TBA",
