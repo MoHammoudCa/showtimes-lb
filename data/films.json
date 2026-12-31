@@ -96,6 +96,20 @@
   "age_rating": "PG13",
   "cinema_poster": "https://leb.grandcinemasme.com/Media/c53c7d5d-a287-4531-90cc-ded69f231ef0.jpg"
  },
+ "bagh-agent-zero": {
+  "title": "Bagh: Agent Zero",
+  "titles": [
+   "BAGH: AGENT ZERO"
+  ],
+  "first_seen": "2026-12-31",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1798670791027-500x707.jpg",
+  "cinema_genres": [
+   "Action"
+  ],
+  "announced_by": {
+   "cinemacity": "2027-01-07"
+  }
+ },
  "ballet-romeo-and-juliette": {
   "title": "Ballet = Romeo & Juliette",
   "titles": [
@@ -800,7 +814,9 @@
   "title": "Pendulum",
   "titles": [
    "PENDULUM",
-   "Pendulum"
+   "Pendulum",
+   "pendulum",
+   "PENDULUM (GC)"
   ],
   "first_seen": "2026-12-06",
   "cinema_poster": "https://api.cinemacitybeirut.com/uploads/gallery/1796391581251-pendulum_mainposter_667x1000_px.jpg",
