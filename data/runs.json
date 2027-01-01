@@ -2452,5 +2452,57 @@
   "note": "",
   "ran_on": "cloud",
   "warnings": []
+ },
+ {
+  "chain": "vox",
+  "at": "2027-01-01T14:34:16+02:00",
+  "status": "ok",
+  "showtimes": 315,
+  "coming_soon": 6,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "grand",
+  "at": "2027-01-01T14:38:14+02:00",
+  "status": "ok",
+  "showtimes": 521,
+  "coming_soon": 8,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": [
+   "seat maps: 1 of 97 didn't load"
+  ]
+ },
+ {
+  "chain": "cinemacity",
+  "at": "2027-01-01T14:38:17+02:00",
+  "status": "ok",
+  "showtimes": 87,
+  "coming_soon": 18,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemall",
+  "at": "2027-01-01T14:38:38+02:00",
+  "status": "ok",
+  "showtimes": 145,
+  "coming_soon": 7,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "metropolis",
+  "at": "2027-01-01T14:38:45+02:00",
+  "status": "ok",
+  "showtimes": 19,
+  "coming_soon": 0,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
  }
 ]

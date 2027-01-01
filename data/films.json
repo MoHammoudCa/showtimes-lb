@@ -1,4 +1,15 @@
 {
+ "a-fidai-film": {
+  "title": "A Fidai Film",
+  "titles": [
+   "A Fidai Film"
+  ],
+  "first_seen": "2027-01-01",
+  "runtime": 78,
+  "languages": [
+   "AR"
+  ]
+ },
  "a-mouse-hunt-for-christmas": {
   "title": "A Mouse Hunt for Christmas",
   "titles": [
@@ -332,6 +343,17 @@
   "age_rating": "PG13",
   "languages": [
    "EN"
+  ]
+ },
+ "electrical-gaza": {
+  "title": "Electrical Gaza",
+  "titles": [
+   "Electrical Gaza"
+  ],
+  "first_seen": "2027-01-01",
+  "runtime": 18,
+  "languages": [
+   "AR"
   ]
  },
  "focker-in-law": {
@@ -783,6 +805,14 @@
    "vox": "2027-01-07"
   }
  },
+ "occupation-of-the-inner-life": {
+  "title": "Occupation of the Inner Life",
+  "titles": [
+   "Occupation of the Inner Life"
+  ],
+  "first_seen": "2027-01-01",
+  "runtime": 8
+ },
  "opera-samson-et-dalila": {
   "title": "Opera = Samson Et Dalila",
   "titles": [
@@ -994,7 +1024,7 @@
   ],
   "announced_by": {
    "grand": null,
-   "cinemacity": "2026-12-03"
+   "cinemacity": "2027-12-03"
   }
  },
  "star-wars-starfighter": {

@@ -1,6 +1,6 @@
 {
  "chain": "metropolis",
- "scraped_at": "2026-12-31T21:47:38.543774+02:00",
+ "scraped_at": "2027-01-01T14:38:38.570370+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
@@ -16,7 +16,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -32,7 +32,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -48,7 +48,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -64,7 +64,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -96,7 +96,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -112,7 +112,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -144,7 +144,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -160,7 +160,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -192,7 +192,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -224,7 +224,7 @@
    "seats_left": null,
    "runtime": 150,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797256491imageAEEnglishDUNE3EMVERTMAIN1080x1920INTL.jpg",
    "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
@@ -240,7 +240,7 @@
    "seats_left": null,
    "runtime": 174,
    "age_rating": null,
-   "poster_url": null,
+   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
    "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
    "film": null
   },
@@ -258,6 +258,54 @@
    "age_rating": null,
    "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
+   "film": null
+  },
+  {
+   "cinema": "metropolis-mar-mikhael",
+   "raw_title": "A Fidai Film",
+   "starts_at": "2027-01-07T19:00:00+02:00",
+   "raw_format": "Standard",
+   "format": "STANDARD",
+   "language": "AR",
+   "booking_url": null,
+   "sold_out": false,
+   "seats_left": null,
+   "runtime": 78,
+   "age_rating": null,
+   "poster_url": null,
+   "source_url": "https://metropoliscinema.net/film/656/A+Fidai+Film",
+   "film": null
+  },
+  {
+   "cinema": "metropolis-mar-mikhael",
+   "raw_title": "Electrical Gaza",
+   "starts_at": "2027-01-07T20:30:00+02:00",
+   "raw_format": "Standard",
+   "format": "STANDARD",
+   "language": "AR",
+   "booking_url": null,
+   "sold_out": false,
+   "seats_left": null,
+   "runtime": 18,
+   "age_rating": null,
+   "poster_url": null,
+   "source_url": "https://metropoliscinema.net/film/1188/Electrical+Gaza",
+   "film": null
+  },
+  {
+   "cinema": "metropolis-mar-mikhael",
+   "raw_title": "Occupation of the Inner Life",
+   "starts_at": "2027-01-07T20:30:00+02:00",
+   "raw_format": "Standard",
+   "format": "STANDARD",
+   "language": null,
+   "booking_url": null,
+   "sold_out": false,
+   "seats_left": null,
+   "runtime": 8,
+   "age_rating": null,
+   "poster_url": null,
+   "source_url": "https://metropoliscinema.net/film/1190/Occupation+of+the+Inner+Life",
    "film": null
   }
  ],
