@@ -418,6 +418,20 @@
    "AR"
   ]
  },
+ "happy-birthday": {
+  "title": "Happy Birthday",
+  "titles": [
+   "Happy Birthday"
+  ],
+  "first_seen": "2027-01-01",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1798814253984-354x500.jpg",
+  "cinema_genres": [
+   "Drama"
+  ],
+  "announced_by": {
+   "cinemacity": "2027-01-14"
+  }
+ },
  "hexed": {
   "title": "Hexed",
   "titles": [
