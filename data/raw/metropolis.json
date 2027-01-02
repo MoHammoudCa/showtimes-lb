@@ -1,29 +1,13 @@
 {
  "chain": "metropolis",
- "scraped_at": "2027-01-01T22:47:08.077541+02:00",
+ "scraped_at": "2027-01-02T13:24:06.162850+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
   {
    "cinema": "metropolis-mar-mikhael",
-   "raw_title": "You Can See Everything",
-   "starts_at": "2027-01-01T19:30:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 174,
-   "age_rating": null,
-   "poster_url": "https://metropoliscinema.net/films/images/1797879435imageYCSEOnLine667x1000.jpg",
-   "source_url": "https://metropoliscinema.net/film/1187/You+Can+See+Everything",
-   "film": null
-  },
-  {
-   "cinema": "metropolis-mar-mikhael",
    "raw_title": "La Bataille de Gaulle: L'Âge de fer",
-   "starts_at": "2027-01-01T20:00:00+02:00",
+   "starts_at": "2027-01-02T17:00:00+02:00",
    "raw_format": "Standard",
    "format": "STANDARD",
    "language": "FR",
@@ -34,22 +18,6 @@
    "age_rating": null,
    "poster_url": "https://metropoliscinema.net/films/images/1794995978imagePOSTERFinalDEGAULLE1.jpg",
    "source_url": "https://metropoliscinema.net/film/1172/La+Bataille+de+Gaulle%3A+L%26%23039%3B%26Acirc%3Bge+de+fer",
-   "film": null
-  },
-  {
-   "cinema": "metropolis-mar-mikhael",
-   "raw_title": "Dune: Part Three",
-   "starts_at": "2027-01-02T17:00:00+02:00",
-   "raw_format": "Standard",
-   "format": "STANDARD",
-   "language": "EN",
-   "booking_url": null,
-   "sold_out": false,
-   "seats_left": null,
-   "runtime": 150,
-   "age_rating": null,
-   "poster_url": null,
-   "source_url": "https://metropoliscinema.net/film/1185/Dune%3A+Part+Three",
    "film": null
   },
   {
@@ -306,6 +274,22 @@
    "age_rating": null,
    "poster_url": null,
    "source_url": "https://metropoliscinema.net/film/1190/Occupation+of+the+Inner+Life",
+   "film": null
+  },
+  {
+   "cinema": "metropolis-mar-mikhael",
+   "raw_title": "Atlas of Disappearance",
+   "starts_at": "2027-01-08T19:00:00+02:00",
+   "raw_format": "Standard",
+   "format": "STANDARD",
+   "language": "EN",
+   "booking_url": null,
+   "sold_out": false,
+   "seats_left": null,
+   "runtime": 84,
+   "age_rating": null,
+   "poster_url": null,
+   "source_url": "https://metropoliscinema.net/film/1189/Atlas+of+Disappearance",
    "film": null
   }
  ],

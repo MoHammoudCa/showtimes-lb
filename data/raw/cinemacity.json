@@ -1,6 +1,6 @@
 {
  "chain": "cinemacity",
- "scraped_at": "2027-01-01T22:46:43.725954+02:00",
+ "scraped_at": "2027-01-02T13:23:38.378449+02:00",
  "ran_on": "cloud",
  "warnings": [],
  "showtimes": [
@@ -1445,19 +1445,6 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "MAMSOUS",
-   "release_date": "2027-01-07",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797893592976-mamsous__copy.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/67/1",
-   "runtime": null,
-   "genres": [
-    "Horror"
-   ],
-   "synopsis": null,
-   "film": null
-  },
-  {
-   "chain": "cinemacity",
    "raw_title": "Artificial",
    "release_date": "2027-01-07",
    "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797551023504-artificial_667x1000_px__copy.jpg",
@@ -1471,13 +1458,13 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "NOVEMBER 1963",
+   "raw_title": "MAMSOUS",
    "release_date": "2027-01-07",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796390773922-500x706.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/101/1",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1797893592976-mamsous__copy.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/67/1",
    "runtime": null,
    "genres": [
-    "Crime"
+    "Horror"
    ],
    "synopsis": null,
    "film": null
@@ -1497,13 +1484,13 @@
   },
   {
    "chain": "cinemacity",
-   "raw_title": "THE BEEKEEPER 2",
-   "release_date": "2027-01-14",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792275130005-500x705.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/50/1",
+   "raw_title": "NOVEMBER 1963",
+   "release_date": "2027-01-07",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1796390773922-500x706.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/101/1",
    "runtime": null,
    "genres": [
-    "Action"
+    "Crime"
    ],
    "synopsis": null,
    "film": null
@@ -1517,6 +1504,45 @@
    "runtime": null,
    "genres": [
     "Drama"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemacity",
+   "raw_title": "THE BEEKEEPER 2",
+   "release_date": "2027-01-14",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1792275130005-500x705.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/50/1",
+   "runtime": null,
+   "genres": [
+    "Action"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemacity",
+   "raw_title": "Bollywoof",
+   "release_date": "2027-01-21",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1798838656479-355x500.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/119/1",
+   "runtime": null,
+   "genres": [
+    "Animation"
+   ],
+   "synopsis": null,
+   "film": null
+  },
+  {
+   "chain": "cinemacity",
+   "raw_title": "RIVER",
+   "release_date": "2027-01-21",
+   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796859250030-river_jan_21.jpg",
+   "source_url": "https://www.cinemacitybeirut.com/movie-details/59/1",
+   "runtime": null,
+   "genres": [
+    "Horror"
    ],
    "synopsis": null,
    "film": null
@@ -1542,19 +1568,6 @@
    "source_url": "https://www.cinemacitybeirut.com/movie-details/97/1",
    "runtime": null,
    "genres": [],
-   "synopsis": null,
-   "film": null
-  },
-  {
-   "chain": "cinemacity",
-   "raw_title": "RIVER",
-   "release_date": "2027-01-21",
-   "poster_url": "https://api.cinemacitybeirut.com/uploads/gallery/1796859250030-river_jan_21.jpg",
-   "source_url": "https://www.cinemacitybeirut.com/movie-details/59/1",
-   "runtime": null,
-   "genres": [
-    "Horror"
-   ],
    "synopsis": null,
    "film": null
   },

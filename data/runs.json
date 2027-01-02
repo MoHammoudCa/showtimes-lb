@@ -2554,5 +2554,55 @@
   "note": "",
   "ran_on": "cloud",
   "warnings": []
+ },
+ {
+  "chain": "vox",
+  "at": "2027-01-02T13:21:05+02:00",
+  "status": "ok",
+  "showtimes": 265,
+  "coming_soon": 6,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "grand",
+  "at": "2027-01-02T13:23:38+02:00",
+  "status": "ok",
+  "showtimes": 612,
+  "coming_soon": 8,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemacity",
+  "at": "2027-01-02T13:23:40+02:00",
+  "status": "ok",
+  "showtimes": 89,
+  "coming_soon": 20,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "cinemall",
+  "at": "2027-01-02T13:24:06+02:00",
+  "status": "ok",
+  "showtimes": 142,
+  "coming_soon": 7,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
+ },
+ {
+  "chain": "metropolis",
+  "at": "2027-01-02T13:24:14+02:00",
+  "status": "ok",
+  "showtimes": 18,
+  "coming_soon": 0,
+  "note": "",
+  "ran_on": "cloud",
+  "warnings": []
  }
 ]

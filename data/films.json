@@ -68,6 +68,17 @@
    "Biography"
   ]
  },
+ "atlas-of-disappearance": {
+  "title": "Atlas of Disappearance",
+  "titles": [
+   "Atlas of Disappearance"
+  ],
+  "first_seen": "2027-01-02",
+  "runtime": 84,
+  "languages": [
+   "EN"
+  ]
+ },
  "avengers-doomsday": {
   "title": "Avengers: Doomsday",
   "titles": [
@@ -150,6 +161,20 @@
    "RU",
    "EN"
   ]
+ },
+ "bollywoof": {
+  "title": "Bollywoof",
+  "titles": [
+   "Bollywoof"
+  ],
+  "first_seen": "2027-01-02",
+  "cinema_poster": "https://api.cinemacitybeirut.com/uploads/moviesThumbnail/minified/1798838656479-355x500.jpg",
+  "cinema_genres": [
+   "Animation"
+  ],
+  "announced_by": {
+   "cinemacity": "2027-01-21"
+  }
  },
  "bts-world-tour-arirang-in-jakarta-live-viewing": {
   "title": "Bts World Tour 'arirang' in Jakarta: Live Viewing",
